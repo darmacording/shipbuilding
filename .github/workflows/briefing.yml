@@ -60,6 +60,37 @@ jobs:
           if [ -n "$ONLY" ]; then args="$args --only $ONLY"; fi
           python -m briefing run $args
 
+      - name: Show economy page snapshot
+        if: always()
+        env:
+          D: ${{ runner.temp }}/briefing-debug
+        run: |
+          [ -f "$D/economy_requests.txt" ] || exit 0
+          echo "::group::requests"; grep -v '/api/thumbnail' "$D/economy_requests.txt" | head -80; echo "::endgroup::"
+          echo "::group::text"; head -c 6000 "$D/economy_text.txt"; echo; echo "::endgroup::"
+          echo "::group::outline"
+          python - "$D/economy_rendered.html" <<'PY'
+          import sys
+          from bs4 import BeautifulSoup
+          soup = BeautifulSoup(open(sys.argv[1], encoding="utf-8").read(), "html.parser")
+          for t in soup(["script", "style", "svg", "noscript"]):
+              t.decompose()
+          def walk(el, depth):
+              if depth > 14 or not getattr(el, "name", None):
+                  return
+              txt = el.get_text(" ", strip=True)
+              if not txt:
+                  return
+              cls = ".".join(el.get("class") or [])[:60]
+              own = " ".join(s.strip() for s in el.find_all(string=True, recursive=False) if s.strip())[:70]
+              href = (el.get("href") or "")[:80]
+              print("  " * depth + f"<{el.name}{'.' + cls if cls else ''}> {own} {href}".rstrip())
+              for c in el.children:
+                  walk(c, depth + 1)
+          walk(soup.body, 0)
+          PY
+          echo "::endgroup::"
+
       - name: Upload debug snapshot
         if: always()
         uses: actions/upload-artifact@v4

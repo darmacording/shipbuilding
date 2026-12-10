@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 
 import requests
 
@@ -111,6 +112,7 @@ def _resolve_gemini_model() -> str:
 
 def _gemini(prompt: str) -> str:
     """사용 가능한 모델을 찾을 때까지 후보를 차례로 시도 (404 = 단종/신규 사용자 불가)."""
+    busy_retries = 0
     while True:
         model = _resolve_gemini_model()
         r = requests.post(
@@ -128,6 +130,11 @@ def _gemini(prompt: str) -> str:
             if suggested and suggested.group(1) not in _gemini_candidates:
                 _gemini_candidates.insert(0, suggested.group(1))
             log.info("Gemini %s 사용 불가(404) → %s 로 재시도", model, _gemini_candidates[0])
+            continue
+        if r.status_code in (429, 500, 502, 503, 504) and busy_retries < 3:
+            busy_retries += 1  # 일시적 과부하: 5s, 15s, 30s 후 재시도
+            log.info("Gemini %s HTTP %d → %d초 후 재시도", model, r.status_code, (5, 15, 30)[busy_retries - 1])
+            time.sleep((5, 15, 30)[busy_retries - 1])
             continue
         if r.status_code >= 400:
             # 키가 로그에 남지 않도록 URL 대신 모델명과 응답 본문 일부만 기록
