@@ -1,0 +1,85 @@
+name: Daily Briefing
+
+on:
+  schedule:
+    # KST 09:00 정기 실행 + 11/13/15/17시 재확인 (UTC 기준 00,02,04,06,08시)
+    # 이미 COMPLETED/MISSED 인 소스는 건너뛰므로 실행 자체는 매번 가볍다.
+    - cron: "0 0,2,4,6,8 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "완료된 소스도 강제 재수집 (수동 새로고침)"
+        type: boolean
+        default: true
+      only:
+        description: "특정 소스만 (hd,hhiun,economy,editorial — 비우면 전체)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect
+        env:
+          TZ: Asia/Seoul
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          HHIUN_COOKIE: ${{ secrets.HHIUN_COOKIE }}
+          DAILY_INSIGHT_JSON_URL: ${{ vars.DAILY_INSIGHT_JSON_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE: ${{ inputs.force }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          args=""
+          if [ "$FORCE" = "true" ]; then args="$args --force"; fi
+          if [ -n "$ONLY" ]; then args="$args --only $ONLY"; fi
+          python -m briefing run $args
+
+      - name: Commit data
+        run: |
+          git config user.name "briefing-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "변경 없음"; exit 0
+          fi
+          git commit -m "data: briefing $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
+          for i in 1 2 3 4; do
+            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Notify failure
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
+            curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+              --data-urlencode "text=🚨 데일리 브리핑 워크플로 실패: ${RUN_URL}" > /dev/null
+          fi

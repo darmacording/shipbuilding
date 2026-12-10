@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14213d">
+  <title>Daily Briefing Hub</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314213d'/><path d='M14 40h36l-6 9H20z' fill='%23fff'/><path d='M30 16v22M30 18l12 12H30' stroke='%23fff' stroke-width='3' fill='none'/></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // 배포 환경 설정: 수동 업데이트 버튼이 /api/refresh 를 못 쓸 때 열 GitHub Actions 페이지
+    window.BRIEFING_CONFIG = {
+      actionsUrl: "https://github.com/darmacording/shipbuilding/actions/workflows/briefing.yml",
+      pollMinutes: 5
+    };
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div>
+        <h1>Daily Briefing Hub</h1>
+        <p class="date" id="dateLabel">불러오는 중…</p>
+      </div>
+      <div class="top-actions">
+        <select id="dateSelect" aria-label="날짜 선택"></select>
+        <button id="refreshBtn" class="btn-primary" type="button">지금 업데이트</button>
+      </div>
+    </div>
+    <div class="status-strip" id="statusStrip" aria-label="소스별 수집 상태"></div>
+  </header>
+
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+
+  <main id="main" aria-live="polite"></main>
+
+  <footer class="foot">
+    <span id="genAt"></span>
+    <span>정기 09:00 · 미발행 시 11/13/15/17시 재확인 · 18:00 마감 (KST)</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

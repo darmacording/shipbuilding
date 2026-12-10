@@ -1,0 +1,108 @@
+from datetime import date, datetime
+
+from briefing.sources import daily_insight, hd_news, hhiun, naver_blog
+from briefing.timeutil import KST, find_dates
+
+TODAY = date(2026, 12, 10)
+BOARD = "https://www.hhiun.or.kr/board/SilBoard/"
+
+
+def test_find_dates_variants():
+    assert TODAY in find_dates("작성일 2026-12-10", TODAY)
+    assert TODAY in find_dates("2026.12.10", TODAY)
+    assert TODAY in find_dates("2026년 12월 10일 (목)", TODAY)
+    assert TODAY in find_dates("26.12.10", TODAY)
+    assert TODAY in find_dates("12월 10일 사설", TODAY)
+    assert TODAY in find_dates("3시간 전", TODAY)
+    assert TODAY in find_dates("08:41", TODAY)
+    assert find_dates("2026-12-09", TODAY) == [date(2026, 12, 9)]
+
+
+def test_hhiun_list_picks_today(fixture_text):
+    posts = hhiun.parse_list(fixture_text("hhiun_list.html"), BOARD, TODAY)
+    assert len(posts) == 3  # 메뉴/페이지네이션 링크 제외
+    todays = hhiun.pick_today(posts, TODAY)
+    assert [p["title"] for p in todays] == ["[일간조선해양] 2026년 12월 10일자"]
+    assert todays[0]["url"].startswith("https://www.hhiun.or.kr/board/SilBoard/view?idx=1532")
+
+
+def test_hhiun_list_time_only_means_today(fixture_text):
+    posts = hhiun.parse_list(fixture_text("hhiun_list_timeonly.html"), BOARD, TODAY)
+    todays = hhiun.pick_today(posts, TODAY)
+    assert [p["url"] for p in todays] == ["https://www.hhiun.or.kr/board/SilBoard/1600"]
+
+
+def test_hhiun_detail(fixture_text):
+    d = hhiun.parse_detail(fixture_text("hhiun_view.html"), BOARD + "view?idx=1532")
+    assert d["body"].splitlines() == ["HD현대중공업, LNG선 4척 수주", "조선 3사 연간 수주 목표 초과 달성 전망"]
+    assert d["attachments"][0]["name"] == "20261210_일간조선해양.pdf"
+    assert d["images"] == ["https://www.hhiun.or.kr/upload/a.jpg"]
+
+
+def test_insight_next_data(fixture_text):
+    res = daily_insight.parse(fixture_text("insight_next.html"), "https://x.vercel.app/", TODAY)
+    assert res.found and len(res.items) == 3
+    assert res.items[0]["category"] == "거시경제"
+    assert res.items[0]["summary"] == ["금리 2.50% 동결", "물가 안정세"]
+    assert res.items[2]["category"] == "산업"
+
+
+def test_insight_next_data_stale(fixture_text):
+    res = daily_insight.parse(fixture_text("insight_next.html"), "https://x.vercel.app/", date(2026, 12, 11))
+    assert not res.found
+
+
+def test_insight_html(fixture_text):
+    res = daily_insight.parse(fixture_text("insight_html.html"), "https://x.vercel.app/", TODAY)
+    assert res.found
+    titles = [i["title"] for i in res.items]
+    assert titles == ["코스피 2,700 회복", "원·달러 환율 1,380원대", "HD현대, 美 조선소 협력 확대"]
+    assert res.items[2]["category"] == "산업"
+    assert res.items[0]["summary"] == ["외국인 순매수 전환으로 상승 마감"]
+
+
+def test_blog_rss_today(fixture_text):
+    posts = naver_blog.parse_rss(fixture_text("blog_rss.xml"))
+    todays = naver_blog.select_today(posts, TODAY, "사설")
+    assert [p["title"] for p in todays] == ["12월 10일 주요 신문 사설 요약"]
+    assert todays[0]["url"] == "https://blog.naver.com/kimbob0821/224100000001"
+    assert naver_blog.log_no(todays[0]["url"]) == "224100000001"
+    assert not naver_blog.select_today(posts, date(2026, 12, 11), "사설")
+
+
+def test_blog_body(fixture_text):
+    body = naver_blog.parse_post_body(fixture_text("blog_post.html"))
+    assert body.splitlines() == ["[조선일보] 반도체 특별법 처리 서둘러야", "- 주 52시간 예외 필요"]
+
+
+def test_google_rss_dedupe_and_tags(fixture_text):
+    arts = hd_news.parse_google_rss(fixture_text("google_rss.xml"))
+    assert arts[0]["title"] == "HD현대중공업, 1.2조 LNG선 4척 수주" and arts[0]["press"] == "한국경제"
+    now = datetime(2026, 12, 10, 9, 5, tzinfo=KST)
+    fresh = [a for a in arts if a["published"] >= now.replace(day=9)]
+    kept = hd_news.dedupe(fresh)
+    assert len(kept) == 2
+    lng = next(k for k in kept if "LNG" in k["title"])
+    assert len(lng["related"]) == 1
+    assert hd_news.tag_affiliates(lng["title"]) == ["HD현대중공업"]
+    assert hd_news.tag_affiliates("HD현대, 그룹 인사") == ["HD현대"]
+    assert hd_news.tag_affiliates("HD현대 정기선 부회장, HD현대미포 방문") == ["HD현대미포", "HD현대"]
+
+
+def test_naver_api_parse():
+    payload = '{"items":[{"title":"<b>HD현대</b>마린솔루션 상장","originallink":"https://a.com/1","link":"https://n.news.naver.com/1","description":"&quot;AM&quot; 사업 확대","pubDate":"Thu, 10 Dec 2026 08:00:00 +0900"}]}'
+    a = hd_news.parse_naver_api(payload)[0]
+    assert a["title"] == "HD현대마린솔루션 상장" and a["snippet"] == '"AM" 사업 확대'
+    assert a["url"] == "https://a.com/1"
+
+
+def test_build_items_extractive(monkeypatch):
+    from briefing import config
+    monkeypatch.setattr(config, "GEMINI_API_KEY", "")
+    monkeypatch.setattr(config, "GROQ_API_KEY", "")
+    arts = [{"title": "HD현대삼호 컨테이너선 인도", "url": "u", "press": "p", "origin": "google",
+             "published": datetime(2026, 12, 10, 8, tzinfo=KST),
+             "snippet": "HD현대삼호가 컨테이너선을 인도했다. 올해 누적 20척째다. 내년에도 증가 전망이다. 추가 문장이다."}]
+    items, used = hd_news.build_items(arts, enrich=False)
+    assert used == "extractive"
+    assert len(items[0]["summary"]) == 3 and items[0]["tags"] == ["HD현대삼호"]
