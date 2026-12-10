@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "date_label": "2026년 12월 10일 (목)",
- "generated_at": "2026-12-10T15:12:13+09:00",
+ "generated_at": "2026-12-10T15:15:09+09:00",
  "sources": {
   "hd": {
    "key": "hd",
@@ -492,7 +492,7 @@
    "key": "economy",
    "label": "주요 경제뉴스",
    "status": "COMPLETED",
-   "attempts": 3,
+   "attempts": 4,
    "items": [
     {
      "title": "경제 · 2026.12.10 15:09 01 . 이 대통령 지지율 43% 제자리…민주 35%·국힘 26%",
@@ -558,21 +558,21 @@
      ]
     }
    ],
-   "last_checked": "2026-12-10T15:12:13+09:00",
-   "completed_at": "2026-12-10T15:12:13+09:00",
+   "last_checked": "2026-12-10T15:15:09+09:00",
+   "completed_at": "2026-12-10T15:15:09+09:00",
    "next_retry": null,
    "message": "",
    "meta": {
     "via": "render-html",
     "api_urls": [
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F081%2F0003707770%3Fsid%3D102&originallink=https%3A%2F%2Fwww.seoul.co.kr%2Fnews%2Fsociety%2Fhealth-medical%2F2026%2F12%2F10%2F20261210500160%3Fwlog_tag3%3Dnaver",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F079%2F0004219022%3Fsid%3D102&originallink=https%3A%2F%2Fwww.nocutnews.co.kr%2Fnews%2F6620055%3Futm_source%3Dnaver%26utm_medium%3Darticle%26utm_campaign%3D20261210150814",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F016%2F0002735370%3Fsid%3D103&originallink=https%3A%2F%2Fbiz.heraldcorp.com%2Farticle%2F10965735%3Fref%3Dnaver",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F119%2F0003164988%3Fsid%3D101&originallink=https%3A%2F%2Fwww.dailian.co.kr%2Fnews%2Fview%2F1725729%2F%3Fsc%3DNaver",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F016%2F0002735372%3Fsid%3D101&originallink=https%3A%2F%2Fbiz.heraldcorp.com%2Farticle%2F10965737%3Fref%3Dnaver",
      "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F656%2F0000195131%3Fsid%3D102&originallink=https%3A%2F%2Fwww.daejonilbo.com%2Fnews%2FarticleView.html%3Fidxno%3D2319945",
      "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F656%2F0000195130%3Fsid%3D100&originallink=https%3A%2F%2Fwww.daejonilbo.com%2Fnews%2FarticleView.html%3Fidxno%3D2319944",
-     "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=2956413292649262",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F016%2F0002735372%3Fsid%3D101&originallink=https%3A%2F%2Fbiz.heraldcorp.com%2Farticle%2F10965737%3Fref%3Dnaver",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F119%2F0003164988%3Fsid%3D101&originallink=https%3A%2F%2Fwww.dailian.co.kr%2Fnews%2Fview%2F1725729%2F%3Fsc%3DNaver",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F016%2F0002735370%3Fsid%3D103&originallink=https%3A%2F%2Fbiz.heraldcorp.com%2Farticle%2F10965735%3Fref%3Dnaver",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F079%2F0004219022%3Fsid%3D102&originallink=https%3A%2F%2Fwww.nocutnews.co.kr%2Fnews%2F6620055%3Futm_source%3Dnaver%26utm_medium%3Darticle%26utm_campaign%3D20261210150814"
+     "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=7679684447980266",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F081%2F0003707770%3Fsid%3D102&originallink=https%3A%2F%2Fwww.seoul.co.kr%2Fnews%2Fsociety%2Fhealth-medical%2F2026%2F12%2F10%2F20261210500160%3Fwlog_tag3%3Dnaver"
     ],
     "origin": "https://daily-insight-blush.vercel.app/"
    }
