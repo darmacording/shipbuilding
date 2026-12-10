@@ -196,3 +196,12 @@ def test_gemini_falls_back_on_404(monkeypatch):
     assert res == [["요약1", "요약2"]]
     assert tried == ["gemini-2.5-flash", "gemini-3.5-flash-lite"]
     assert used == "gemini:gemini-3.5-flash-lite"
+
+
+def test_insight_rendered_category_cards(fixture_text):
+    res = daily_insight.from_render(fixture_text("insight_rendered.html"), [], "https://x.vercel.app/", TODAY)
+    assert res.found and res.meta["via"] == "render-html"
+    assert [(i["category"], i["title"]) for i in res.items] == [
+        ("경제", "원·엔 동조화 약해졌다"), ("경제", "서울 아파트값 하락폭 커져도"), ("금융", "우리은행 정기예금 출시")]
+    assert res.items[0]["url"] == "https://e.example/1" and res.items[0]["published"] == "2026.12.10 15:09"
+    assert not daily_insight.from_render(fixture_text("insight_rendered.html"), [], "https://x.vercel.app/", date(2026, 12, 11)).found

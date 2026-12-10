@@ -42,6 +42,45 @@ def _from_scripts(soup: BeautifulSoup) -> tuple[list[dict], str]:
     return [], ""
 
 
+_NUM_PREFIX = re.compile(r"^\s*\d{1,3}\s*\.\s*")
+_META_DATE = re.compile(r"20\d{2}\.\d{1,2}\.\d{1,2}(\s+\d{1,2}:\d{2})?")
+
+
+def _from_category_cards(soup: BeautifulSoup, base: str) -> list[dict]:
+    """daily-insight 전용: '카테고리별 주요 뉴스' 의 <article><h3>카테고리</h3><ul><li><a> 구조."""
+    wanted = [c.strip() for c in config.ECONOMY_CATEGORIES.split(",") if c.strip()]
+    arts: list[dict] = []
+    for card in soup.find_all("article"):
+        h3 = card.find("h3")
+        if not h3 or not card.find("ul"):
+            continue
+        cat = clean_text(h3.get_text(" "))
+        if wanted and cat not in wanted:
+            continue
+        n = 0
+        for li in card.find("ul").find_all("li", recursive=False):
+            a = li.find("a", href=True)
+            if not a:
+                continue
+            ps = a.find_all("p")
+            meta = next((clean_text(p.get_text(" ")) for p in ps if _META_DATE.search(p.get_text())), "")
+            title_p = next((p for p in reversed(ps) if not _META_DATE.search(p.get_text())), None)
+            if title_p is None:
+                continue
+            title = _NUM_PREFIX.sub("", clean_text(title_p.get_text("")))
+            if len(title) < 4:
+                continue
+            m = _META_DATE.search(meta)
+            arts.append({"title": title, "url": urljoin(base, a["href"]), "category": cat,
+                         "date": m.group(0) if m else ""})
+            n += 1
+            if n >= config.ECONOMY_PER_CATEGORY:
+                break
+    if wanted:
+        arts.sort(key=lambda x: wanted.index(x["category"]))
+    return arts
+
+
 def _section_of(el: Tag) -> str:
     h = el.find_previous(["h2", "h3"])
     return clean_text(h.get_text(" ")) if h else ""
@@ -86,12 +125,13 @@ def _result(arts: list[dict], date_text: str, today: date, base: str, meta: dict
     if not is_today:
         return SourceResult(False, message="경제뉴스가 아직 당일 데이터로 갱신되지 않음", meta=meta)
     items = []
-    for a in arts[:40]:
+    for a in arts[:80]:
         s = a.get("summary")
         if isinstance(s, str):
             s = [truncate(clean_text(s), 400)]
         url = urljoin(base, a["url"]) if a.get("url") else ""
-        items.append(make_item(a["title"], url, category=a.get("category", ""), summary=s, press=a.get("press")))
+        items.append(make_item(a["title"], url, category=a.get("category", ""), summary=s,
+                               press=a.get("press"), published=a.get("date")))
     return SourceResult(True, items, meta={**meta, "origin": base})
 
 
@@ -102,6 +142,9 @@ def extract(html: str, base: str) -> tuple[list[dict], str, str]:
     arts, script_head = _from_scripts(soup)
     if arts:
         return arts, head_text + " " + script_head, "next-data"
+    arts = _from_category_cards(soup, base)
+    if len(arts) >= MIN_ARTICLES:
+        return arts, head_text, "category-cards"
     arts = _from_html(soup, base)
     arts = [a for a in arts if not _LOADING.search(a["title"])]
     return arts, head_text, "html"

@@ -196,7 +196,7 @@
       ${cats.length > 1 ? `<div class="cat-title">${esc(c)}</div>` : ""}
       ${items.filter((i) => (i.category || "기타") === c).map((it) => `
         <article class="card">
-          ${it.press ? `<div class="sub"><span>${esc(it.press)}</span></div>` : ""}
+          ${it.press || it.published ? `<div class="sub"><span>${esc(it.press || "")}</span><span>${esc((it.published || "").slice(-5))}</span></div>` : ""}
           <h3>${safeUrl(it.url) ? `<a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a>` : esc(it.title)}</h3>
           ${asLines(it.summary).length ? `<ul class="lines">${asLines(it.summary).map((l) => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}
           <div class="actions">${linkBtn(it.url)}${copyBtn(reg(`${it.title}\n${asLines(it.summary).join("\n")}\n${it.url || ""}`.trim()))}</div>

@@ -31,6 +31,9 @@ HHIUN_COOKIE = os.environ.get("HHIUN_COOKIE", "")
 DAILY_INSIGHT_URL = os.environ.get("DAILY_INSIGHT_URL", "https://daily-insight-blush.vercel.app/")
 # 원본 앱이 JSON 데이터를 노출한다면 지정 (가장 안정적). 비어 있으면 HTML 파싱.
 DAILY_INSIGHT_JSON_URL = os.environ.get("DAILY_INSIGHT_JSON_URL", "")
+# 원본 앱의 '카테고리별 주요 뉴스' 중 가져올 카테고리 (원본: 경제,금융,기업,부동산,사회,국제,연예,스포츠)
+ECONOMY_CATEGORIES = os.environ.get("ECONOMY_CATEGORIES", "경제,금융,기업,부동산")
+ECONOMY_PER_CATEGORY = int(os.environ.get("ECONOMY_PER_CATEGORY", "10"))
 
 # --- Tab: 주요 사설 ----------------------------------------------------------
 NAVER_BLOG_ID = os.environ.get("NAVER_BLOG_ID", "kimbob0821")
