@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers 배포 설정 (대시보드: Create application → GitHub 저장소 연결)
+  // 대시보드의 Worker 이름을 아래 name 과 같게 맞출 것.
+  "name": "daily-briefing-hub",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+}

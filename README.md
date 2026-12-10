@@ -20,7 +20,8 @@ briefing/            Python 수집기 (requests + BeautifulSoup)
 public/              정적 프론트엔드 (Vercel/Cloudflare Pages 그대로 배포)
   data/              수집 결과 YYYY-MM-DD.json, latest.json, index.json (Actions가 커밋)
 api/refresh.js       [지금 업데이트] → GitHub Actions 실행 (Vercel 함수)
-functions/api/       같은 기능의 Cloudflare Pages 함수
+functions/api/       같은 기능의 Cloudflare 함수 (Pages / worker/index.js 공용)
+wrangler.jsonc       Cloudflare Workers 배포 설정
 .github/workflows/   briefing.yml (스케줄 수집), test.yml (pytest)
 ```
 
@@ -50,14 +51,16 @@ functions/api/       같은 기능의 Cloudflare Pages 함수
 
 3. **배포 — Cloudflare Pages (권장) 또는 Vercel**
 
-   **Cloudflare Pages**: Workers & Pages → Create → Pages → Connect to Git → 이 저장소 선택
-   - Production branch: 기본 브랜치 / Framework preset: `None`
-   - Build command: 비움 / Build output directory: `public`
-   - `functions/api/refresh.js`가 자동으로 `/api/refresh` 함수로 배포됨
+   **Cloudflare (Workers)**: Workers & Pages → Create application → GitHub 저장소 연결 → `shipbuilding`
+   - Project(Worker) name: `daily-briefing-hub` (`wrangler.jsonc`의 name과 같게)
+   - Build command: 비움 / Deploy command: `npx wrangler deploy`
+   - `public/`이 정적 파일로, `worker/index.js`가 `/api/refresh`로 배포됨
+
+   **Cloudflare Pages**(구 방식)를 쓸 경우: Build command 비움, Build output directory `public` — `functions/api/refresh.js` 사용
 
    **Vercel**: 저장소를 연결하면 `vercel.json`대로 `public/`이 배포되고 `api/refresh.js`가 함수가 됨.
 
-   어느 쪽이든 Actions가 데이터를 커밋할 때마다 자동 재배포됨. [지금 업데이트] 버튼용 환경변수(Cloudflare는 *Settings → Variables and Secrets*):
+   어느 쪽이든 Actions가 데이터를 커밋할 때마다 자동 재배포됨. [지금 업데이트] 버튼용 환경변수(Cloudflare는 Worker의 *Settings → Variables and Secrets*):
    - `ADMIN_KEY` — 버튼 누를 때 입력할 키 (기기에 저장됨)
    - `GH_DISPATCH_TOKEN` — Fine-grained PAT, 이 저장소에 *Actions: Read and write*
    - `GH_REPO` — `darmacording/shipbuilding`, `GH_REF` — 기본 브랜치명
