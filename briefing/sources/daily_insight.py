@@ -119,9 +119,13 @@ def render(url: str) -> tuple[str, list[tuple[str, str]]]:
     except ImportError as e:
         raise FetchError("경제뉴스 페이지가 JavaScript 로 로드되어 Playwright 가 필요합니다.") from e
     captured: list[tuple[str, str]] = []
+    requests_seen: list[str] = []
 
     def on_response(resp):
         try:
+            if resp.request.resource_type in ("xhr", "fetch", "document", "eventsource", "websocket"):
+                requests_seen.append(f"{resp.status} {resp.request.resource_type} "
+                                     f"{resp.headers.get('content-type', '')} {resp.url}")
             if "json" in (resp.headers.get("content-type") or "") and resp.request.method in ("GET", "POST"):
                 captured.append((resp.url, resp.text()))
         except Exception:  # noqa: BLE001 — 스트리밍/리다이렉트 응답 등은 무시
@@ -143,7 +147,17 @@ def render(url: str) -> tuple[str, list[tuple[str, str]]]:
             pass
         page.wait_for_timeout(1500)
         html = page.content()
+        text = page.inner_text("body")
         browser.close()
+    debug_dir = os.environ.get("BRIEFING_DEBUG_DIR")
+    if debug_dir:
+        # 원본 앱 구조 분석용 스냅샷 (Actions 아티팩트로 업로드됨)
+        from pathlib import Path
+        d = Path(debug_dir)
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "economy_rendered.html").write_text(html, encoding="utf-8")
+        (d / "economy_text.txt").write_text(text, encoding="utf-8")
+        (d / "economy_requests.txt").write_text("\n".join(requests_seen), encoding="utf-8")
     return html, captured
 
 

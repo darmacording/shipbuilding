@@ -1,3 +1,4 @@
+import json
 from datetime import date, datetime
 
 from briefing.sources import daily_insight, hd_news, hhiun, naver_blog
@@ -162,3 +163,36 @@ def test_pick_gemini_model():
     only_preview = [{"name": "models/gemini-4.0-flash-preview", "supportedGenerationMethods": gen}]
     assert pick_gemini_model(only_preview, "x") == "gemini-4.0-flash-preview"
     assert pick_gemini_model([], "x") is None
+
+
+def test_gemini_falls_back_on_404(monkeypatch):
+    from briefing import config, summarize
+
+    class R:
+        def __init__(self, code, body):
+            self.status_code, self.text, self._b = code, json.dumps(body) if not isinstance(body, str) else body, body
+        def raise_for_status(self): pass
+        def json(self): return self._b
+
+    gen = ["generateContent"]
+    listing = {"models": [{"name": "models/gemini-2.5-flash", "supportedGenerationMethods": gen},
+                          {"name": "models/gemini-3.5-flash-lite", "supportedGenerationMethods": gen}]}
+    tried = []
+
+    def fake_post(url, **kw):
+        model = url.split("/models/")[1].split(":")[0]
+        tried.append(model)
+        if model == "gemini-2.5-flash":
+            return R(404, '{"error":{"message":"no longer available. Please update your code to use models/gemini-3.5-flash-lite for"}}')
+        out = {"summaries": [{"id": 0, "lines": ["요약1", "요약2"]}]}
+        return R(200, {"candidates": [{"content": {"parts": [{"text": json.dumps(out, ensure_ascii=False)}]}}]})
+
+    monkeypatch.setattr(config, "GEMINI_API_KEY", "k")
+    monkeypatch.setattr(config, "GEMINI_MODEL", "")
+    monkeypatch.setattr(summarize, "_gemini_candidates", None)
+    monkeypatch.setattr(summarize.requests, "get", lambda *a, **k: R(200, listing))
+    monkeypatch.setattr(summarize.requests, "post", fake_post)
+    res, used = summarize.summarize_articles([{"title": "t", "snippet": ""}])
+    assert res == [["요약1", "요약2"]]
+    assert tried == ["gemini-2.5-flash", "gemini-3.5-flash-lite"]
+    assert used == "gemini:gemini-3.5-flash-lite"

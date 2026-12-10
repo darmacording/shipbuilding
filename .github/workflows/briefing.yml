@@ -43,6 +43,7 @@ jobs:
       - name: Collect
         env:
           TZ: Asia/Seoul
+          BRIEFING_DEBUG_DIR: ${{ runner.temp }}/briefing-debug
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
@@ -58,6 +59,15 @@ jobs:
           if [ "$FORCE" = "true" ]; then args="$args --force"; fi
           if [ -n "$ONLY" ]; then args="$args --only $ONLY"; fi
           python -m briefing run $args
+
+      - name: Upload debug snapshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: briefing-debug
+          path: ${{ runner.temp }}/briefing-debug
+          retention-days: 3
+          if-no-files-found: ignore
 
       - name: Commit data
         run: |
