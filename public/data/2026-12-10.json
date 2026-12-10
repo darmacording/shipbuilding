@@ -1,13 +1,13 @@
 {
  "date": "2026-12-10",
  "date_label": "2026년 12월 10일 (목)",
- "generated_at": "2026-12-10T15:09:54+09:00",
+ "generated_at": "2026-12-10T15:12:13+09:00",
  "sources": {
   "hd": {
    "key": "hd",
    "label": "HD현대 그룹",
    "status": "COMPLETED",
-   "attempts": 2,
+   "attempts": 3,
    "items": [
     {
      "title": "통합 HD현대重 1년···매출·이익 뛰었지만 함정 수주는 숙제",
@@ -16,6 +16,10 @@
      "published": "2026-12-10T14:49:06+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "통합 HD현대중공업 출범 1년간 매출과 이익 성장세를 기록함.",
+      "실적 개선에도 불구하고 함정 분야 추가 수주는 과제로 남음."
      ]
     },
     {
@@ -25,6 +29,10 @@
      "published": "2026-12-10T14:22:25+09:00",
      "tags": [
       "HD현대마린솔루션"
+     ],
+     "summary": [
+      "조선업 호황 속 HD현대마린솔루션의 디지털 사업이 성장세를 보임.",
+      "증가하는 선박 사이버 보안 수요 공략에 본격 나섬."
      ]
     },
     {
@@ -34,32 +42,23 @@
      "published": "2026-12-10T13:44:57+09:00",
      "tags": [
       "HD현대일렉트릭"
+     ],
+     "summary": [
+      "미국 내 전력망 투자 확대 기조에 맞춰 현지 진출을 가속화함.",
+      "HD현대일렉트릭이 초고압변압기 현지 생산 체제로 승부수를 띄움."
      ]
     },
     {
-     "title": "현대로템, NC AI·HD현대重·대한항공과 국방 AI 동맹",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zMW9ycTZGdW54TlNhVTVscF9fRlhJSktyOVdUNmxVS3g4WW83aXRGbnVVLTBjVU5pNVZJaVBUZkk4OU9XdFBZeDRaSnE2VEJadGpicDdVVWFINUtSZGxFWFpqQmFKWmZiQXdfd9IBckFVX3lxTE1NNnp6bFhNMWZ3MC15RWUySFhYN24wTG5EYmp0VExOODNjUUsySGpqbTFneklGTnZwOEw5eVlNUTk5SnFIRVptQW93a2lkRU1tQmlJdncyd1djd1hfUmd1U3FlWk42QmpIcl9vcHAzbFo4dw?oc=5",
-     "press": "머니투데이",
-     "published": "2026-12-10T13:41:16+09:00",
+     "title": "3차 ESS 중앙계약시장 PCS 수주 윤곽... HD현대플라스포 등 국내 3사 석권",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SaEhqT1VCSEFISHBKakxkc2JESE85TlpENks5Y2xhZFVRN1RmVVluYlJUTkVZelBHR2k1TS1uMGt1b2ZUa1hIdHlvRmpmQlR5Y0dRdXlSRTNlMHNEdmQ5MEsxb25xOTZWeGQ1atIBcEFVX3lxTE5oRlFGV24waUxyZ0kxcm9qUWJ5Y2tRaXNXczBBMVNKNUJpTG95YWZ0WGp2b3BTUGJhYmlfSEozRGpsVGJOdkYyWUppcS1fV1BtUHJfbVcwVEdiNXZmX0hIb1A3MWxUSDJFVG5pWUJncEE?oc=5",
+     "press": "전기신문",
+     "published": "2026-12-10T12:44:33+09:00",
      "tags": [
       "HD현대"
      ],
-     "related": [
-      {
-       "title": "NC AI, 현대로템·HD현대重·대한항공과 '국방AI 동맹' 체결",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kLXlRZ3BOWG1UQ24wMF9XamhaUkhKZkRsekpPUkxnR3JQVWpOOFk3ckw4VXdvUER1OXJPeGJyMnlPeEVhc2czUnVKRVRnLV9kNW5aRWM5cVZLdw?oc=5",
-       "press": "파이낸셜뉴스"
-      },
-      {
-       "title": "현대로템, NC AI·HD현대중·대한항공과 ‘국방 AI 동맹’ 결성",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ra1FjdGxEY0hHQ3Y2LVJSdHoxbDU4dzk0Z0preGRlYWpINlRHOVZIRkx5TmZfbnJJSXRGakJjUFVGYWhIMnJQcDlqMWV6WTR4Y0xaS1l5R2wtZw?oc=5",
-       "press": "경남신문"
-      },
-      {
-       "title": "현대로템, NC AI·HD현대중공업·대한항공과 '국방AI' 동맹",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpMGlKd0N5ajByU2RQR2l4dFVrYjlzUlFhRUQzeFp0cHNUMkxMOXhwWnIyckEwN3ljUV9nNWNmc21SWmhiOWpfbnVONWRKNzNkU2JvV2ViLWt3TVhWb3c?oc=5",
-       "press": "www.sidae.com"
-      }
+     "summary": [
+      "3차 ESS 중앙계약시장 PCS 부문 수주 윤곽이 드러남.",
+      "HD현대플라스포 등 국내 3개 사가 PCS 공급 수주를 석권함."
      ]
     },
     {
@@ -69,6 +68,9 @@
      "published": "2026-12-10T12:36:47+09:00",
      "tags": [
       "HD현대중공업"
+     ],
+     "summary": [
+      "HD현대중공업 기능장회가 가족과 함께 푸드박스 100개 나눔을 진행함."
      ]
     },
     {
@@ -78,6 +80,9 @@
      "published": "2026-12-10T11:55:25+09:00",
      "tags": [
       "HD현대일렉트릭"
+     ],
+     "summary": [
+      "전력 및 배터리주 상승세 속에 HD현대일렉트릭 주가가 동반 상승함."
      ]
     },
     {
@@ -87,6 +92,9 @@
      "published": "2026-12-10T11:33:36+09:00",
      "tags": [
       "HD현대일렉트릭"
+     ],
+     "summary": [
+      "전기·전선 관련주 혼조세 가운데 HD현대일렉트릭이 3%대 상승을 기록함."
      ]
     },
     {
@@ -96,6 +104,10 @@
      "published": "2026-12-10T11:21:55+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대 무인함정에 미국 AI 플랫폼 '래티스' 탑재가 확인됨.",
+      "한미 간 AI 국방 기술 동맹 협력을 강화함."
      ]
     },
     {
@@ -105,6 +117,9 @@
      "published": "2026-12-10T10:26:23+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대1%나눔재단이 대한상공회의소와 함께 아동복지시설 환경을 개선함."
      ],
      "related": [
       {
@@ -126,6 +141,10 @@
      "published": "2026-12-10T10:16:09+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대와 미국 방산 AI 기업 안두릴이 협력 체계를 구축함.",
+      "한국 조선기술에 미국 AI를 결합해 미 해군 무인함정 시장을 공략함."
      ]
     },
     {
@@ -135,6 +154,10 @@
      "published": "2026-12-10T10:16:00+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대에너지솔루션 주가가 장중 2.94% 상승함",
+      "기관 투자자가 6일 연속 순매수세를 기록함"
      ]
     },
     {
@@ -144,6 +167,9 @@
      "published": "2026-12-10T09:50:11+09:00",
      "tags": [
       "HD현대중공업"
+     ],
+     "summary": [
+      "HD현대중공업이 NC AI·현대로템·대한항공과 국방 AI 동맹 구축함"
      ],
      "related": [
       {
@@ -162,6 +188,11 @@
        "press": "테크수다"
       },
       {
+       "title": "대한항공, 현대로템·HD현대중공업·NC AI와 ‘다영역 무인체계 AI 얼라이언스’ 출범",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VLWhZaVg1NW1wU0k4LVNRbU5XLWFHX1ZhSnF0RjJkTFVsanZrZ2tPdzR1LWFwYzVZRkJXbTNERzNwYXUtWVVybFFYTmNRWnhJektDcldBS3ZjUFhrS0I0?oc=5",
+       "press": "뉴스와이어"
+      },
+      {
        "title": "NC AI, 현대로템-HD현대중공업-대한항공과 '다영역 무인체계 AI 얼라이언스' 출범",
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QjZTbjZJc0VkNzFIaUNZYUsyU01CRFpDdFY5YVdWX1dCS3B0WmsyT05yRENDdkd6Y3JnQzJnNGR6RFZ1WkdIdnNGVWpfekw0c2d5bkZqNGpoRndvSHdLWThrRTk5T1VuZjc4RQ?oc=5",
        "press": "데일리시큐"
@@ -175,6 +206,10 @@
      "published": "2026-12-10T09:32:00+09:00",
      "tags": [
       "HD현대일렉트릭"
+     ],
+     "summary": [
+      "반도체 업종 반등세에 힘입어 전력설비주가 동반 강세를 보임",
+      "HD현대일렉트릭 주가가 3.94% 상승함"
      ]
     },
     {
@@ -184,6 +219,9 @@
      "published": "2026-12-10T09:31:19+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대중공업이 현대로템·대한항공·NC와 국방 소버린 AI 협력함"
      ],
      "related": [
       {
@@ -205,6 +243,10 @@
      "published": "2026-12-10T09:16:26+09:00",
      "tags": [
       "HD현대일렉트릭"
+     ],
+     "summary": [
+      "AI 데이터센터 증설 영향으로 전력기기 수요가 확대됨",
+      "HD현대일렉트릭 등에 대한 투자자 매수세가 이어짐"
      ]
     },
     {
@@ -214,6 +256,9 @@
      "published": "2026-12-10T09:11:41+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대 주가가 장중 상승세를 기록함"
      ]
     },
     {
@@ -223,6 +268,9 @@
      "published": "2026-12-10T09:10:26+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대가 그리스 카를로바와 VLGC 2척 건조 LOI를 체결함"
      ]
     },
     {
@@ -232,6 +280,10 @@
      "published": "2026-12-10T09:00:02+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "HD현대 보유 알짜 자회사 지분가치가 20조 원에 달함",
+      "HD현대 시가총액은 12조 원 수준에 머물러 있음"
      ]
     },
     {
@@ -241,6 +293,10 @@
      "published": "2026-12-10T08:23:46+09:00",
      "tags": [
       "HD현대"
+     ],
+     "summary": [
+      "자회사 실적 호조로 HD현대 올해 영업이익 전년비 2배 증가 전망임",
+      "흥국증권은 실적 성장을 반영해 HD현대 목표주가를 상향함"
      ]
     },
     {
@@ -250,6 +306,10 @@
      "published": "2026-12-10T07:44:51+09:00",
      "tags": [
       "HD현대일렉트릭"
+     ],
+     "summary": [
+      "미국 내 전력설비 투자 확대로 관련 업계 수혜 기대감이 커짐",
+      "HD현대일렉트릭 등 주요 전력기기 업체의 업황 개선이 전망됨"
      ]
     },
     {
@@ -384,12 +444,12 @@
      ]
     }
    ],
-   "last_checked": "2026-12-10T15:09:54+09:00",
-   "completed_at": "2026-12-10T15:09:54+09:00",
+   "last_checked": "2026-12-10T15:12:13+09:00",
+   "completed_at": "2026-12-10T15:12:13+09:00",
    "next_retry": null,
    "message": "",
    "meta": {
-    "summarizer": "gemini:gemini-2.5-flash+extractive",
+    "summarizer": "gemini:gemini-3.8-flash+extractive",
     "keywords": [
      "HD현대",
      "HD한국조선해양",
@@ -432,87 +492,87 @@
    "key": "economy",
    "label": "주요 경제뉴스",
    "status": "COMPLETED",
-   "attempts": 2,
+   "attempts": 3,
    "items": [
     {
-     "title": "금융 · 2026.12.10 15:03 01 . 美등 연장에…日도쿄증권거래소도 거래시간 연장 검토",
-     "url": "https://www.newsis.com/view/NISX20261210_0003903605",
+     "title": "경제 · 2026.12.10 15:09 01 . 이 대통령 지지율 43% 제자리…민주 35%·국힘 26%",
+     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2319944",
      "category": "실시간 최신 뉴스",
      "summary": [
       "2026.12.10",
-      "美등 연장에…日도쿄증권거래소도 거래시간 연장 검토"
+      "이 대통령 지지율 43% 제자리…민주 35%·국힘 26%"
      ]
     },
     {
-     "title": "사회 · 2026.12.10 15:03 02 . 세종대 미래교육원, AI·XR 융합형 공연 ‘NEXT 클래식-SCENE EXPRESS’ 개...",
-     "url": "https://www.hankyung.com/article/202612102108O",
+     "title": "서울 아파트",
+     "url": "https://www.dailian.co.kr/news/view/1725729/?sc=Naver",
      "category": "실시간 최신 뉴스",
      "summary": [
       "2026.12.10",
-      "세종대 미래교육원, AI·XR 융합형 공연 ‘NEXT 클래식-SCENE EXPRESS’ 개..."
+      "값 하락폭 커져도…전셋값 오름폭 확대"
      ]
     },
     {
-     "title": "사회 · 2026.12.10 15:03 03 . 인턴 셰프가 차린 특별한 한 끼…매일유업, 팝업 레스토랑·전시 지원",
-     "url": "https://www.sportsseoul.com/news/read/1655717?ref=naver",
+     "title": "부동산 · 2026.12.10 15:09 03 . 수도권 중대형 오피스텔 전셋값 상승… ‘청라 아크원 푸르지오’ 12~13...",
+     "url": "https://biz.heraldcorp.com/article/10965737?ref=naver",
      "category": "실시간 최신 뉴스",
      "summary": [
       "2026.12.10",
-      "인턴 셰프가 차린 특별한 한 끼…매일유업, 팝업 레스토랑·전시 지원"
+      "수도권 중대형 오피스텔 전셋값 상승… ‘청라 아크원 푸르지오’ 12~13..."
      ]
     },
     {
-     "title": "사회 · 2026.12.10 15:03 04 . 김지선, 우박 내린 제주도 여행 취소→일본行‥남편과 아직도 신혼 분위...",
-     "url": "https://www.newsen.com/news_view.php?uid=202612101448406110",
+     "title": "사회 · 2026.12.10 15:09 04 . 음성 공장서 50대 화물차 기사 H빔 낙하사고로 사망",
+     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2319945",
      "category": "실시간 최신 뉴스",
      "summary": [
       "2026.12.10",
-      "김지선, 우박 내린 제주도 여행 취소→일본行‥남편과 아직도 신혼 분위..."
+      "음성 공장서 50대 화물차 기사 H빔 낙하사고로 사망"
      ]
     },
     {
-     "title": "사회 · 2026.12.10 15:03 05 . 다이소 출시 이틀만에 판매 중단한 상품, 왜?…“디자인 유사 논란에 신...",
-     "url": "https://www.mk.co.kr/article/12230977",
+     "title": "사회 · 2026.12.10 15:09 05 . 완도해경, 외국인 선원 숙소 등 해양 마약범죄 3개월 특별단속",
+     "url": "https://www.nocutnews.co.kr/news/6620055?utm_source=naver&utm_medium=article&utm_campaign=20261210150814",
      "category": "실시간 최신 뉴스",
      "summary": [
       "2026.12.10",
-      "다이소 출시 이틀만에 판매 중단한 상품, 왜?…“디자인 유사 논란에 신..."
+      "완도해경, 외국인 선원 숙소 등 해양 마약범죄 3개월 특별단속"
      ]
     },
     {
-     "title": "사회 · 2026.12.10 15:03 06 . 강원대병원, 10일 '2026년 아토피·천식 예방관리사업 성과대회’ 개최",
-     "url": "https://www.kwnews.co.kr/article/20261210500651",
+     "title": "국제 · 2026.12.10 15:09 06 . “부술 거면 부숴”…극장 외벽 뚫은 그날, 198억원 ‘뮤지컬 신화’가...",
+     "url": "https://biz.heraldcorp.com/article/10965735?ref=naver",
      "category": "실시간 최신 뉴스",
      "summary": [
       "2026.12.10",
-      "강원대병원, 10일 '2026년 아토피·천식 예방관리사업 성과대회’ 개최"
+      "“부술 거면 부숴”…극장 외벽 뚫은 그날, 198억원 ‘뮤지컬 신화’가..."
      ]
     },
     {
-     "title": "사회 · 2026.12.10 15:03 07 . \"청년들에게 희망의 증거\"…與 청문위원들, '한준호 사수' 총력전",
-     "url": "https://www.sisajournal.com/news/articleView.html?idxno=397123",
+     "title": "국제 · 2026.12.10 15:09 07 . 배윤정 분당서울대병원 교수, 북미영상의학회 3년 연속 초청 강연",
+     "url": "https://www.seoul.co.kr/news/society/health-medical/2026/12/10/20261210500160?wlog_tag3=naver",
      "category": "실시간 최신 뉴스",
      "summary": [
       "2026.12.10",
-      "\"청년들에게 희망의 증거\"…與 청문위원들, '한준호 사수' 총력전"
+      "배윤정 분당서울대병원 교수, 북미영상의학회 3년 연속 초청 강연"
      ]
     }
    ],
-   "last_checked": "2026-12-10T15:09:54+09:00",
-   "completed_at": "2026-12-10T15:09:54+09:00",
+   "last_checked": "2026-12-10T15:12:13+09:00",
+   "completed_at": "2026-12-10T15:12:13+09:00",
    "next_retry": null,
    "message": "",
    "meta": {
     "via": "render-html",
     "api_urls": [
-     "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=5746697084649170",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F586%2F0000144048%3Fsid%3D100&originallink=https%3A%2F%2Fwww.sisajournal.com%2Fnews%2FarticleView.html%3Fidxno%3D397123",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F087%2F0001236962%3Fsid%3D102&originallink=https%3A%2F%2Fwww.kwnews.co.kr%2Farticle%2F20261210500651",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F468%2F0001286879%3Fsid%3D101&originallink=https%3A%2F%2Fwww.sportsseoul.com%2Fnews%2Fread%2F1655717%3Fref%3Dnaver",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fm.entertain.naver.com%2Farticle%2F609%2F0001196007&originallink=https%3A%2F%2Fwww.newsen.com%2Fnews_view.php%3Fuid%3D202612101448406110",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F015%2F0005364240%3Fsid%3D102&originallink=https%3A%2F%2Fwww.hankyung.com%2Farticle%2F202612102108O",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F009%2F0005776075%3Fsid%3D103&originallink=https%3A%2F%2Fwww.mk.co.kr%2Farticle%2F12230977",
-     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F003%2F0014375850%3Fsid%3D104&originallink=https%3A%2F%2Fwww.newsis.com%2Fview%2FNISX20261210_0003903605"
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F081%2F0003707770%3Fsid%3D102&originallink=https%3A%2F%2Fwww.seoul.co.kr%2Fnews%2Fsociety%2Fhealth-medical%2F2026%2F12%2F10%2F20261210500160%3Fwlog_tag3%3Dnaver",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F656%2F0000195131%3Fsid%3D102&originallink=https%3A%2F%2Fwww.daejonilbo.com%2Fnews%2FarticleView.html%3Fidxno%3D2319945",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F656%2F0000195130%3Fsid%3D100&originallink=https%3A%2F%2Fwww.daejonilbo.com%2Fnews%2FarticleView.html%3Fidxno%3D2319944",
+     "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261209&st=env&sjk=2956413292649262",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F016%2F0002735372%3Fsid%3D101&originallink=https%3A%2F%2Fbiz.heraldcorp.com%2Farticle%2F10965737%3Fref%3Dnaver",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F119%2F0003164988%3Fsid%3D101&originallink=https%3A%2F%2Fwww.dailian.co.kr%2Fnews%2Fview%2F1725729%2F%3Fsc%3DNaver",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F016%2F0002735370%3Fsid%3D103&originallink=https%3A%2F%2Fbiz.heraldcorp.com%2Farticle%2F10965735%3Fref%3Dnaver",
+     "https://daily-insight-blush.vercel.app/api/thumbnail?link=https%3A%2F%2Fn.news.naver.com%2Fmnews%2Farticle%2F079%2F0004219022%3Fsid%3D102&originallink=https%3A%2F%2Fwww.nocutnews.co.kr%2Fnews%2F6620055%3Futm_source%3Dnaver%26utm_medium%3Darticle%26utm_campaign%3D20261210150814"
     ],
     "origin": "https://daily-insight-blush.vercel.app/"
    }
