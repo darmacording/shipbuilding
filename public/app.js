@@ -179,7 +179,7 @@
         <article class="card">
           <h3>${esc(it.title)}</h3>
           ${it.body ? `<div class="body clamp" data-clamp>${esc(it.body)}</div><button class="act" type="button" data-expand style="margin-top:6px">전체 보기</button>` : ""}
-          ${(it.images || []).slice(0, 4).map((src) => `<img class="figure" loading="lazy" src="${esc(safeUrl(src))}" alt="">`).join("")}
+          ${(it.images || []).map((src, n) => `<a href="${esc(safeUrl(src))}" target="_blank" rel="noopener noreferrer"><img class="figure" loading="lazy" src="${esc(safeUrl(src))}" alt="${esc(it.title)} ${n + 1}면"></a>`).join("")}
           ${it.attachments?.length ? `<div class="files">${it.attachments.map((f) => `<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener noreferrer">📎 ${esc(f.name)}</a>`).join("")}</div>` : ""}
           <div class="actions">${linkBtn(it.url, "원문 게시글")}${copyBtn(reg(`${it.title}\n${it.url}`))}</div>
         </article>`).join("");

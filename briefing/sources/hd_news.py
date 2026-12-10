@@ -90,7 +90,12 @@ def dedupe(articles: list[dict]) -> list[dict]:
         dup = next((k for k in kept if similar(k["title"], a["title"])), None)
         if dup is None:
             kept.append(a)
-        else:
+            continue
+        # 같은 기사가 여러 검색어에 걸린 경우(같은 URL 또는 같은 언론사·제목)는 '같은 내용 기사'에 넣지 않음
+        seen_urls = {dup["url"], *(r["url"] for r in dup.get("related", []))}
+        seen_keys = {(_norm(dup["title"]), dup.get("press", ""))} | {
+            (_norm(r["title"]), r["press"]) for r in dup.get("related", [])}
+        if a["url"] not in seen_urls and (_norm(a["title"]), a.get("press", "")) not in seen_keys:
             dup.setdefault("related", []).append({"title": a["title"], "url": a["url"], "press": a.get("press", "")})
             if not dup.get("press") and a.get("press"):
                 dup["press"] = a["press"]

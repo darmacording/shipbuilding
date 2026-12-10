@@ -106,3 +106,59 @@ def test_build_items_extractive(monkeypatch):
     items, used = hd_news.build_items(arts, enrich=False)
     assert used == "extractive"
     assert len(items[0]["summary"]) == 3 and items[0]["tags"] == ["HD현대삼호"]
+
+
+def test_today_word_is_not_a_date():
+    assert find_dates("오늘의 경제 뉴스", TODAY) == []
+
+
+def test_insight_loading_placeholder_is_not_completed():
+    import pytest
+    from briefing.http import FetchError
+    html = '<html><body><h1>DAILY INSIGHT</h1><div class="card"><h3>뉴스를 불러오는 중</h3><p>DAILY INSIGHT</p></div></body></html>'
+    arts, _, _ = daily_insight.extract(html, "https://x.vercel.app/")
+    assert arts == []
+    with pytest.raises(FetchError):
+        daily_insight.parse(html, "https://x.vercel.app/", TODAY)
+
+
+def test_insight_from_rendered_api_json():
+    api = '{"date":"2026-12-10","news":[{"title":"A 기사","url":"https://a/1","summary":"s1","category":"증시"},' \
+          '{"title":"B 기사","url":"https://a/2","summary":"s2","category":"증시"},' \
+          '{"title":"C 기사","url":"https://a/3","summary":"s3","category":"산업"}]}'
+    res = daily_insight.from_render("<html><body>뉴스</body></html>",
+                                    [("https://x.vercel.app/api/config", '{"a":1}'), ("https://x.vercel.app/api/news", api)],
+                                    "https://x.vercel.app/", TODAY)
+    assert res.found and [i["title"] for i in res.items] == ["A 기사", "B 기사", "C 기사"]
+    assert res.meta["api_url"] == "https://x.vercel.app/api/news"
+    stale = daily_insight.from_render("<html></html>", [("u", api)], "https://x.vercel.app/", date(2026, 12, 11))
+    assert not stale.found
+
+
+def test_hhiun_image_post_drops_meta_body():
+    html = """<div class="board_view"><div class="view_content">2026년 12월 10일 일간조선해양 조사통계부장 2026-12-10 08:33 조회 22 댓글 0
+    <img src="https://s3/x/1.jpg"><img src="https://s3/x/2.jpg"></div></div>"""
+    d = hhiun.parse_detail(html, BOARD + "2816369/")
+    assert d["body"] == "" and d["images"] == ["https://s3/x/1.jpg", "https://s3/x/2.jpg"]
+
+
+def test_dedupe_same_article_from_multiple_keywords():
+    t = datetime(2026, 12, 10, 9, tzinfo=KST)
+    a = {"title": "통합 HD현대重 1년 함정 수주는 숙제", "url": "https://g/1", "press": "뉴스웨이", "published": t, "snippet": ""}
+    kept = hd_news.dedupe([dict(a), dict(a), dict(a, url="https://g/2", press="다른신문")])
+    assert len(kept) == 1
+    assert [r["press"] for r in kept[0]["related"]] == ["다른신문"]
+
+
+def test_pick_gemini_model():
+    from briefing.summarize import pick_gemini_model
+    gen = ["generateContent"]
+    models = [{"name": f"models/{n}", "supportedGenerationMethods": gen} for n in
+              ["gemini-2.0-flash", "gemini-3.0-flash", "gemini-3.0-flash-lite", "gemini-3.5-flash-preview-11-2026",
+               "gemini-3.0-pro", "gemini-3.0-flash-001"]]
+    models.append({"name": "models/text-embedding-004", "supportedGenerationMethods": ["embedContent"]})
+    assert pick_gemini_model(models, "gemini-2.5-flash") == "gemini-3.0-flash"
+    assert pick_gemini_model(models, "gemini-2.0-flash") == "gemini-2.0-flash"
+    only_preview = [{"name": "models/gemini-4.0-flash-preview", "supportedGenerationMethods": gen}]
+    assert pick_gemini_model(only_preview, "x") == "gemini-4.0-flash-preview"
+    assert pick_gemini_model([], "x") is None

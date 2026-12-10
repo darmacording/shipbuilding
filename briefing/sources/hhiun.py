@@ -103,7 +103,10 @@ def parse_detail(html: str, url: str) -> dict:
         for p in best.find_all(["p", "div", "li", "tr"]):
             p.append("\n")
         body = clean_text(best.get_text())
-    return {"body": truncate(body, 8000), "attachments": attachments[:20], "images": images[:10]}
+    if images and len(body) < 300 and re.search(r"(조회|댓글)\s*\d+", body):
+        # 스크랩 이미지가 본문인 게시글: 남은 텍스트는 제목·작성자·조회수 같은 메타정보뿐
+        body = ""
+    return {"body": truncate(body, 8000), "attachments": attachments[:20], "images": images[:40]}
 
 
 def _needs_login(html: str) -> bool:

@@ -35,7 +35,8 @@ def parse_iso(value: str) -> datetime | None:
 _FULL = re.compile(r"(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})")
 _SHORT = re.compile(r"(?<![\d.])(\d{2})[.\-/](\d{1,2})[.\-/](\d{1,2})(?![\d])")
 _MONTH_DAY = re.compile(r"(\d{1,2})\s*월\s*(\d{1,2})\s*일")
-_RELATIVE = re.compile(r"(\d+\s*(초|분|시간)\s*전|방금|오늘|today)", re.IGNORECASE)
+# 주의: "오늘"/"today" 는 "오늘의 뉴스" 같은 제목에 흔해서 날짜로 보지 않음
+_RELATIVE = re.compile(r"(\d+\s*(초|분|시간)\s*전|방금)")
 _TIME_ONLY = re.compile(r"^\s*\d{1,2}:\d{2}(:\d{2})?\s*$")
 
 
@@ -50,7 +51,7 @@ def find_dates(text: str, today: date) -> list[date]:
     """텍스트에 등장하는 날짜들을 찾는다.
 
     지원: 2026-12-10, 2026.12.10, 2026/12/10, 2026년 12월 10일, 26.12.10,
-    12월 10일(올해로 간주), 'N시간 전'/'방금'/'오늘'(당일), '09:12' 단독(게시판의 당일 표기).
+    12월 10일(올해로 간주), 'N시간 전'/'방금'(당일), '09:12' 단독(게시판의 당일 표기).
     """
     found: list[date] = []
     if not text:
