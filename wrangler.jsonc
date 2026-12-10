@@ -6,6 +6,12 @@
   "compatibility_date": "2026-06-01",
   // 데이터 커밋마다 자동 재배포되므로, 대시보드에서 넣은 변수가 지워지지 않게 유지
   "keep_vars": true,
+  // [지금 업데이트] 버튼이 실행할 저장소/브랜치 (비밀 아님).
+  // ADMIN_KEY, GH_DISPATCH_TOKEN 은 대시보드 Settings → Variables and Secrets 에 'Secret' 으로 추가.
+  "vars": {
+    "GH_REPO": "darmacording/shipbuilding",
+    "GH_REF": "claude/dazzling-newton-iczvsg"
+  },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS"
