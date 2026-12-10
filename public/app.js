@@ -286,8 +286,8 @@
         localStorage.setItem("briefing.adminKey", key);
         toast("업데이트를 요청했습니다. 2~3분 후 자동 반영됩니다.", 3500);
         setTimeout(refreshLatest, 150000);
-      } else if (r.status === 404 || r.status === 405) {
-        // 서버 함수가 없는 호스팅(예: 정적 배포) → GitHub Actions 수동 실행 페이지로
+      } else if (r.status === 404 || r.status === 405 || r.status === 500) {
+        // 서버 함수가 없거나 환경변수 미설정(500) → GitHub Actions 수동 실행 페이지로
         if (CFG.actionsUrl) window.open(CFG.actionsUrl, "_blank", "noopener");
       } else {
         toast(`요청 실패 (${r.status})`);
