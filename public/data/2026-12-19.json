@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "date_label": "2026년 12월 19일 (토)",
- "generated_at": "2026-12-19T11:59:52+09:00",
+ "generated_at": "2026-12-19T18:44:55+09:00",
  "sources": {
   "hd": {
    "key": "hd",
@@ -462,13 +462,13 @@
   "hhiun": {
    "key": "hhiun",
    "label": "일간조선해양",
-   "status": "PENDING",
-   "attempts": 1,
+   "status": "MISSED",
+   "attempts": 2,
    "items": [],
-   "last_checked": "2026-12-19T11:59:52+09:00",
+   "last_checked": "2026-12-19T18:44:55+09:00",
    "completed_at": null,
-   "next_retry": "2026-12-19T13:00+09:00",
-   "message": "당일 게시물 없음 (최신: 규정·규칙)",
+   "next_retry": null,
+   "message": "금일 미발행 또는 업데이트 대기 중 (당일 게시물 없음 (최신: 규정·규칙))",
    "meta": {}
   },
   "economy": {
