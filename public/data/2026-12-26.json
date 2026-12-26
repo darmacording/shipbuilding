@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-26",
+ "date_label": "2026년 12월 26일 (토)",
+ "generated_at": "2026-12-26T12:44:52+09:00",
+ "sources": {
+  "hd": {
+   "key": "hd",
+   "label": "HD현대 그룹",
+   "status": "COMPLETED",
+   "attempts": 1,
+   "items": [
+    {
+     "title": "삼성·LG·SK·HD현대 뭉친 ’K-휴머노이드 연합’…미·중 피지컬 AI 공세 뚫나 By FinancialPost",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TVTBFMkgxQjZYMWdTRjQ2dngySnd3Z01xOHNkYmtkY1h1NWkyQ0Q0N0U0bWdTY1RONnRldU9zMkY2UWhFTHlRV3I0eExzVDhJZVY1Y2w3WGNhc3l3dXhqSjVpSXhwUF80bUNCLXhOMXM?oc=5",
+     "press": "Investing.com 한국어",
+     "published": "2026-12-26T07:46:00+09:00",
+     "tags": [
+      "HD현대"
+     ],
+     "related": [
+      {
+       "title": "삼성·LG·SK·HD현대 뭉친 'K-휴머노이드 연합'…미·중 피지컬 AI 공세 뚫나",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2ZVloR2hkS0JEMUg3aUE0dElpVEdXT1BuUGRFMjNpNzExNVVWZDRpWVVpc05HWFhUbWxLS05NUExwd2F4Y0ozd3Ayc2VjRVktaHdfaHVHWWFINEJyMHZlZ2hGOEFZdUxaNElESlJZYklhQ3E3?oc=5",
+       "press": "파이낸셜포스트"
+      }
+     ]
+    },
+    {
+     "title": "HD현대重, 크로아티아 '이스크라'와 회동…2.4조 초계함 수주 공략",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RaXhvbURrLVhOMWpBSDREb3J0OTZTcGMxOXBEZDV6VFotMzc0bENYeHp1ay1ZMk9DT3FVX2dhbDFCUWgxcGd3YUtjX1NhZGxseTV5amE0c2VPYnQ2c1JtTVJwSQ?oc=5",
+     "press": "더구루",
+     "published": "2026-12-26T07:00:16+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "한화오션·HD현대중공업, '국내 핵잠·그리스 잠수함 수주전' 두 관문 앞에 섰다",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNU1XRFNxcTJ2dHpvakxQVTJVcFdWbktBRHpkLWpsQUd3NThEOXZQTDAwMHdwRUlGb0pLYzZlMjFVWHlDY3hPVTRTc0lJOV9HdEwtNGlYUENsY3lXU2xFWDJhX3NzdWl2dFhMbXBTbWR6NHpOQVIyZmd2S29DYXZ5NVpMQ3ZhUQ?oc=5",
+     "press": "글로벌이코노믹",
+     "published": "2026-12-26T03:35:00+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대중공업 건조 2400톤급 필리핀 첫 원해경비함 현지 도착",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSURwS2FpeWs5MlNmZzFIdXQteEtHWURqOEtrTUQtaFNpc2xMdEk1OS1MWUw5d2lhN3duQ2NoaFN3dVF5MC04aXAxNnBITm94ZlNVeDFiZks1Sl9VRzl4NHZCNkRHTjcyX1BYcW40Slk?oc=5",
+     "press": "리드경제",
+     "published": "2026-12-26T00:36:00+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대중공업 '크리스마스 축제로 지역 어린이들에게 꿈과 희망' 선물",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0UC1xRl9UWmsyWE9fcEZibkNGRGU4MmtwdDQ3SWdXZU1SN2VyeU9zd0ZOb0N0UTIwblVrNTE3T3dTTlRnRFh0ZHBQZzJqSHhDOUhVcTBuTURkZ2FxQXJjejI5cVpsNTg?oc=5",
+     "press": "전국구직노조신문",
+     "published": "2026-12-25T18:22:17+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "307조원 몰린 미국 IPO 시장…한미반도체·HD현대일렉트릭 주목",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YYWJaYk9DQXdFUDVwNVM2c3d5NUlDakhHcjN0NlVOcWtzUDBtWmdGdGJlQ3Zfdm1EV3VNTHpHbG5KV0Y4VXpiM2QybTZZQnV2VzQwSDkyX2N5YVpoRDlndGdQUkZRRGQ1eFZUU01BSkp1WVXSAXdBVV95cUxPLWswR3M2LTJoMVhMNEowTndZZms3UXdyTjdlXzdkZzVYa2gyWTZrTkVsVHBqcHVhaU15X0U3SHgxWERVRWFjYjFUTUw1MHBselhMMmRkNnlnYnRKN1c0ZEg5QWZnZ2hNVlJ5dURfVmw2SDFxRTF6OA?oc=5",
+     "press": "핀포인트뉴스",
+     "published": "2026-12-25T17:13:46+09:00",
+     "tags": [
+      "HD현대일렉트릭"
+     ]
+    },
+    {
+     "title": "HD현대중공업, 군산조선소 7800억 매각 ‘석 달 연기’…전북경제 회복 '관심'",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RTnJtaGVVTUpxeEs5aHNLQUcxUVd3cnZuX2ZhZDd0X05MQVFraUNyeENhbHliNm9rdnEtd3J1eWVZSkdxbXc4VGx6dFlQYVRMZElEekNvVmNVRS12OU5uQ2xCMDRxeHRkS0RNNA?oc=5",
+     "press": "공뉴스",
+     "published": "2026-12-25T14:58:38+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    }
+   ],
+   "last_checked": "2026-12-26T12:44:52+09:00",
+   "completed_at": "2026-12-26T12:44:52+09:00",
+   "next_retry": null,
+   "message": "",
+   "meta": {
+    "summarizer": "gemini:gemini-3.8-flash+extractive",
+    "keywords": [
+     "HD현대",
+     "HD한국조선해양",
+     "HD현대중공업",
+     "HD현대삼호",
+     "HD현대미포",
+     "HD현대일렉트릭",
+     "HD현대사이트솔루션"
+    ]
+   }
+  },
+  "hhiun": {
+   "key": "hhiun",
+   "label": "일간조선해양",
+   "status": "PENDING",
+   "attempts": 1,
+   "items": [],
+   "last_checked": "2026-12-26T12:44:52+09:00",
+   "completed_at": null,
+   "next_retry": "2026-12-26T13:00+09:00",
+   "message": "당일 게시물 없음 (최신: 규정·규칙)",
+   "meta": {}
+  },
+  "economy": {
+   "key": "economy",
+   "label": "주요 경제뉴스",
+   "status": "COMPLETED",
+   "attempts": 1,
+   "items": [
+    {
+     "title": "[中 화장품 시장 리포트 종합] 중국 화장품 수출 30% 성장…수입·수출 ...",
+     "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313569",
+     "category": "경제",
+     "published": "2026.12.26 12:16"
+    },
+    {
+     "title": "“이젠 간식 사 먹기도 겁나네”…겨울철 인기 먹거리 가격 얼마나 올랐...",
+     "url": "https://www.sedaily.com/article/20131147?ref=naver",
+     "category": "경제",
+     "published": "2026.12.26 12:11"
+    },
+    {
+     "title": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화",
+     "url": "https://news.jtbc.co.kr/article/NB12334907?influxDiv=NAVER",
+     "category": "경제",
+     "published": "2026.12.26 12:08"
+    },
+    {
+     "title": "[전규열의 경제포커스] 끝나지 않은 인플레이션, 더 길어지는 고금리",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751710",
+     "category": "경제",
+     "published": "2026.12.26 12:00"
+    },
+    {
+     "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
+     "url": "https://www.newspim.com/news/view/20261224001115",
+     "category": "경제",
+     "published": "2026.12.26 12:00"
+    },
+    {
+     "title": "“할인할 때 먹거리 쟁여야죠” …영국의 씁쓸한 연말",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01292326645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "category": "경제",
+     "published": "2026.12.26 11:57"
+    },
+    {
+     "title": "[초점] 현대차 인도 부품 현지화 83%…한국 중소기업의 활로는",
+     "url": "https://www.g-enews.com/view.php?ud=2026122611523248999a1f309431_1",
+     "category": "경제",
+     "published": "2026.12.26 11:56"
+    },
+    {
+     "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리...",
+     "url": "https://biz.heraldcorp.com/article/10980281?ref=naver",
+     "category": "경제",
+     "published": "2026.12.26 11:51"
+    },
+    {
+     "title": "유로존 내년 물가, 에너지 충격 따라 2.5~5.5% 갈린다",
+     "url": "https://www.g-enews.com/view.php?ud=2026122611481573299a1f309431_1",
+     "category": "경제",
+     "published": "2026.12.26 11:50"
+    },
+    {
+     "title": "日 도쿄 물가 18개월 만에 최고…日 추가 금리 인상 압박",
+     "url": "https://www.g-enews.com/view.php?ud=2026122611444794729a1f309431_1",
+     "category": "경제",
+     "published": "2026.12.26 11:48"
+    },
+    {
+     "title": "고려아연·현대비앤지스틸 8~9%대 하락…비철금속주 전반 무거운 흐름",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639292",
+     "category": "금융",
+     "published": "2026.12.26 12:16"
+    },
+    {
+     "title": "[전규열의 경제포커스] 끝나지 않은 인플레이션, 더 길어지는 고금리",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751710",
+     "category": "금융",
+     "published": "2026.12.26 12:00"
+    },
+    {
+     "title": "[한국경제 판 바뀌었다②] 돈의 흐름이 바뀌었다…금융, AI·자본시장 중...",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=761068",
+     "category": "금융",
+     "published": "2026.12.26 12:00"
+    },
+    {
+     "title": "전고체배터리주 동반 내림…대주전자재료·한농화성 1~2%대, 삼성SDI 1%대",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639291",
+     "category": "금융",
+     "published": "2026.12.26 11:56"
+    },
+    {
+     "title": "증권사 문턱 낮아지자 고개 든 '빚투'…신용융자 26조 재돌파",
+     "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372911",
+     "category": "금융",
+     "published": "2026.12.26 11:46"
+    },
+    {
+     "title": "[NZSI INDEX] 2026년 12월24일… 투자의 본질은 최대의 안전마진과 기다림...",
+     "url": "https://www.the-today.com/news/articleView.html?idxno=95746",
+     "category": "금융",
+     "published": "2026.12.26 11:42"
+    },
+    {
+     "title": "루닛 24%대 하락에 의료AI·헬스케어주 전반 약세…뷰노 6%대 내려",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639299",
+     "category": "금융",
+     "published": "2026.12.26 11:40"
+    },
+    {
+     "title": "中 지방정부, 숨은 빚 갚을 6조위안 채권 발행 사실상 마쳐",
+     "url": "https://www.g-enews.com/view.php?ud=2026122611325635579a1f309431_1",
+     "category": "금융",
+     "published": "2026.12.26 11:36"
+    },
+    {
+     "title": "'빚투' 15거래일 연속 증가…투자자예탁금 88조원대로 감소",
+     "url": "https://www.jasm.co.kr/news/view/329203/?sc=Naver",
+     "category": "금융",
+     "published": "2026.12.26 11:26"
+    },
+    {
+     "title": "현대해상·한화손해보험 2%대 하락…손해보험주 약세 우위, 흥국화재 1%...",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639298",
+     "category": "금융",
+     "published": "2026.12.26 11:26"
+    },
+    {
+     "title": "미국 첨단 AI 반도체 대 중국 수출통제 강화…기술 격차 현재 6개월에서...",
+     "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449254",
+     "category": "기업",
+     "published": "2026.12.26 12:18"
+    },
+    {
+     "title": "［자동차 인사이드］日 車업계 中투자 478억엔 순회수…닛산·기아 수출...",
+     "url": "https://www.g-enews.com/view.php?ud=2026122612080382992bd56fbc3c_1",
+     "category": "기업",
+     "published": "2026.12.26 12:16"
+    },
+    {
+     "title": "지식재산처, 대한민국 세계 4번째 특허등록 300만호 달성",
+     "url": "https://www.kukinews.com/article/view/kuk202612260004?mtm_campaign=naver",
+     "category": "기업",
+     "published": "2026.12.26 12:16"
+    },
+    {
+     "title": "AI 신약개발 시장 연 30% 성장…“바이오벤처 지원 확대해야”",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612260020",
+     "category": "기업",
+     "published": "2026.12.26 12:04"
+    },
+    {
+     "title": "트럼프 코인에 베팅했던 UAE 왕족, 은행 사업에서도 손 뗐다",
+     "url": "https://www.hankyung.com/article/202612262875i",
+     "category": "기업",
+     "published": "2026.12.26 12:01"
+    },
+    {
+     "title": "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조",
+     "url": "https://www.etnews.com/20261223000117",
+     "category": "기업",
+     "published": "2026.12.26 12:01"
+    },
+    {
+     "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
+     "url": "https://www.newspim.com/news/view/20261224001115",
+     "category": "기업",
+     "published": "2026.12.26 12:00"
+    },
+    {
+     "title": "반도체 대박은 우리 몫, 나랏빚은 자녀 몫…'K보너스'의 함정",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=398458",
+     "category": "기업",
+     "published": "2026.12.26 12:00"
+    },
+    {
+     "title": "[한국경제 판 바뀌었다②] 돈의 흐름이 바뀌었다…금융, AI·자본시장 중...",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=761068",
+     "category": "기업",
+     "published": "2026.12.26 12:00"
+    },
+    {
+     "title": "40살에 주식 시작해 7년 만에 16억…48세에 퇴사한 日공무원",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01295606645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "category": "기업",
+     "published": "2026.12.26 11:57"
+    },
+    {
+     "title": "‘138억 부동산 부자’ 수지, 집안일이 취미인 이유 있었네 “깨끗하진...",
+     "url": "https://www.newsen.com/news_view.php?uid=202612261206082410",
+     "category": "부동산",
+     "published": "2026.12.26 12:07"
+    },
+    {
+     "title": "원룸·오피스텔 거주자 56.5% 무료배달 이용...1인 가구 배달비 부담 민...",
+     "url": "https://www.m-economynews.com/news/article.html?no=74825",
+     "category": "부동산",
+     "published": "2026.12.26 12:02"
+    },
+    {
+     "title": "원룸 오피스텔 거주자 57%, 배달음식 주문시 무료배달 이용",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026122611423243891",
+     "category": "부동산",
+     "published": "2026.12.26 11:47"
+    },
+    {
+     "title": "단양군, 어상천초 공공임대주택 5세대 준공…내년 1월 29일까지 모집",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793253",
+     "category": "부동산",
+     "published": "2026.12.26 11:46"
+    },
+    {
+     "title": "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\"",
+     "url": "https://view.asiae.co.kr/article/2026122416323249527",
+     "category": "부동산",
+     "published": "2026.12.26 11:30"
+    },
+    {
+     "title": "올해 마지막 주 전국 3천432가구 분양…수도권 5개 단지 공급",
+     "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992214",
+     "category": "부동산",
+     "published": "2026.12.26 11:10"
+    },
+    {
+     "title": "\"바다 돌려드립니다\"…인천 내항 재개발 첫 삽",
+     "url": "http://www.yonhapnewstv.co.kr/news/MYH20261226110900rS4",
+     "category": "부동산",
+     "published": "2026.12.26 11:10"
+    },
+    {
+     "title": "문경시, 경북도 주택행정 평가 최우수상 수상",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=735410",
+     "category": "부동산",
+     "published": "2026.12.26 11:10"
+    },
+    {
+     "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
+     "url": "https://www.yna.co.kr/view/AKR20261225062800030?input=1195m",
+     "category": "부동산",
+     "published": "2026.12.26 11:08"
+    },
+    {
+     "title": "'반포 로또' 디에치 반포124 내달 4일 분양 시작…25일 갤러리 개관",
+     "url": "https://www.public25.com/news/articleView.html?idxno=60946",
+     "category": "부동산",
+     "published": "2026.12.26 11:06"
+    }
+   ],
+   "last_checked": "2026-12-26T12:44:52+09:00",
+   "completed_at": "2026-12-26T12:44:52+09:00",
+   "next_retry": null,
+   "message": "",
+   "meta": {
+    "via": "category-cards",
+    "origin": "https://daily-insight-blush.vercel.app/"
+   }
+  },
+  "editorial": {
+   "key": "editorial",
+   "label": "주요 사설",
+   "status": "COMPLETED",
+   "attempts": 1,
+   "items": [
+    {
+     "title": "2026년 12월 26일 주요 신문 사설 브리핑｜미중 반도체·로봇 수출 통제와 30대 순자산",
+     "url": "https://blog.naver.com/kimbob0821/224531100492",
+     "mobile_url": "https://m.blog.naver.com/kimbob0821/224531100492",
+     "published": "2026-12-26T08:10:00+09:00",
+     "summary": "01 · 반도체와 로봇 수출 통제, 전기차 경쟁 로봇을 조립하는 데 꼭 필요한 부품 하나가 늦게 온다면, 나머지 부품을 다 갖춰도 제때 납품할 수 있을까요? 동아일보는 우리 기업이 직접 만들어야 할 부품을, 매일경제는 납품이 늦어질 때 대신 구할 곳을 짚었습니다. 한국경제는 수출 규제가 오히려 중국의 기술 자립을 앞당길 가능성까지 살폈습니다. 전기차 수요가 되살아난다면 02 · 30대 순자산과 육아, 동네 가게의 연말 첫 월급을 받은 뒤 저축을 시작하고, 집을 구하고, 아이를 키우기까지 어떤 비용이 가장 부담스러우셨나요? 세 신문이 가계의 자산과 일자리, 소비를 각각 들여다봤습니다. 가정의 지출이 줄면 동네 상권은 이어 읽기　.......",
+     "body": "KIMBOB · 2026년 12월 26일\n오늘의 신문 사설, 함께 읽기\n8개 매체 · 사설 18편\n오늘의 읽을거리\n01 · 반도체와 로봇 수출 통제, 전기차 경쟁 (4편)\n02 · 30대 순자산과 육아, 동네 가게의 연말 (3편)\n03 · 국민연금과 공공기관, 금융감독의 기준 (3편)\n04 · 국가자격시험과 AI 부정행위 검증 (1편)\n05 · 대법원장 탄핵소추와 대학생들의 목소리 (4편)\n06 · 두 무죄 판결을 읽는 서로 다른 질문 (2편)\n07 · 접경 지역의 성탄 행사와 안보 (1편)\n밑줄 친 제목을 누르면 원문이 열립니다.\n​\n01 · 반도체와 로봇 수출 통제, 전기차 경쟁\n로봇을 조립하는 데 꼭 필요한 부품 하나가 늦게 온다면, 나머지 부품을 다 갖춰도 제때 납품할 수 있을까요?\n동아일보는 우리 기업이 직접 만들어야 할 부품을, 매일경제는 납품이 늦어질 때 대신 구할 곳을 짚었습니다. 한국경제는 수출 규제가 오히려 중국의 기술 자립을 앞당길 가능성까지 살폈습니다.\n​\n동아일보 · 12월 25일\n‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야\n동아일보는 중국에 공장을 둔 국내 반도체 기업은 장비를 들여오는 데, 로봇을 연구하는 대학과 기업은 핵심 부품을 구하는 데 어려움을 겪을 수 있다고 봤습니다. 정부는 미국과 예외 적용을 협의하고 기업은 정밀 제조 기술을 살려 로봇 부품과 소프트웨어를 직접 개발하자고 제안했습니다.\n매일경제 · 12월 25일\n中 로봇·희토류 수출통제는 K제조업의 아킬레스건\n매일경제는 희토류 수출이 전면 중단되지 않아도 허가 심사가 늦어지면 자석 등 핵심 부품을 제때 받지 못해 생산이 멈출 수 있다고 우려했습니다. 원료와 로봇 부품을 여러 곳에서 조달하고 국내 생산 능력도 키우자고 제안했습니다.\n한국경제 · 12월 25일 (26일 수정)\n美·中 '반도체 충돌'…정부·기업 비상한 각오로 대비해야\n한국경제는 미국의 수출 규제로 중국의 반도체 추격이 늦어질 수도, 반대로 중국이 자체 기술 개발을 서두를 수도 있다고 분석했습니다. 두 경우 모두 국내 기업은 기술 격차를 벌리고 정부는 장비 업체까지 고려해 통상 협상에 나서야 한다고 봤습니다.\n​\n전기차 수요가 되살아난다면\n​\n동아일보 · 12월 25일\n끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움\n동아일보는 중저가 모델이 늘고 구매 지원이 확대되면서 주춤했던 전기차 수요가 회복될 조짐을 보인다고 분석했습니다. 국내 업체가 중국과의 경쟁에서 앞서려면 품질과 안전을 지키면서 개발 기간을 줄이고 자율주행과 소프트웨어 기술을 키워야 한다고 제안했습니다.\n​\n02 · 30대 순자산과 육아, 동네 가게의 연말\n첫 월급을 받은 뒤 저축을 시작하고, 집을 구하고, 아이를 키우기까지 어떤 비용이 가장 부담스러우셨나요? 세 신문이 가계의 자산과 일자리, 소비를 각각 들여다봤습니다.\n​\n경향신문 · 12월 25일\n10년 전보다 쪼그라든 30대 순자산, 이래도 구조개혁 머뭇거릴텐가\n경향신문은 2016년과 2024년의 30대 가구를 비교해 보니 평균 순자산이 줄었고, 집값 상승의 혜택도 고르게 돌아가지 않았다고 짚었습니다. 일해서 번 돈으로 자산을 마련할 수 있도록 소득 기반을 넓히고 주택 공급과 금융 이용 여건을 개선해야 한다고 주장했습니다.\n국민일보 · 12월 26일\n출산율 반등, 기업의 역할 더 커져야\n국민일보는 출산지원금을 받은 뒤에도 부모가 일터에 남을 수 있는지가 중요하다고 봤습니다. 중소기업에서도 육아휴직과 유연근무를 쓸 수 있게 돕고, 아이를 키우느라 승진에서 불이익을 받는 관행을 바꾸자고 했습니다.\n​\n가정의 지출이 줄면 동네 상권은\n​\n한겨레 · 12월 25일\n경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 활력 살릴 대책 절실\n한겨레는 일부 경제지표가 좋아져도 외식과 장보기에 쓰는 돈이 줄어 동네 식당과 가게는 연말 특수를 느끼기 어렵다고 봤습니다. 소비 지원의 혜택이 영세 점포에 닿는지 살피고, 빚을 갚기 어려운 자영업자에게 채무 조정과 고금리 대출 갈아타기를 지원하자고 제안했습니다.\n​\n이어 읽기　 12월 25일 · 개인사업자 연체율과 청년 자산 격차\n​\n03 · 국민연금과 공공기관, 금융감독의 기준\n연금 운용의 원칙을 바꿀 때, 공공기관의 이전지를 정할 때, 금융회사의 새 대표를 뽑을 때 어떤 기준을 먼저 설명해야 하는지 살펴봅니다.\n​\n한국경제 · 12월 25일 (26일 수정)\n국민연금 국내주식한도 축소…시황 좇는 자산배분 계속할 건가\n한국경제는 주가가 오를 때 넓혔던 국내 주식 보유 범위를 시황이 바뀌자 다시 좁히면 가입자가 운용 원칙을 신뢰하기 어렵다고 지적했습니다. 노후 소득을 뒷받침할 장기 수익을 기준으로 자산 배분 원칙을 세우고 일관되게 적용하자고 했습니다.\n한국경제 · 12월 25일 (26일 수정)\n반발 거센 공공기관 이전…3~4개 지역으로 집중 검토하길\n한국경제는 서로 긴밀히 협력해야 하는 금융기관들이 여러 지역으로 흩어지면 업무 효율이 떨어질 수 있다고 지적했습니다. 이전 기관을 서너 곳의 거점에 모으는 방안을 검토하고 관련 산업과 직원 가족이 정착할 생활 여건도 함께 갖추자고 제안했습니다.\n조선일보 · 12월 26일\n심판이 선수로 직행하는 ‘신종 낙하산’의 출현\n조선일보는 금융회사 제재를 심의하던 금융감독원 간부가 농협금융지주 회장에 내정된 사례를 들었습니다. 감독을 받던 곳으로 곧장 옮기면 이전 결정의 공정성과 후임자의 감독이 모두 의심받을 수 있다며 취업 승인에 반대했습니다.\n​\n이어 읽기　 12월 24일 · 공공기관 지방 이전과 지역 일자리\n​\n04 · 국가자격시험과 AI 부정행위 검증\n​\n동아일보 · 12월 25일\n“국가시험 AI 커닝 의심 8901명”… 엄두도 못 내게 발본색원을\n수치 확인 · 고용노동부의 12월 24일 설명에 따르면 8,901명은 추가 검증 대상으로 추린 인원입니다. 이 단계에서 부정행위 여부가 확인된 것은 아닙니다.\n동아일보는 자격시험을 통과한 사람이 건설·소방 등 안전을 책임지는 만큼 부정행위 여부를 철저히 조사해야 한다고 주장했습니다. 시험 중 첨단 기기를 이용한 부정을 막고 특이한 답안 패턴을 사후에 검증할 체계도 갖추자고 했습니다.\n​\n05 · 대법원장 탄핵소추와 대학생들의 목소리\n중앙일보는 학생들이 결론을 내린 과정을 살폈습니다. 조선일보와 매일경제는 정치권의 답변을, 경향신문은 헌법재판소가 심리할 쟁점을 짚었습니다.\n​\n중앙일보 · 12월 26일\n청년들 ‘앙시앙 레짐’ 된 86정치에 종언 고하다\n중앙일보는 학생들이 탄핵소추안 원문을 찾아 읽고 반대 의견을 들으며 총회에서 결론을 낸 과정에 주목했습니다. 민주화 운동을 이끌었던 세대의 정치인들이 청년들의 문제 제기를 진영 논리로만 해석해서는 안 된다고 주장했습니다.\n조선일보 · 12월 26일\n성난 민심 앞에서도 말장난 시간 끌기로 뭉개겠다는 건가\n조선일보는 각 대학에서 학생들이 자발적으로 의견을 모은 과정에 주목하며 집회의 배후를 의심하는 여권 일각의 태도를 비판했습니다. 겨울방학이 시작되면 반발이 잦아들 것이라 기대하다가는 청년층이 정치권에 보낸 경고를 놓칠 수 있다고 봤습니다.\n매일경제 · 12월 25일\n\"국민 목소리 귀 기울이는 게 정치\"… 李, 탄핵반대 민심에 답할 때\n매일경제는 성탄절 메시지에서 국민의 목소리를 듣겠다고 한 대통령이 대법원장 탄핵소추에 반대하는 여론에도 답해야 한다고 주장했습니다. 헌법재판소의 판단과 별개로 여당의 결정에 대한 대통령의 입장을 설명할 수 있다고 봤습니다.\n​\n헌법재판소가 따질 쟁점\n​\n경향신문 · 12월 25일\n헌재는 대법원장 탄핵 심판 집중심리로 신속·충실하게 결론내야\n경향신문은 대법원장 직무 정지에 따른 사법부의 공백과 사회적 갈등을 줄이려면 헌법재판소가 변론을 집중해 열 필요가 있다고 봤습니다. 계엄 당시 사법부 수장의 역할과 대법관 임명 절차 등 쟁점별로 권한의 한계를 충분히 따져야 한다고 강조했습니다.\n​\n06 · 두 무죄 판결을 읽는 서로 다른 질문\n두 사설이 다룬 사건과 재판 단계가 다릅니다. 매일경제는 군 관계자의 지휘 권한을, 한겨레는 비용을 받지 않고 제공한 여론조사의 가치를 어떻게 판단할지 물었습니다.\n​\n매일경제 · 12월 25일\n내란기소 줄줄이 무죄를 '曺탄핵 탓'으로 돌리는 특검\n매일경제는 계엄 당시 군 관계자들의 지휘 권한과 특검이 낸 증거에 관해 법원이 제시한 무죄 이유를 짚었습니다. 특검이 대법원장 탄핵소추의 영향을 거론하려면 먼저 판결문에 적힌 근거부터 설명해야 한다고 비판했습니다.\n한겨레 · 12월 25일\n불법 정치자금 길 터준 윤석열 ‘공짜 여론조사 무죄’ 대법 판결\n한겨레는 대법원이 무상 여론조사 제공과 관련한 정치자금법 위반 사건에서 무죄를 확정한 근거를 살폈습니다. 비용 부담에 대한 합의를 입증하기 어렵다는 이유로 무상 서비스의 경제적 가치를 좁게 인정하면 편법 지원을 걸러내기 어렵다고 비판했습니다.\n​\n07 · 접경 지역의 성탄 행사와 안보\n​\n조선일보 · 12월 26일\n애기봉 트리 점등도 불허, 北 선의에 기대는 ‘눈치 안보’\n조선일보는 군이 안보 상황을 이유로 김포 애기봉의 야외 성탄 점등식을 허용하지 않아 행사가 실내로 축소됐다고 전했습니다. 접경 지역의 긴장을 낮추려는 조치가 북한에 잘못된 신호를 줄 수 있다며 정부의 대응을 비판했습니다.\n​\n함께 생각해 볼 질문\n부품을 제때 구하기 어려울 때, 여러분의 일터에서는 어떤 방법이 가장 도움이 됐나요? 다른 사설에서 눈길을 끈 근거가 있다면 댓글로 들려주세요.\n​\n12월 25일부터 26일 새벽까지 공개된 사설을 모았습니다. 각 요약은 해당 신문사의 견해를 정리한 것입니다."
+    }
+   ],
+   "last_checked": "2026-12-26T12:44:52+09:00",
+   "completed_at": "2026-12-26T12:44:52+09:00",
+   "next_retry": null,
+   "message": "",
+   "meta": {
+    "blog_url": "https://blog.naver.com/kimbob0821"
+   }
+  }
+ }
+}
