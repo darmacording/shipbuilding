@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "date_label": "2026년 12월 27일 (일)",
- "generated_at": "2026-12-27T12:18:35+09:00",
+ "generated_at": "2026-12-27T19:48:50+09:00",
  "sources": {
   "hd": {
    "key": "hd",
@@ -182,13 +182,13 @@
   "hhiun": {
    "key": "hhiun",
    "label": "일간조선해양",
-   "status": "PENDING",
-   "attempts": 1,
+   "status": "MISSED",
+   "attempts": 2,
    "items": [],
-   "last_checked": "2026-12-27T12:18:35+09:00",
+   "last_checked": "2026-12-27T19:48:50+09:00",
    "completed_at": null,
-   "next_retry": "2026-12-27T13:00+09:00",
-   "message": "당일 게시물 없음 (최신: 규정·규칙)",
+   "next_retry": null,
+   "message": "금일 미발행 또는 업데이트 대기 중 (당일 게시물 없음 (최신: 규정·규칙))",
    "meta": {}
   },
   "economy": {
@@ -450,13 +450,13 @@
   "editorial": {
    "key": "editorial",
    "label": "주요 사설",
-   "status": "PENDING",
-   "attempts": 1,
+   "status": "MISSED",
+   "attempts": 2,
    "items": [],
-   "last_checked": "2026-12-27T12:18:35+09:00",
+   "last_checked": "2026-12-27T19:48:50+09:00",
    "completed_at": null,
-   "next_retry": "2026-12-27T13:00+09:00",
-   "message": "당일 포스팅 없음 (최신: 2026년 12월 26일 주요 신문 사설 브리핑｜미중 반도체·로봇 수출 통제와 30대 순자산)",
+   "next_retry": null,
+   "message": "금일 미발행 또는 업데이트 대기 중 (당일 포스팅 없음 (최신: 2026년 12월 26일 주요 신문 사설 브리핑｜미중 반도체·로봇 수출 통제와 30대 순자산))",
    "meta": {}
   }
  }
