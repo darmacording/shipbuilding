@@ -1,0 +1,631 @@
+{
+ "date": "2026-12-28",
+ "date_label": "2026년 12월 28일 (월)",
+ "generated_at": "2026-12-28T12:49:17+09:00",
+ "sources": {
+  "hd": {
+   "key": "hd",
+   "label": "HD현대 그룹",
+   "status": "COMPLETED",
+   "attempts": 1,
+   "items": [
+    {
+     "title": "이상균·조민수 HD현대중공업 공동대표, 합병으로 넘어온 미포 잠수부 사망…검찰 압수수색",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQcjJOcGpBTXUyeTlFUE9ZSmY3c1dkVzdJamFwYnFkTC05NjBlSjZra2dWQm9QZWIzVURGYlhOeUh5OUVIYmtmeFVRN0Q4emhvaXg2dGtNb1BqVjd0VWpibjdid01ValXSAWtBVV95cUxNRDREbHFsQ2NSanRQSnhPajVuT1ZiTjZjU3pxY2VYTF85ang4bEctSlN2LVMtaV9aV1JoTDRUQzdRZzZJSlhQVHY2ZGRWbThmNUV1Mkx6M2FyQUt6dUtfSGNZcWJDWmpzckl6bw?oc=5",
+     "press": "CEO저널",
+     "published": "2026-12-28T11:45:00+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대삼호 잇단 노동자 사망에 대만 선주사 입 열었다…“사회적 책임 확약서 서명”",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNNDVlZUphNkc1cmxZWnVGcHdXZzhOUFhhSVZwU2JMU3U2OUtmclVrWEtELVR5UGNRdDdHZ1VoaUJIQk9yYW1yeUx3MXJqT1daUW5uc21GODJSa0RWXzdqbEJtNWVrekNCOXQ2aFRpOWFvVlkydjRkbTMwempTSy10aTNEeVBPX2NDOXRFYTBTa25zRVdDeTdYamRraWxlTEFpbDE4Ynl6a3kyaDFXV2RwTmtjbEdsQnBFTVEwVE9tZ25WUV84c2R5UHliTmZVc0N2VHNTUHhFQkhoeHBDTnkyU3VfZFhGY2Npdndjc2lzaER2Qnhsa243RTJEX2RraUZ1cjlNZkFzS25wSWF1TmdFQ3hnMlhsYXd2WTF3OE5LX1F1VWpzUktINWF6Nzc2MmJ4bUFVakJzcVNQVnlQMll2NDNkVQ?oc=5",
+     "press": "뉴스필드",
+     "published": "2026-12-28T10:55:18+09:00",
+     "tags": [
+      "HD현대삼호"
+     ]
+    },
+    {
+     "title": "삼성·LG·SK·HD현대 뭉친 'K-휴머노이드 연합'…미·중 피지컬 AI 공세 뚫나",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2ZVloR2hkS0JEMUg3aUE0dElpVEdXT1BuUGRFMjNpNzExNVVWZDRpWVVpc05HWFhUbWxLS05NUExwd2F4Y0ozd3Ayc2VjRVktaHdfaHVHWWFINEJyMHZlZ2hGOEFZdUxaNElESlJZYklhQ3E3?oc=5",
+     "press": "파이낸셜포스트",
+     "published": "2026-12-28T10:42:04+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "HD현대, 협력사 대금 100% 현금·현금성으로…안전·기술 지원도",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aVRMdGtLeS1nVFFtdnNqZ3NkU2twakdDQm16Uk81YnZNTGJpdlhITnR5T19FRng3b09SV1Fwc0ROVmZ3X3NxY09ndld4Ym8teXc?oc=5",
+     "press": "매일경제 마켓",
+     "published": "2026-12-28T10:39:04+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "HD현대중공업 군산조선소 매각 연기…내년 3월 말로 늦춰",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42MUJIQnZKem5EU0R0MDFHaWN4R01FVGswTjVhSzU0OWJBR1lDY0plbDY1b2RoUkdodUtfVDJnUk1KdWlBYThJRl9TTXViUkFOOXVKZkh2akZLME1MNmxGLWI0ZHQ1bV9Z?oc=5",
+     "press": "자본시장뉴스",
+     "published": "2026-12-28T10:37:00+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "군산조선소 매각 마무리 미룬 HD현대중공업···\"사유는 비공개, 매각 차질은 아냐\"",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iQmVRbjNxQmtES2QyN25xUWtTWHQ1Y1NUYjhXb3MySFJrQm1yY05JMGFHXzRfS01xNGdjeUhUZHMyeDB1Wm04cklmWjFYRmNFOEt1OTFGRFR2d0FwN2pYbzJlNkZxT21kZmc?oc=5",
+     "press": "서울파이낸스",
+     "published": "2026-12-28T10:17:17+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "[장중수급포착] HD현대마린솔루션, 외국인 6일 연속 순매수행진... 주가 +1.47%",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OaXFCWDRoOHZyRVJ2b1o2MjB0bl9fRXNNNzg2MzJJUFNXRFBpZjhVQmpOSllidjlVZGRsdlJXM2t5N2Y3blRVWnEtNTVHX3FQRmJyWXpwVEtBSjJY?oc=5",
+     "press": "뉴스핌",
+     "published": "2026-12-28T10:16:00+09:00",
+     "tags": [
+      "HD현대마린솔루션"
+     ]
+    },
+    {
+     "title": "HD현대중공업·한화오션·HMM도 가세…부산 유엔해양총회 힘 보탠다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IUTBoM0kzOURaTXNqWUJhX3o1RmFLUlAxdEdRc0JqTllLZ1pDaGxHNjN0bDhPaFZZYjEzcG1FOXhKU0Z4NEdhVHZtVVRwM0RNVktJMVBn?oc=5",
+     "press": "헤럴드경제",
+     "published": "2026-12-28T10:15:00+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대에너지솔루션, 국내 최초 TOPCon 수상용 모듈 탄소 1등급 인증 획득",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yOTF6czBLSWtyZzdPcmY2LVFqSVB0d0puU0pPMV9IZ3JsaVdHLWtKNGxCWTVpZnlzSkJJQnhPNFRtZTlYNnFyNjh1dFJ6Y0FWM0hJeG5zS2NEaHd5WElmUDhveEd0S3FDcjMzYmdlRWI?oc=5",
+     "press": "솔라투데이",
+     "published": "2026-12-28T10:02:44+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "오전 이슈 [태양광] : 파이온엑스, OCI홀딩스, 대명에너지, 그리드위즈, HD현대에너지솔루션",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qcEdTTldKV2VpVkx1YW01aFdTUUNibGlxTEszV1ZpN2R5dmpOZjJTYlJvcXo4dlVPR1hMeTQtRFVrX2pDaUNsYjBwSklaV3lUMVV6WFNrdEs4QQ?oc=5",
+     "press": "파이낸셜뉴스",
+     "published": "2026-12-28T09:54:32+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "HD현대, FID 앞두고 인도정부에 4개항 요구",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xaWtxRGJGSjRKSkU0RVMxWXlUM0JvR3hyWlpNOFhyUzlmXzdCbUNEUHhrSVdrZ3h5dUNKdmJwVTRCaVJqdExDZGk4WDZIZUszeVZkd3p5MV9HV2JSdk1zNVo2Yw?oc=5",
+     "press": "해양통신",
+     "published": "2026-12-28T09:47:23+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "서울대–HD현대, 5년간 AI 기반 산학협력 성과 공유",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjT1V6ay1xVWlvb1M2YW9OZjFycDR1UjdneVZUWkJ0aU4wVGNrd3RnSkZPRnh0S05UUEl2SVEyUHNZWWlwcGt5N3BUR3R6WDR0NlhuQW8wVFZLUkNPcW9Ocm95RkZTdVNCbFd0bw?oc=5",
+     "press": "베리타스알파",
+     "published": "2026-12-28T09:37:52+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "HD현대重, 문화나눔 대상 공익기여자로 확대",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JVHZMMTJucmRvT2V5em9nMUUwMjcxT1pBck1rRUx0TW02Q2ZNSm9WR3VtYVR2R29IZDFkanBBazNiVDB6ZTJzdmxOZlpnVVY4c3c3UWJ3V2l5UzRoRnM4V0x0X2NkZjA?oc=5",
+     "press": "울산시민신문",
+     "published": "2026-12-28T09:20:00+09:00",
+     "tags": [
+      "HD현대"
+     ],
+     "related": [
+      {
+       "title": "HD현대重, 문화나눔 대상 공익기여자로 확대",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EdWdYUUxLZ2hmc0NTMmV5aGVkNmpobHNQenQ0ZmVEcjNVOVBMX2FWaDhLZnVWTVBMZTNuXzRPb0t0cEp6WE1vb0l4Nlc4STh2bmZLLVA5czlyQXlFWm9nSk5BRlJTWWJIZnJnVHVnUzluQdIBdkFVX3lxTE54ZXM1Nkl0cXZmYVRJNWZMcWJ1a0ItcDNOaWpmb1djVzk2akRmTF91R284LXJRNUtCV2NrYW5vdHNENkJ6R3VjblZDd0lBb1U3cG9VRHE2NWJndDNPZ2ltVklfZjlMbXYyb3FmdWNGbVdEajRybGc?oc=5",
+       "press": "에너지타임뉴스"
+      },
+      {
+       "title": "HD현대중공업, 문화나눔 지원 대상 공익기여자로 확대",
+       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkpJUm5sODNlWkZnaV93RmtPX1QzcDNBanJvR0U5b0xQSkFMdGdwemlnZEwtRlczenozbTRpeFhUdkV2a3A0ajk3aG81M21iM0xNcmJ3dGJUd3JpTU9tMzcxUmM5c09fREt6UlU3blhWRDctUGQ1VTU5MzZDeHFIb1NfUmZwWnhVT3FxZ2RvZm5kUTRLNVJ3VlVJZTVEOEpqX1UzNFdhTUhnU1ROY2hjRndKTnZPcjVfMTg4UF82azdrWXlXV09pS2d6cHlMUTRPX0xMUFFrMjlBaDZUeUlyQk5OWHhQM1BScUt2ZEtuYjA5TUtZbmxUaFVXQnNBVk95SlhWSmpYaXAyXy1qaVE?oc=5",
+       "press": "데일리안"
+      }
+     ]
+    },
+    {
+     "title": "HD현대 주가 상승 중",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iM3JYMWhWczhYSjZxU2JhWlFqcy1IQnRlN2hpaUxTSlhJVzliMC0yY1FXbU9mMVNlMnA2ZGgweFhGN0lpMm1rWjZBOWZQOHBUVENTLVdLeGdNdno3?oc=5",
+     "press": "아시아뉴스통신",
+     "published": "2026-12-28T09:03:05+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "서울대·HD현대, 158억4000만원 투자로 조선해양 AI 혁신",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DUzdLdWZpT3VVVXM4WWc4NXpGWERaenc3TTVjTEh3bS1CRno3MUNMYTVsdUV0emRsTHZwOHNmZXpKN3ZfMHI2X2M0WWVLQlU5ckoxUWR1aEdHVEVrX2RGX3dLT3NsZUxHUTdWSTRwWmg2a0U?oc=5",
+     "press": "스페셜타임스",
+     "published": "2026-12-28T09:01:46+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "HD현대중공업, 문화나눔 지원사업 보훈가족·소방공무원까지 확대",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3eG8zOXpYdDY3cndKa1F6VW5aM20zNWk4bjBCT0dUQy1LMEJnOEI4RUVld0VvdC11bV95dWZVbHM4RXdaZ3FDcm5hb05UUkNEQ1cyT2VCNDVkal9CTzhtU05SVW5wNTZEaU5DNGVn?oc=5",
+     "press": "울산종합일보",
+     "published": "2026-12-28T09:00:18+09:00",
+     "tags": [
+      "HD현대중공업"
+     ],
+     "related": [
+      {
+       "title": "HD현대중공업, 문화나눔 대상 확대…보훈가족·소방공무원까지 지원",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvQnZBNm1zMmFiWGNueGYzT1NhVmI4eWtkUW1TenM1Vzg5Sl9pSF94T1NtTzUtRVE3Q1pFb3JoaDhxdTZmRS13UDk3Y0VzVlFsbjdQTlpHdWZaZFg5d2JmYUswYVo3UWVtdjhxNmxpQ0drcUHSAXdBVV95cUxQcmNaVnZBaG53cmdVYWVCTUhOejQzblgtWWpfY29TbkNtQ3Iwb0xKa2NLd1FZVXpuWmlrZ0hnRmdzcjNaV25McU96dGp1cFBsd3JGTnhPQUh5TWRqVUpJaElQWFpJUjhaUGFyN1hSMEV4T25rcFViaw?oc=5",
+       "press": "핀포인트뉴스"
+      },
+      {
+       "title": "HD현대중공업, 보훈가족·소방공무원까지 문화나눔 확대",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhSlBWUGhwV2s1QTRINExzNEcxeUFqZXFsZ3ZrRjlGTXdwRVFpT3JtX2pMd0Nldm5xbjJWUVBkQWhEbl9rc0xuNE1HUjNnaFZ0ZTZHX3EyT2V6Y2M3SjBsX2pNQ25XOGtpX0JQQWttWVRrbDMt?oc=5",
+       "press": "파이낸셜포스트"
+      }
+     ]
+    },
+    {
+     "title": "HD현대중공업, 문화나눔 대상 공익기여자 확대… 보훈·소방 등 400명 초청",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BMGw4R050amhyR3RCdWJXZGRYWURZQjVWTHJLV3pISEw3SHJSQWlVSzl0Uks1MjI4TU5RUmlIcDgwdUxEMmdzZW9VQUFKbGFyVXl2T05zNkljRlY2YzFrTmZLc1FiQ0Y3S3RsMVFtQ1Q?oc=5",
+     "press": "에너지코리아뉴스",
+     "published": "2026-12-28T09:00:00+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "한국선급, HD현대와 부유식 원자력 발전설비 개념승인…해양 원자력 상용화 기반 마련",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBudUF3ZXUxVmpEb2JPakRzaUpOR3RySUJlRUYwUFdhNjhsYVY0R3FmWjN5b0Y1WF9kamtBX0p5YlZXLUFoRmxGeGx3ZlJUQXphMGxWb01VSXVfcFhMMXYtTWw2YjkxTjhUajM0?oc=5",
+     "press": "해사신문",
+     "published": "2026-12-28T08:24:52+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "[기자수첩] 안전에 '4조5천억' 약속한 HD현대…현장에서의 안전위반 '798건'",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ROGhyWk9DNnUtXzllX2dCNnQ1emh0cVFkVnhxd3NvYi1pNDBhWDdubzlJUHRPZ21DdUxuanRzS1hJMkJOeUdVSmlXMnJMbW1rWWs5YkhXN2loVEN1Qm1nTmtB?oc=5",
+     "press": "청년일보",
+     "published": "2026-12-28T08:00:00+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "대미 투자 1호 발전소..HD현대일렉트릭 변압기 계약·두산에너빌리티 터빈 조율",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pU0hHblgyUmJYTHQyYzMtNlU4TS1PVnpLNmpoQVNBYU5GTGNiaUNOMHdwSzQySlFaRVR3MHVjeUV5Wm1PRUhTU3dldW5RV19HSGc?oc=5",
+     "press": "한국정경신문",
+     "published": "2026-12-28T07:55:07+09:00",
+     "tags": [
+      "HD현대일렉트릭"
+     ]
+    },
+    {
+     "title": "정기선 HD현대 회장, 조선에서 AI·에너지·방산으로…사업 판 바꾼다 [2026 올해의 CEO]",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uTFdIeDU4ZHlPQWxPN183eWJMREZpVTRiOWp0WVZHc20zcEg5VnZlbHd3U2dpRmtTNklEc0hqVGlybEt1eXBTWUNQNUVNWXkyVVJUTGF0S3ZPZy1DeVhPeGsxTnBNMUxPaVg4dQ?oc=5",
+     "press": "한경매거진",
+     "published": "2026-12-28T07:55:00+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "美 데이터센터 전력 병목…SK·HD현대·현대건설·삼성물산, SMR 정조준",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zbTljaDNBcGZwTXF2VDVwZGpMd2ZoWTVoYTgtTXRIUDJTODFaZWRVbEVkRjFBR2haejhyZFNta2FuWnFMMmxiUFVNbkJJdk1VT2luRU5jeUwxYlBoYWJ5OU5POTlPMWRIQXBTak9KRXU1SnBv?oc=5",
+     "press": "파이낸셜포스트",
+     "published": "2026-12-28T07:00:00+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "삼성전자·SK하이닉스·HD현대일렉, 성장동력 기대 확대...상승 기류 탈까 - [MUST KNOW5]",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHcwZERVVTJFRHZTZ1d1QWhsbXAtQWpGMGpzRWM0UG9YbS15VE5ZNUZVdFFNRnpFc01OQnJ1alRLZzdVVXVhOXJmVTZHT1BwSm5oTDhfcUNSalBnQ1p3N3FUa1NiUVBkVTlkbjBqUXUzQkJrcFUxVHZUcHlFZ0hoQw?oc=5",
+     "press": "이데일리",
+     "published": "2026-12-28T06:46:27+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "[이넷뉴스 브랜드평판] HD현대일렉트릭, 전기장비 상장기업 12월 1위... LS ELECTRIC, 효성중공업 뒤이어",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iUHJjMEhRVDBCTUtta3Rpd2JnUzUwTTZCZ1BoU2h5VzU1RTBKTUxtOEtkNzBpaTVVdWRzWWdlMGxYN05rLW80XzJGOFBndWgyTUs2dkt2S1ZjWW93Nm1GUnhoVTZTRzdMTU9RV9IBcEFVX3lxTE9MMWlQQXJXWHU0YWFPVTI0VF9uZEd1SWxERjg1QktuUldBcTZjWkl2Nm5uNUlGUG1hMHBtRENmY2pTR1dTVkIxa2x6SzR0ZE9uNFRtZXp5dktudnpVRkVfa09QbjMyMEYtVm9PYnJUTG4?oc=5",
+     "press": "이넷뉴스",
+     "published": "2026-12-28T06:20:52+09:00",
+     "tags": [
+      "HD현대일렉트릭"
+     ]
+    },
+    {
+     "title": "EU 로봇 보안규제 초읽기, 두산로보틱스 SW개편 ‘선제 대응’...HD현대·레인보우·한화도 총력 대응",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iTUlVR0s2WktnUmVwTHZFSmZsX0lLUkItTjZiRWxWby14U2RuWG4tMWhDb1dHZUdLNnFtcV9ZZGxKVlhEWFdoNHFiY19iQi1HSUZ4SmlDUTNqbXhDUFJkb1loaEo4dmFZdGRHRTdid21vTkE?oc=5",
+     "press": "소비자가 만드는 신문",
+     "published": "2026-12-28T06:10:00+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "대미투자 1호 사업 일감 가시화…HD현대일렉트릭, 美 변압기 수주",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FdmtZVElZekJoU1gzUFZNU09mQUlwOEpZeG1RaE9oTFh6cHpSaUZZNl84TDBza2hNbC0zRnlLSHRwTVhHOGFtT1BkRUdIYUFLVTBJcg?oc=5",
+     "press": "이투데이",
+     "published": "2026-12-27T18:03:00+09:00",
+     "tags": [
+      "HD현대일렉트릭"
+     ]
+    },
+    {
+     "title": "HD현대중공업, 공익기여자까지 지원대상 확대",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZaFVmV05GNnpMVTNZSHBjZ0dZc3N0dGVzMzdoVzV5SWNFeW90NmZ3VTc2NnU2cHdJRXB3dFpsRERTQkdIX1Fxd0FYWExsblNURFp6amtjd2RBT1o5NUZ4SNIBeEFVX3lxTE5WTWhLbVZ1M1RKeW9GUWFnRWR6VnJ0QmRkRmhyNU1SRWxHU0MyTmp1OHUxdHNXU2ZmWHlZdmdFRmJwRG9oaVNqNnQ2ODVwa0JrczlWdHFGY2hLc2N0blIyNmFNTi1keUxnUGJPZHZpcU5sUWlEdF9CNQ?oc=5",
+     "press": "뉴시스",
+     "published": "2026-12-27T17:01:29+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "[특징주] HD현대일렉트릭(267260), 곳간 든든…선제 투자로 성장동력 확보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LS1p5aE1CTWpkX0huOW1kRzYybTVObndiRHZScXg3MHJJaWZFdTVVQWNwRlUxVk1uRjF3S1Z0LWd4T1JMaUxleTdYZ0N4X2ttMTZwd0p1dXM2LV93eE8zNEdZLXdPckpqM0I2dGFRdzE?oc=5",
+     "press": "인천일보",
+     "published": "2026-12-27T16:57:00+09:00",
+     "tags": [
+      "HD현대일렉트릭"
+     ]
+    },
+    {
+     "title": "HD현대重, 취약계층 문화나눔 공익기여자까지 확대…연극관람 지원",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45dVFKYlVraS1kUEF6OFl4UWlJNlBCeC1vUDZOZEJpaHdVZG1kSGp4SGtqa3pjeTJ6OTJnT2ppeGhtMWpqeVA4VUFlRFk3Zw?oc=5",
+     "press": "www.dt.co.kr",
+     "published": "2026-12-27T15:39:53+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "[따뜻한경제] 이상균의 HD현대중공업, 소방관·이웃 400명에 성탄 연극 선물",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GcmNSOGhqVUZrRHlDVFpJNkVnb04zSVJHbDV1bVR6MkpIamtLZFRMWlhPQTVTOExpODA0c05QVHVnck5rdzJRa1c2eWxUaVNKZmY2WkJfc0k2ZlBfT1VjNV95LS10YVlJ?oc=5",
+     "press": "팍스경제TV",
+     "published": "2026-12-27T14:29:11+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    }
+   ],
+   "last_checked": "2026-12-28T12:49:17+09:00",
+   "completed_at": "2026-12-28T12:49:17+09:00",
+   "next_retry": null,
+   "message": "",
+   "meta": {
+    "summarizer": "gemini:gemini-3.8-flash+extractive",
+    "keywords": [
+     "HD현대",
+     "HD한국조선해양",
+     "HD현대중공업",
+     "HD현대삼호",
+     "HD현대미포",
+     "HD현대일렉트릭",
+     "HD현대사이트솔루션"
+    ]
+   }
+  },
+  "hhiun": {
+   "key": "hhiun",
+   "label": "일간조선해양",
+   "status": "COMPLETED",
+   "attempts": 1,
+   "items": [
+    {
+     "title": "2026년 12월 28일 일간조선해양",
+     "url": "https://www.hhiun.or.kr/board/SilBoard/2816525/",
+     "date": "2026-12-28",
+     "images": [
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/92de712e1d274aad8b46ef2d9a1ab294_s261228_1.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/e39ddf1979f04894a3048027fcd387da_s261228_2.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/4ad0236640f14faf904c2c5a7c6f554f_s261228_3.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/4c176890372b45ef8e2ccf544194965d_s261228_4.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/f3a9f76b9cce4d3da9722050061a2dd3_s261228_5.jpg"
+     ]
+    }
+   ],
+   "last_checked": "2026-12-28T12:49:17+09:00",
+   "completed_at": "2026-12-28T12:49:17+09:00",
+   "next_retry": null,
+   "message": "",
+   "meta": {
+    "board_url": "https://www.hhiun.or.kr/board/SilBoard/"
+   }
+  },
+  "economy": {
+   "key": "economy",
+   "label": "주요 경제뉴스",
+   "status": "COMPLETED",
+   "attempts": 1,
+   "items": [
+    {
+     "title": "[똑똑한소비] KT&G, 남양유업, 버거킹·팀홀튼, hy, 티젠, bhc, 대상 종가...",
+     "url": "https://www.ekn.kr/web/view.php?key=20261228028228659",
+     "category": "경제",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "한국주택금융공사, 금융 공공기관 2026년 12월 브랜드평판 1위",
+     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230914",
+     "category": "경제",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "한국은행 세종 이전... '법 개정'이 관건",
+     "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458421",
+     "category": "경제",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "\"한국은 언제쯤?\"…반도체 호황에 대만은 전국민 '40만원' 국민배당",
+     "url": "https://www.imaeil.com/page/view/2026122812272592790",
+     "category": "경제",
+     "published": "2026.12.28 12:28"
+    },
+    {
+     "title": "시지메드텍, 생산시설 투자 결실 본격화 … 2027년 수익성 개선 속도",
+     "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94508",
+     "category": "경제",
+     "published": "2026.12.28 12:28"
+    },
+    {
+     "title": "靑, 李 ‘한은 국민 세금 운영’ 발언에 “공적 성격 강조한 포괄적 표...",
+     "url": "https://www.sedaily.com/article/20131594?ref=naver",
+     "category": "경제",
+     "published": "2026.12.28 12:27"
+    },
+    {
+     "title": "차입금 불어난 LIG D&A…5000억원 조달해 재무구조 개선",
+     "url": "https://www.ddaily.co.kr/page/view/2026122811303640366",
+     "category": "경제",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "정부 “한은 지방이전 중앙은행 중립성과 무관”",
+     "url": "https://biz.chosun.com/policy/policy_sub/2026/12/28/RFDVRDEARJBUDBHSTHLVEKI2D4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "category": "경제",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "미국투자이민(EB-5) 최소 투자금 내년부터 93만7500달러로 인상… 5년마...",
+     "url": "https://biz.chosun.com/industry/business_info/2026/12/28/SFPOBLI2GRAVNFMWMV3LZI7HRM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "category": "경제",
+     "published": "2026.12.28 12:24"
+    },
+    {
+     "title": "방산수출이 재무악화 딜레마?...LIG D&A, 5000억 규모 신종자본증권 발행",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103958",
+     "category": "경제",
+     "published": "2026.12.28 12:24"
+    },
+    {
+     "title": "KB국민은행, 2027학년도 수능 응시자 대상 'KB금융캠프' 참가자 모집",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127456",
+     "category": "금융",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "한국주택금융공사, 금융 공공기관 2026년 12월 브랜드평판 1위",
+     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230914",
+     "category": "금융",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "한국은행 세종 이전... '법 개정'이 관건",
+     "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458421",
+     "category": "금융",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "아세아, 3세 승계 마무리 수순…일감 몰아주기·편법 승계 다시 논란",
+     "url": "http://www.nongaek.com/news/articleView.html?idxno=98054",
+     "category": "금융",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "靑, 李 ‘한은 국민 세금 운영’ 발언에 “공적 성격 강조한 포괄적 표...",
+     "url": "https://www.sedaily.com/article/20131594?ref=naver",
+     "category": "금융",
+     "published": "2026.12.28 12:27"
+    },
+    {
+     "title": "차입금 불어난 LIG D&A…5000억원 조달해 재무구조 개선",
+     "url": "https://www.ddaily.co.kr/page/view/2026122811303640366",
+     "category": "금융",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "방산수출이 재무악화 딜레마?...LIG D&A, 5000억 규모 신종자본증권 발행",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103958",
+     "category": "금융",
+     "published": "2026.12.28 12:24"
+    },
+    {
+     "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238609",
+     "category": "금융",
+     "published": "2026.12.28 12:24"
+    },
+    {
+     "title": "147대 1 뚫고도 입사 포기…지방이전에 흔들리는 '신의 직장' A매치",
+     "url": "https://www.news1.kr/finance/general-finance/6400102",
+     "category": "금융",
+     "published": "2026.12.28 12:23"
+    },
+    {
+     "title": "한은·예보 등 노조, 31일 지방 이전 반대 공동집회",
+     "url": "http://www.yonhapnewstv.co.kr/news/MYH20261228122249UdT",
+     "category": "금융",
+     "published": "2026.12.28 12:23"
+    },
+    {
+     "title": "공장 팔고 생산라인 바꾸는 배터리 3사…새 회계기준은 변수",
+     "url": "https://www.mediapen.com/news/view/1147432",
+     "category": "기업",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "[일문일답] 개보위 \"피클·메타에도 안내서 적용⋯필요시 실태점검\"",
+     "url": "http://www.inews24.com/view/9992496",
+     "category": "기업",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "화사 30분 공연에 4억원? 대만 기업이 거액 들여 섭외한 이유",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61152",
+     "category": "기업",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "전남광주, 통합 첫해 대형 현안 물꼬…내년엔 '성과 실현'(종합)",
+     "url": "https://www.news1.kr/local/gwangju-jeonnam/6400236",
+     "category": "기업",
+     "published": "2026.12.28 12:29"
+    },
+    {
+     "title": "\"한국은 언제쯤?\"…반도체 호황에 대만은 전국민 '40만원' 국민배당",
+     "url": "https://www.imaeil.com/page/view/2026122812272592790",
+     "category": "기업",
+     "published": "2026.12.28 12:28"
+    },
+    {
+     "title": "로봇에 ‘반사신경’ 구현한 에이드올, MYSC서 10억 원 투자 유치",
+     "url": "https://www.venturesquare.net/1140417/",
+     "category": "기업",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "羊의 해, S.H.E.E.P. 업종에 볕 든다…車ㆍ철강은 흐림",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281017327070948",
+     "category": "기업",
+     "published": "2026.12.28 12:22"
+    },
+    {
+     "title": "동부건설, 반도체 수주 7660억… 대금 회수 관건",
+     "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734191",
+     "category": "기업",
+     "published": "2026.12.28 12:20"
+    },
+    {
+     "title": "최태원의 질문…한국은 지속가능한 성장의 길을 찾을 수 있을까",
+     "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17924",
+     "category": "기업",
+     "published": "2026.12.28 12:20"
+    },
+    {
+     "title": "삼성액티브자산운용, 매월 첫 영업일에 분배금…생활자금 관리 편의 높...",
+     "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143232",
+     "category": "기업",
+     "published": "2026.12.28 12:18"
+    },
+    {
+     "title": "한국주택금융공사-iM뱅크, '프로젝트금융보증 리파이낸싱형' 1호 사업장...",
+     "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411825",
+     "category": "부동산",
+     "published": "2026.12.28 12:30"
+    },
+    {
+     "title": "HUG, 든든전세주택(900호) 30일부터 입주자 모집",
+     "url": "http://www.ikld.kr/news/articleView.html?idxno=346466",
+     "category": "부동산",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "신우가든아파트 일원 소규모재건축조합 정비사업전문관리업자 선정 입...",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=71285",
+     "category": "부동산",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "북서울 새도시… 코오롱글로벌 '북서울 하늘채 시그니프' 1월 분양",
+     "url": "http://www.ikld.kr/news/articleView.html?idxno=346465",
+     "category": "부동산",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "李 \"집값 경착륙해도 '실질가치 밑' 아니면 개입 안해\"",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030412",
+     "category": "부동산",
+     "published": "2026.12.28 12:26"
+    },
+    {
+     "title": "오세훈, 재건축조합 간담회서 정부 직격…“나쁘고 비겁한 대통령”",
+     "url": "https://www.kukinews.com/article/view/kuk202612280071?mtm_campaign=naver",
+     "category": "부동산",
+     "published": "2026.12.28 12:24"
+    },
+    {
+     "title": "전국 지식산업센터, 상업용 부동산 연합회와 함께 31일 공동 공청회 개...",
+     "url": "https://www.joongang.co.kr/article/25491281",
+     "category": "부동산",
+     "published": "2026.12.28 12:24"
+    },
+    {
+     "title": "럭셔리앤, 부동산 데이터·직영 중개 네트워크 결합한 통합 플랫폼 운영",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281121243080974",
+     "category": "부동산",
+     "published": "2026.12.28 12:22"
+    },
+    {
+     "title": "미아동 258번지 일대 재개발조합 시공자 선정 입찰공고",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=71283",
+     "category": "부동산",
+     "published": "2026.12.28 12:20"
+    },
+    {
+     "title": "미아동 258번지 일대, 재개발 시공자 선정 도전",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=71282",
+     "category": "부동산",
+     "published": "2026.12.28 12:18"
+    }
+   ],
+   "last_checked": "2026-12-28T12:49:17+09:00",
+   "completed_at": "2026-12-28T12:49:17+09:00",
+   "next_retry": null,
+   "message": "",
+   "meta": {
+    "via": "category-cards",
+    "origin": "https://daily-insight-blush.vercel.app/"
+   }
+  },
+  "editorial": {
+   "key": "editorial",
+   "label": "주요 사설",
+   "status": "COMPLETED",
+   "attempts": 1,
+   "items": [
+    {
+     "title": "2026년 12월 28일 주요 신문 사설 브리핑｜자영업자 대출 1,100조 원 육박, 청년 의무고용 시한은?",
+     "url": "https://blog.naver.com/kimbob0821/224533252825",
+     "mobile_url": "https://m.blog.naver.com/kimbob0821/224533252825",
+     "published": "2026-12-28T06:10:00+09:00",
+     "summary": "01 · 자영업자 대출, 가게 빚만 합친 걸까? 가게를 운영하는 사람이 은행에서 사업자금도 빌리고 집을 구할 돈도 빌렸다면, 어느 쪽이 자영업자 대출에 잡힐까요? 둘 다 들어갑니다. 한국은행의 12월 금융안정보고서에 따르면 2026년 3분기 말 자영업자 대출 잔액은 1,097조 4천억 원입니다. 개인사업자대출 750조 3천억 원과 이들이 받은 가계대출 347조 1천억 원을 합친 금액입니다. 같은 숫자에서 파이낸셜뉴스는 금리 부담을, 서울경제는 여러 금융회사로 번질 위험을, 한국경제는 영업을 이어갈 수 있는지를 살폈습니다. 이어 읽기　12월 25일 · 개인사업자 연체율과 청년 자산 격차 02 · 청년 의무고용과 연말 일몰법안 법에 정해 둔 기한.......",
+     "body": "KIMBOB · 2026년 12월 28일\n오늘의 신문 사설, 함께 읽기\n14개 매체 · 사설 36편\n오늘의 읽을거리\n01 · 자영업자 대출, 가게 빚만 합친 걸까? (3편)\n02 · 청년 의무고용과 연말 일몰법안 (6편)\n03 · 물가와 금리, 월급과 전셋집 (4편)\n04 · 반도체 호황과 산업별 일자리 (5편)\n05 · 친환경 약속과 일터 안전, 청소년 SNS (3편)\n06 · 석유 가격과 과징금, 증시 정책의 책임 (3편)\n07 · 공공기관 이전과 대통령의 설득 (3편)\n08 · 대법원장 탄핵소추와 학생들의 목소리 (5편)\n09 · 종합특검 기소와 계엄 관련 1심 판단 (2편)\n10 · 핵추진잠수함과 한미 협상 (2편)\n밑줄 친 제목을 누르면 원문이 열립니다.\n​\n01 · 자영업자 대출, 가게 빚만 합친 걸까?\n가게를 운영하는 사람이 은행에서 사업자금도 빌리고 집을 구할 돈도 빌렸다면, 어느 쪽이 자영업자 대출에 잡힐까요?\n둘 다 들어갑니다. 한국은행의 12월 금융안정보고서에 따르면 2026년 3분기 말 자영업자 대출 잔액은 1,097조 4천억 원입니다. 개인사업자대출 750조 3천억 원과 이들이 받은 가계대출 347조 1천억 원을 합친 금액입니다.\n같은 숫자에서 파이낸셜뉴스는 금리 부담을, 서울경제는 여러 금융회사로 번질 위험을, 한국경제는 영업을 이어갈 수 있는지를 살폈습니다.\n​\n파이낸셜뉴스 · 12월 27일\n자영업자 빚 1100조, 위기 부를 뇌관 될 수 있다\n파이낸셜뉴스는 변동금리로 돈을 빌린 자영업자가 많아 금리가 오르면 매출이 그대로여도 이자 부담이 커진다고 짚었습니다. 제때 빚을 갚고 있는 사람에게는 고정금리로 바꿀 기회를 넓히고 상환이 어려운 사람에게는 채무조정과 재기를 지원하자고 제안했습니다.\n서울경제 · 12월 28일\n자영업자 빚 1100조…고금리發 연쇄 부실 미리 막아야\n서울경제는 여러 곳에서 돈을 빌린 사람이 상환에 어려움을 겪으면 여러 금융회사가 동시에 손실을 떠안을 수 있다고 지적했습니다. 금융당국이 제2금융권의 손실 대비 자금을 점검하고 일시적으로 돈이 부족한 가게에는 만기 연장과 분할 상환을 지원하라고 제안했습니다.\n한국경제 · 12월 27일 (28일 수정)\n자영업자 빚 1100조…선별지원과 구조조정 서둘러야\n한국경제는 매출로 비용을 감당하기 어려운 가게라면 대출 만기를 거듭 늦춰도 상환 능력이 회복되기 어렵다고 봤습니다. 회복 가능성이 있는 곳을 선별해 돕고 영업을 계속하기 어려운 이들에게는 채무조정과 폐업·재취업 지원을 함께 제공하자고 제안했습니다.\n​\n이어 읽기　 12월 25일 · 개인사업자 연체율과 청년 자산 격차\n​\n02 · 청년 의무고용과 연말 일몰법안\n법에 정해 둔 기한이 지나면 조항의 효력이 끝나는 것을 ‘일몰’이라고 합니다. 공공기관의 청년 채용을 다룬 조항에도 기한이 있습니다.\n청년고용촉진 특별법 제5조에 따르면 적용 대상 공공기관과 지방공기업은 매년 정원의 3% 이상을 청년 미취업자로 고용해야 합니다. 법령상 예외가 있으며, 이 조항의 현행 유효기간은 2026년 12월 31일까지입니다.\n​\n한국일보 · 12월 28일\n조희대 탄핵 정쟁에 볼모 잡힌 민생·청년 일몰법\n한국일보는 연말까지 관련 법안이 처리되지 않으면 공공기관의 청년 의무고용과 전세사기 피해자 등의 세금 감면에 공백이 생길 수 있다고 지적했습니다. 여야가 탄핵소추를 둘러싼 대치와 별개로 시한이 촉박한 법안을 처리하라고 촉구했습니다.\n경향신문 · 12월 27일\n여야, 조희대 탄핵과 무관한 일몰법안에 입법 책임 다하라\n경향신문은 청년 일자리와 세금 감면뿐 아니라 소방과 주거복지에 쓰이는 재원도 이번 입법에 달려 있다고 짚었습니다. 국민의힘에는 무제한 토론 철회를, 다수당인 민주당에는 연내 처리를 위한 책임 있는 대응을 촉구했습니다.\n국민일보 · 12월 28일\n국힘, 민생 법안과 파병연장 동의안 처리엔 협조하라\n국민일보는 청년 채용과 해외 파병 기간 연장까지 국회 대치의 영향을 받는다고 지적했습니다. 국민의힘이 탄핵소추에 항의하더라도 이미 합의한 민생 법안과 파병 연장 동의안은 처리할 수 있도록 여당과 조율하라고 촉구했습니다.\n서울경제 · 12월 28일\n李는 헌정 위기 수습하고, 野는 민생 법안 처리 협조를\n서울경제는 대통령과 여야가 각자 입장을 고수하는 동안 시급한 법안까지 밀리고 있다고 지적했습니다. 대통령에게는 탄핵소추를 둘러싼 갈등 수습을, 야당에는 효력 만료를 앞둔 법안 처리에 협조할 것을 요청했습니다.\n한국경제 · 12월 27일 (28일 수정)\n출구없는 연말 대치 정국…민생 내팽개쳐선 안된다\n한국경제는 야당의 무제한 토론 방침과 함께 여당이 기한이 정해진 법안들을 연말까지 미뤄 온 과정도 짚었습니다. 세금 감면 등이 끊겨 취약계층이 피해를 입지 않도록 대통령이 대치 상황을 풀어야 한다고 주장했습니다.\n​\n법안은 늘어도 처리가 더딘 이유\n​\n머니투데이 · 12월 28일\n법안 통과 최저, 민생은 뒷전인 국회\n머니투데이는 법안 발의가 늘어도 예산 검토나 부처 협의가 부족하고 여야가 대치하면 본회의 통과로 이어지기 어렵다고 분석했습니다. 국회가 발의 건수 경쟁을 줄이고 실제로 시행할 수 있는 해법에 합의하라고 촉구했습니다.\n​\n03 · 물가와 금리, 월급과 전셋집\n물가가 오를 때 가계부의 어느 항목부터 달라질까요? 매일경제는 물가를 낮출 방법을, 한겨레는 이자까지 부담해야 하는 가구를 먼저 살폈습니다.\n​\n매일경제 · 12월 27일\n\"물가 상당기간 2% 웃돌 것\"이라는 한은의 경고\n매일경제는 물가가 오르면 생활비 부담이 커지고 금리까지 오를 경우 대출 이자도 늘 수 있다고 봤습니다. 정부가 유통 비용을 낮추고 수입처를 다변화하는 등 공급 측면에서 물가를 안정시키라고 주문했습니다.\n한겨레 · 12월 27일\n한은 새해도 ‘금리인상’ 시사, 취약계층 고통 살피길\n한겨레는 반도체 호황의 혜택이 다른 업종에 닿기 전에 높은 물가와 이자가 영세 자영업자의 부담을 키우고 있다고 봤습니다. 정부가 예산을 신속히 집행해 경기 회복의 온기가 더딘 지역과 계층을 돕자고 제안했습니다.\n​\n월급 명세서와 임대차 계약서\n​\n한국경제 · 12월 27일 (28일 수정)\n실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야\n한국경제는 월급이 물가만큼 올라도 세율이 바뀌는 소득 구간이 그대로면 세 부담이 커져 쓸 돈이 줄 수 있다고 짚었습니다. 정부가 소득세 과세표준 구간을 물가에 맞춰 조정하는 방안을 검토하라고 제안했습니다.\n머니투데이 · 12월 28일\n매물 증가에 가려진 임대 공급의 그늘\n머니투데이는 서울의 전월세 매물이 최근 늘어도 증가분이 월세와 새 아파트 입주 지역에 쏠리면 전세를 찾는 세입자 체감은 다르다고 봤습니다. 정부가 매매 규제의 영향을 점검하고 민간 임대 공급을 늘릴 방안을 마련하라고 주문했습니다.\n​\n04 · 반도체 호황과 산업별 일자리\n반도체 주문이 늘어도 내 일터의 경기는 다르게 느껴질 수 있습니다. 업종별 경기 전망에서 출발해 기업이 제품을 제때 만들고 인재를 붙잡으려면 무엇이 필요한지 살펴봅니다.\n​\n경향신문 · 12월 27일\n새해 반도체 빼곤 경기 빨간불, 비상한 대응으로 헤쳐나가길\n경향신문은 반도체 수출 전망이 밝아도 다른 주력 업종의 부진이 협력업체와 지역 일자리로 번질 수 있다고 봤습니다. 정부와 산업계가 내수를 살리고 원자재와 에너지를 안정적으로 확보할 대책을 서두르라고 주문했습니다.\n디지털타임스 · 12월 27일\nSK하이닉스 7세대 HBM 세계 첫 양산… 규제 혁신으로 화답하라\n디지털타임스는 SK하이닉스가 고객 수요에 맞춰 차세대 고대역폭메모리 양산 시점을 앞당긴 점을 높이 평가했습니다. 기업이 필요한 시기에 제품을 공급할 수 있도록 정부도 공장 인허가와 전력·용수 공급을 서둘러야 한다고 주장했습니다.\n전자신문 · 12월 27일\nAIDC 냉각설비 주도권 확보해야\n전자신문은 중국 업체가 국내 공공기관의 데이터센터 냉각 장비를 수주한 사례에서 기술 경쟁이 한층 치열해졌다고 봤습니다. AI 서버의 열을 효율적으로 식힐 수 있도록 국내 기업이 액체를 이용한 냉각 기술을 확보해야 한다고 강조했습니다.\n​\n인재를 키우고 오래 일할 여건\n​\n매일경제 · 12월 27일\n반도체학과 포기하고 의대行, 공대에 인재 몰려야 미래 있다\n매일경제는 반도체 계약학과 최초 합격자 중 등록을 포기한 사례를 들어 학생들이 장기적인 직업 안정성을 중시한다고 봤습니다. 젊은 연구자가 불황에도 연구를 이어갈 수 있게 대학과 기업이 투자와 보상을 개선하자고 제안했습니다.\n서울경제 · 12월 28일\n폴란드에도 밀린 생산성… 정년 연장 앞서 임금체계부터 손봐야\n서울경제는 제조업과 서비스업 사이의 생산성 격차에 주목하며 근속연수에 따라 임금이 오르는 구조에서 정년 연장이 기업에 미칠 영향을 짚었습니다. 직무와 성과를 반영하도록 임금체계를 먼저 손보고 서비스업의 규제도 완화하자고 주장했습니다.\n​\n05 · 친환경 약속과 일터 안전, 청소년 SNS\n플라스틱 감축을 약속한 마트, 직원 탈의실을 관리하는 외식업체, 청소년이 쓰는 SNS에는 각각 어떤 책임이 있을까요?\n​\n경향신문 · 12월 27일\n소비자 우롱하는 친환경 캠페인, 실효성 있는 감시 체계 마련해야\n경향신문은 대형마트가 플라스틱 감축을 약속했어도 제조사와 사용량을 재는 기준을 공유하지 않으면 소비자가 성과를 알기 어렵다고 지적했습니다. 정부가 공통 기준을 마련해 기업의 사용량과 감축 실적 공개를 의무화하자고 제안했습니다.\n한겨레 · 12월 27일\n‘탈의실 불법 촬영’ 외식 브랜드 본사 책임 강화해야\n한겨레는 직원들이 매일 옷을 갈아입는 외식 매장에서 탈의실 관리가 허술하면 불법 촬영 피해가 되풀이될 수 있다고 지적했습니다. 브랜드 본사가 탈의실 분리와 잠금장치 등 구체적인 안전 기준을 정하고 매장마다 지키는지 점검하라고 촉구했습니다.\n동아일보 · 12월 27일\n호주 SNS 규제하니 “폰 대신 친구”… 먼저 발의한 우리는?\n동아일보는 호주에서 청소년의 SNS 계정 이용을 제한한 뒤 친구를 직접 만나는 시간이 늘었다는 조사에 주목했습니다. 국내에서도 청소년을 오래 붙잡아 두는 서비스 설계를 규제하고 가정과 학교가 이용 습관을 함께 살피자고 제안했습니다.\n​\n06 · 석유 가격과 과징금, 증시 정책의 책임\n정부가 기업의 손실을 보전하거나 과징금을 부과할 때, 또 투자상품을 도입할 때 어떤 근거를 공개해야 하는지 살펴봅니다.\n​\n파이낸셜뉴스 · 12월 27일\n정부·정유사 석유 손실보전 갈등, 소송전은 없어야\n파이낸셜뉴스는 석유 최고가격제에 따른 손실을 어디까지 인정할지 정부와 정유사의 계산이 엇갈린다고 설명했습니다. 정산할 때마다 분쟁이 반복되지 않도록 산정 기준을 공개하고 외부 전문기관의 검증을 받자고 제안했습니다.\n조선일보 · 12월 28일\n文정부 7.6배 공정위의 과잉 과징금, 칭찬받을 일인가\n조선일보는 법원이 과징금 처분을 취소하면 정부가 기업에 이자까지 돌려줘야 한다고 지적했습니다. 공정거래위원회가 성과를 평가할 때 처분의 법적 근거가 탄탄한지, 시장 질서가 회복됐는지를 따져야 한다고 주장했습니다.\n중앙일보 · 12월 28일\n장탄식으로 끝나는 증시, 책임은 누가 지나\n중앙일보는 한 종목의 주가 변동을 확대해 반영하는 투자상품 등의 사례를 들어 증시 부양책이 투자자 손실을 키웠다고 비판했습니다. 정부가 상품 도입과 정책 결정 과정을 투명하게 밝히고 신뢰를 회복해야 한다고 주장했습니다.\n​\n07 · 공공기관 이전과 대통령의 설득\n공공기관을 옮기기로 결정한 뒤 직원과 가족까지 그 지역에 정착하려면 무엇이 필요할까요? 세 신문이 정책을 결정하고 실행하는 과정을 짚었습니다.\n​\n동아일보 · 12월 27일\n李 “권한은 의사 반해 강제할 수 있는 힘”… 설득부터 하고 할 말\n동아일보는 공공기관이 이전해도 직원들이 가족과 떨어져 두 집 살림을 하면 지역경제에 돌아갈 효과가 줄어든다고 봤습니다. 직원들이 기꺼이 이주할 여건을 마련하고 반대하는 기관을 끝까지 설득하라고 주문했습니다.\n중앙일보 · 12월 28일\n대통령에겐 강제할 권한보다 타협의 리더십이 필요하다\n중앙일보는 지역 균형발전이라는 목표에 동의해도 이전하는 기관과 주민, 지방자치단체의 이해가 엇갈릴 수 있다고 짚었습니다. 대통령이 서로 다른 요구를 조정하고 반대하는 국민까지 설득해야 정책을 추진할 힘을 얻는다고 봤습니다.\n한국일보 · 12월 28일\n'선출 권력'에 대한 이 대통령의 위험한 인식\n한국일보는 선거에서 이겼다는 사실이 개별 정책의 추진 방식까지 모두 동의받았다는 뜻인지 물었습니다. 대통령이 공약을 실행하는 과정에서도 반대 의견을 듣고 토론을 거쳐야 한다고 강조했습니다.\n​\n이어 읽기　 12월 24일 · 공공기관 지방 이전과 지역 일자리\n​\n08 · 대법원장 탄핵소추와 학생들의 목소리\n거리에서 나온 질문과 헌법재판소에서 따질 쟁점을 나눠 봅니다. 학생들의 발언을 각 신문이 어떻게 해석했는지도 비교해 보세요.\n​\n매일경제 · 12월 27일\n어른들 부끄럽게 만든 한파 속 10대들의 '독재학교 입학식'\n매일경제는 교복을 입은 청소년들이 입학식 형식의 풍자로 학교에서 배운 민주주의와 현실 사이의 거리를 표현했다고 해석했습니다. 여당에 탄핵소추 철회를 요구하고 헌법재판소에도 신속한 판단을 주문했습니다.\n디지털타임스 · 12월 27일\n중고생까지 曺탄핵 반대 집회… 이 외침마저 외면할 셈인가\n디지털타임스는 교복을 입고 행진한 학생들이 제기한 사법부 독립과 국회의 탄핵 권한에 관한 질문을 짚었습니다. 여당은 학생들의 의문에 답하고 헌법재판소는 탄핵 사유와 권한 행사의 한계를 충실히 살펴야 한다고 주장했습니다.\n조선일보 · 12월 28일\n영하 20도 광장의 외침, 귀 닫은 대통령의 공허한 딴청\n조선일보는 추위 속에서도 여러 대학에서 학생들이 총회를 열어 탄핵소추 규탄 여부를 표결한 과정에 주목했습니다. 헌정 질서를 어떻게 지킬지 묻는 학생들에게 대통령이 직접 입장을 밝혀야 한다고 주장했습니다.\n국민일보 · 12월 28일\n길어지는 이 대통령의 선택적 침묵\n국민일보는 이재명 대통령이 공공기관 이전과 국회 법안 처리에는 직접 의견을 내면서 대법원장 탄핵소추에는 말을 아낀다고 지적했습니다. 학생들이 제기한 삼권분립에 관한 물음에 대통령이 직접 답할 때라고 주장했습니다.\n​\n탄핵심판에서 다툴 쟁점\n​\n조선일보 · 12월 28일\n궁지 몰린 민주당, 탄핵 심판에 음모론까지 끌어들였다\n조선일보는 탄핵심판 증인 신청을 두고 당사자들이 부인한 회동 의혹을 뒷받침할 새 근거가 제시됐는지 물었습니다. 충분한 증거 없이 의혹을 다시 제기하면 재판이 정치 공방의 장이 될 수 있다고 비판했습니다.\n​\n09 · 종합특검 기소와 계엄 관련 1심 판단\n중앙일보는 1심 판단이 나온 피고인의 범위를, 한국일보는 한 지휘관의 실제 권한을 짚었습니다.\n​\n중앙일보 · 12월 28일\n종합특검 기소한 7명 모두 무죄…검사라면 중징계감이다\n중앙일보는 종합특검이 내란 관련 혐의 등으로 기소한 23명 가운데 당시 1심 판단이 나온 7명이 모두 무죄를 선고받았고, 나머지 16명은 1심 재판 중이라고 전했습니다. 앞선 특검에 이어 수사를 거듭한 만큼 기소를 뒷받침할 증거가 충분했는지 의문을 제기했습니다.\n한국일보 · 12월 28일\n줄줄이 무죄...'특검 만능론' 되돌아봐야\n한국일보는 김명수 전 합참의장이 실제 지휘 과정에서 배제됐다는 1심 법원의 판단에 주목했습니다. 지위만으로 책임을 묻기 어려운 사건에서 특검이 개인별로 무엇을 알고 어떤 행동을 했는지 충분히 입증했는지 물었습니다.\n​\n10 · 핵추진잠수함과 한미 협상\n두 신문 모두 연료 공급에 관한 한미 협의를 과제로 꼽았습니다. 동아일보는 합의까지 걸릴 시간을, 한겨레는 다음 협상에서 구체화할 내용을 살폈습니다.\n​\n동아일보 · 12월 27일\n“핵잠 건조 시작”… 한미 공동의 로드맵부터 서둘러야\n동아일보는 국내에서 잠수함을 설계하더라도 연료 공급에 관한 한미 간 협의가 남아 있다고 짚었습니다. 호주도 관련 협정에 서명하기까지 수년이 걸렸다며 두 나라가 먼저 이행 일정에 합의할 것을 주문했습니다.\n한겨레 · 12월 27일\n이 대통령 “핵잠 건조 시작”, 대미 안보협상 속도 내야\n한겨레는 국내 사업 예산과 설계 준비가 진전된 만큼 한미 정상 간 합의를 실제 이행으로 옮길 시점이라고 봤습니다. 양국 실무진이 연료 공급 절차를 구체화하고 외교장관 회담에서 진전을 이뤄야 한다고 강조했습니다.\n​\n함께 생각해 볼 질문\n같은 동네에서 한 가게는 잠시 매출이 줄었고, 다른 가게는 매달 적자가 쌓이고 있습니다. 두 가게에 어떤 도움이 먼저 필요할까요? 오늘 사설에서 눈길을 끈 근거를 댓글로 들려주세요.\n​\n12월 27일부터 28일 새벽까지 온라인에 공개된 사설을 모았습니다. 각 요약은 해당 신문사의 견해를 정리한 것입니다."
+    }
+   ],
+   "last_checked": "2026-12-28T12:49:17+09:00",
+   "completed_at": "2026-12-28T12:49:17+09:00",
+   "next_retry": null,
+   "message": "",
+   "meta": {
+    "blog_url": "https://blog.naver.com/kimbob0821"
+   }
+  }
+ }
+}
