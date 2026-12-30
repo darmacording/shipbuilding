@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
- "date_label": "2026년 12월 29일 (화)",
- "generated_at": "2026-12-29T14:13:49+09:00",
+ "date": "2026-12-30",
+ "date_label": "2026년 12월 30일 (수)",
+ "generated_at": "2026-12-30T13:02:28+09:00",
  "sources": {
   "hd": {
    "key": "hd",
@@ -10,407 +10,340 @@
    "attempts": 1,
    "items": [
     {
-     "title": "HD현대중공업, 취약계층·공익기여자 대상 ‘꽃의 비밀’ 공연 지원",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LRGZ3c21La2J6TzNVSFJsRDE0cXNaVm05TjRxY3NCajQwdERXOFdaVngtRk9FM2twVUVJbUVkb0RlbHlZOGozVmRxQnRvZzREVnlmbjQwQ0c3aVhBRlVYcnh5dUlPejQ?oc=5",
-     "press": "울산시민신문",
-     "published": "2026-12-29T13:31:01+09:00",
+     "title": "HD현대중공업 노사, 산업전환 특별협약 체결…\"AI·로봇 시대 공동 대응\"",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWSnREd2pYWjV2UGlNS09WaTJQZEZyLU9xbXIxR3JteFpWM3BlU283VjR0MTVtNW83Z3FpN1RLRzVfVmdoUG9xZ19KRnh0VnhUSnNnNHJfSWU5TVRRWVQyaE44dzRCdw?oc=5",
+     "press": "마이데일리",
+     "published": "2026-12-30T12:52:18+09:00",
      "tags": [
       "HD현대중공업"
-     ],
-     "summary": [
-      "HD현대중공업이 취약계층 및 공익기여자 대상 문화 지원을 진행함",
-      "지원 대상 공연은 '꽃의 비밀'임"
-     ]
-    },
-    {
-     "title": "태양광 관련주 급등…HD현대에너지솔루션·한화솔루션·OCI홀딩스 주가 상승 배경과 수혜 차이는",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3M2tFTEEyNXNFdmMzN18xWHNfdnNUaFlCZVc5SjVObEFFS2pNSWNwZi1RSFNVbl9tUHkyaGx2MzZ6bmtiNzRhZGdZdkFYWkt3djZaM2pmaUNWVEVmWFdmRHBxR2tsb3paOENaLWdsQUM4QQ?oc=5",
-     "press": "톱스타뉴스",
-     "published": "2026-12-29T13:25:16+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "HD현대에너지솔루션을 포함한 태양광 관련주 주가가 급등함",
-      "태양광 업계 주가 상승 배경 및 수혜 차이가 주목받음"
-     ]
-    },
-    {
-     "title": "[특징주] 변전소 건설 확대로 태양광 기대… HD현대에너지, 15%대 상승",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIdjd2WmJUaGxpRUlMUUkySXh0ems2SE1BMG50bmtQYW5ZNUdqRVlYX2VuN2dPVGtYM3NINHJLeTdtWFdCSkJhaEp1eTBlNUdOUHp1Qlc3UnRldw?oc=5",
-     "press": "아주경제",
-     "published": "2026-12-29T12:05:03+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "변전소 건설 확대로 태양광 시장에 대한 기대감이 형성됨",
-      "HD현대에너지솔루션 주가가 15%대 상승세를 기록함"
-     ]
-    },
-    {
-     "title": "HD현대중공업 필두로 K조선 신용도 ‘껑충’…조선 3사 영업이익률 두 자릿수",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jaWNQUERvMGZXekIxR1B5TjlXTmFfSlA4ZmFrNlk2RnBtWEZnRzRIb1VYcGEtSlJ5VkFkaGI3d3RSaW1aYWVtTGhTSHp1TmpOVzIya1lQcVh1c2NLTURFbFFwN3DSAWhBVV95cUxOb29EOW1kY05qYnhoYlF3bFpnVzlWWjlscnJQOG9zejVnbjVMWFRGTnhzRDBUOHVQQVFjc0Ezb05HTkQ5VHJ1UHJCRGpYeVN0RlEwS0doRjhheHRvZzZnTUxYU0JzN0pJXw?oc=5",
-     "press": "경인방송 뉴스",
-     "published": "2026-12-29T11:55:09+09:00",
-     "tags": [
-      "HD현대중공업"
-     ],
-     "summary": [
-      "HD현대중공업을 필두로 국내 조선사 신용도가 상향됨",
-      "조선 3사의 영업이익률이 두 자릿수를 기록함"
-     ]
-    },
-    {
-     "title": "美 데이터센터 건설 지연…효성重·HD현대일렉·LS일렉 희비",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzaGdwRUtBNE5TQjVuU2dlTm92X2FNMFd6eUIyeTBETG1yQ2J2bC05bGFOcHFGeTBoR1ZpUGdnQjFTX2JiampWREZPay1CMEk?oc=5",
-     "press": "딜사이트",
-     "published": "2026-12-29T11:51:49+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "미국 데이터센터 건설 지연 여파가 발생함",
-      "HD현대일렉트릭 등 주요 전력기기 업계 간 희비가 엇갈림"
-     ]
-    },
-    {
-     "title": "취약계층 넘어 보훈가족·소방공무원까지…HD현대중공업 문화나눔 확대",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHNkJDUnZIXzhYcW9ublp0d2N5UWtCUG13UjRINkdYT2lRc3dmM0trUURtQUlDckg0OWRSUFlYcDhINlhqU240azJBZGw2elJWZDBGdjBkcGw3azJ3Qk1ONm9B?oc=5",
-     "press": "매일신문",
-     "published": "2026-12-29T11:15:00+09:00",
-     "tags": [
-      "HD현대중공업"
-     ],
-     "summary": [
-      "HD현대중공업이 문화나눔 지원 대상을 확대함",
-      "취약계층을 넘어 보훈가족과 소방공무원까지 지원 대상에 포함됨"
-     ]
-    },
-    {
-     "title": "[특징주] HD현대일렉트릭, 56만 원대 진입… 4.44% 상승",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nTHV3eG5JR2N5T051bi11WGtRMUxVTWZIbE15YjBaa2JYUnZYT0Z0R2VwdFlqQlhWMWZ4cVNpT2gxYU16aUlHbGZPUQ?oc=5",
-     "press": "재경일보",
-     "published": "2026-12-29T10:30:24+09:00",
-     "tags": [
-      "HD현대일렉트릭"
-     ],
-     "summary": [
-      "HD현대일렉트릭 주가가 전일 대비 4.44% 상승함",
-      "주가가 56만 원대에 진입함"
-     ]
-    },
-    {
-     "title": "[장중수급포착] HD현대일렉트릭, 외국인/기관 동시 순매수… 주가 +4.81%",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oU19FVkZMZHRpVEI2cUl2bkQ4eDRUdTJaVUREV1Jla0lndzc3SVVBVVVEZEswYU9TR1RoX182MTlQQUtsN0lJYm9MRmE1dUFEWFFWaW5PdWxMeUVB?oc=5",
-     "press": "뉴스핌",
-     "published": "2026-12-29T10:18:00+09:00",
-     "tags": [
-      "HD현대일렉트릭"
-     ],
-     "summary": [
-      "HD현대일렉트릭에 외국인과 기관 동시 순매수가 유입됨",
-      "장중 주가가 4.81% 상승을 기록함"
-     ]
-    },
-    {
-     "title": "HD현대, 해운·물류 기업 CLdN와 손잡고 로로선 배터리 하이브리드 개조 실증",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xb2tWb3UyVFdjWlp5WHBrazAwUjczbzZieDA5bUpXWHU1eWZaYmJsS1hOd0NSRkgwWFJBdENwck5IN3VQd1YwYkJEWlZkRVNtOGNyeDNWWTRoR3cyaTY3SDRjWQ?oc=5",
-     "press": "더구루",
-     "published": "2026-12-29T10:17:25+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "HD현대가 해운·물류 기업 CLdN과 협력 관계를 구축함",
-      "로로(Ro-Ro)선 대상 배터리 하이브리드 개조 실증을 추진함"
-     ]
-    },
-    {
-     "title": "[장중수급포착] HD현대중공업, 기관 5일 연속 순매수행진... 주가 +1.47%",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoY241Yml0TDVEb1Q1cnE4SXpuM0REUlBSdHVWcWZod0RfWm95MW1lZkJXSnR0NTZqUElwa0JwakRhY0lxcm05Q2FBZ2RkTzRxT2xPSUllaDNRQzBw?oc=5",
-     "press": "뉴스핌",
-     "published": "2026-12-29T10:16:00+09:00",
-     "tags": [
-      "HD현대중공업"
-     ],
-     "summary": [
-      "기관 투자자가 HD현대중공업을 5일 연속 순매수함",
-      "장중 주가가 1.47% 상승을 기록함"
-     ]
-    },
-    {
-     "title": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zWDJaLTdsM09DWWFYdzNIU1pYR2xfYTBia0UtbmhfUVRtMmVvQ1NJSTZJRU9nY05FSngyTVV0UmtBV3JJbm1jQ3lVSUVfQUZMRm1RT1ZR?oc=5",
-     "press": "매일경제",
-     "published": "2026-12-29T10:15:28+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "HD현대 변압기 및 두산 터빈이 미국 텍사스서 수주 일감을 확보함."
-     ]
-    },
-    {
-     "title": "HD한국조선해양, 이익 늘었어도 현금 제자리, 왜?",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LektvZHpMMGdZdXdzSVNnaE0xalc2VXdUMG9EbTRxUWlkRjZvV2VMV2t4Wlp6bVhhWVpOZnVOQlVKeUVkZkF2WGQyNXRScTd4djEzSXR2QXNyOXpLSTZCb1JUS1FqcDJJWmhj0gFvQVVfeXFMT0JrY3JRanQ2VXNCVVhtQWc3VTBhenRFajR0Y2l3RUJNbnVTOVNRZllHOXp4U1RPYmNETGZZeW1yZmg0elFrSGNFb05pX2p0YTcyemIxb1BKdTRQNGxGQkhSMWVEc0pqbFlfM1Bzdjg0?oc=5",
-     "press": "한스경제",
-     "published": "2026-12-29T10:07:14+09:00",
-     "tags": [
-      "HD한국조선해양"
-     ],
-     "summary": [
-      "HD한국조선해양의 이익 증가에도 현금 흐름은 제자리걸음을 나타냄."
-     ]
-    },
-    {
-     "title": "HD현대, '832만' 자사주 소각 다가온다…지배구조·주가 '일거양득' 기대",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xa3VqOEVacHJWNTVBRnFpOU5jOVN0RWR1cDZHQzNRQVVBcllyRGdyMF9qQmRHYmdPOGFKT0QxUUxQNlF4cmdhZHl3UDlIWlIwdG50ZUZsUDZLNFBFZXRSVEp1TnZNV2JLYUprQVZXRVo?oc=5",
-     "press": "연합인포맥스",
-     "published": "2026-12-29T09:22:58+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "HD현대가 832만 주 규모의 자사주 소각 절차를 앞두고 있음.",
-      "자사주 소각을 통해 지배구조 개선 및 주가 부양 효과가 기대됨."
      ],
      "related": [
       {
-       "title": "HD현대, '832만' 자사주 소각 다가온다…지배구조·주가 '일거양득' 기대",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBleXhGeUFlYTU0RWZDUFNSd2FXS2p2ZHVYZU16M0xXN21VTWVIT0lTWi0tcGVBRGljSVQxRzFyUV9pUWlwcHd6WUIxVlk4TUluY3VjeHpkQ095MU1yUTlhMlNjLW9qQlhqS0FZSzVlU0RQdw?oc=5",
-       "press": "KB Think"
+       "title": "AI·로봇 시대 대비…HD현대중공업 노사, 산업전환 협약",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDSXkxLWdzRlJiQUxxVmFkdHNzQXdWWEtvaWk4aGQ0b3ZNUWcwdnhMbEdvSDl6LWU5WktMWG5yc1ktcUktdDhUMkVfVVdSTm1WdE53ejRJSXlkdXg0TVE?oc=5",
+       "press": "뉴스투데이"
+      },
+      {
+       "title": "HD현대중공업 노사, 조선업계 첫 ‘산업전환 특별협약’ 체결…AI·로봇 도입 공동 대응",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NVi02dDEwaklUNE5QUFVTV0QxeHcxbmd4U0tBV2tFRmoxZUo4c3NkbDdkRWhWc2E3LTREYXlFdnJ5clBKdWQ4dUx6Yy11UUtlb2FVa1EwX0pOcjc5VmFFc3FBYjJQamsxZEpMR2NmMjZLUQ?oc=5",
+       "press": "인더스트리뉴스"
+      },
+      {
+       "title": "HD현대중공업 노사 산업전환 특별협약, AI·로봇 도입 따른 고용 변화 공동 대응",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsdV9LdzE4SjdNWktaT2xUajFLOTV0RWRFNUltYzJiV1ZBMlRpd1pYWHJjWVB1cVQ0OVVMd25Ea1p6UjVWNy1ERzhMeTZsclJUVzh4SURRbGd0MnE2ckdGdlJOU1QyaTZYS3FQVmQtT2xMbVU?oc=5",
+       "press": "비즈니스포스트"
+      },
+      {
+       "title": "HD현대중공업 노사, AI·로봇 도입 대응 '산업전환 특별협약' 체결",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ESC1hRHE0UXBEdC1ZRWc2MjNHMlhHVzVEZi1qN1RkY1JuQmxSSVlQNEE5SDJvUTRjVUtmM1dWOE9tdlJtQ0w0N0lFRzFHRHpwVUFFTVd1aXhVOG1RNVVoQW9UNzlsY0IzQ1Uw?oc=5",
+       "press": "서울타임즈뉴스"
       }
      ]
     },
     {
-     "title": "HD한국조선해양, 최대 실적 넘어 암모니아선으로 미래 일감 확보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmMjNRenE0VDVLS21pQjJ5SEgtRHh3Ty1UcDJwcVNhUFVOR0h3X1RQUGlZOFVPV3lRM0V3SEVKaTMzdEMycGRXRm5rME9oMm41ZWxUZkJjMlVsWjlaektZ?oc=5",
-     "press": "데이터뉴스",
-     "published": "2026-12-29T08:43:00+09:00",
+     "title": "AI·로봇 신기술 대응 나선 HD현대중공업 노사…고용안정·직무교육 확대",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PYloyZjZrRnlFNFprNFVhSkJHYncyVFB2YlBVLVVOY0tEOGdwQTVzRHJsZ2ZZYm9RTW5WNDhvS0JKa3hzX2ZTbjB6bFRob3MwMWtlWWxrdEM4RkxSMWdUVUdLNC1HXzVFVVE?oc=5",
+     "press": "뉴스티앤티",
+     "published": "2026-12-30T12:47:42+09:00",
      "tags": [
-      "HD한국조선해양"
-     ],
-     "summary": [
-      "HD한국조선해양이 최대 실적에 이어 암모니아선으로 미래 일감을 확보함."
+      "HD현대중공업"
      ]
     },
     {
-     "title": "[단독]HD현대일렉트릭 美법인 피소…차별 신고 뒤 해고",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hZGtKTUhsZ25hSlZXNGhfdEd0ZUpTTW5RaDA5TVY2ZnlqQlJuQ2JxcC1JMkFzUzJvR1c1ejVtalBXMkNsdm5Cb2F2cmNuckNicTJTNWFzRFU?oc=5",
-     "press": "더트래커",
-     "published": "2026-12-29T08:32:44+09:00",
+     "title": "HD현대중공업 노사, 조선업계 첫 '산업전환 특별협약'…AI 도입 앞서 노조와 협의",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zV1N6UXpnWG94Z2V6LVRJRjQzSzNtQUIwbEZZemxZbnMtbmFXTk91aXBaSGxJd3FQc2pIaFQ0REtTelRjNWhVSnAycw?oc=5",
+     "press": "아이뉴스24",
+     "published": "2026-12-30T12:31:59+09:00",
      "tags": [
-      "HD현대일렉트릭"
-     ],
-     "summary": [
-      "HD현대일렉트릭 미국 법인이 차별 신고 후 해고 건으로 피소됨."
-     ]
-    },
-    {
-     "title": "서울대-HD현대, 5년간 AI 기반 산학협력에 158억원 투자",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWQ0xRQXd0TUF3S3ZDQ3ViVFNxampta3hVd1BqU1NMdGQxMVhUd0dpSWk0bVRNYlh3TmRzLVF5ZVdFdzg5YURuQ2V5d19TQQ?oc=5",
-     "press": "전자신문",
-     "published": "2026-12-29T08:04:31+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "서울대와 HD현대가 AI 기반 산학협력에 5년간 158억 원을 투자함."
+      "HD현대중공업"
      ],
      "related": [
       {
-       "title": "서울대-HD현대, 5년간 AI 기반 산학협력 성과 공유",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MTQzZHZjYjZNMllsOEpzc1dmT0duTWN1Nk0tYnhnbTJqb3B6UzhKaXBacnhNdy1pQ203bUhDZ2lsLUFDVVJOb3NnSFJaa1FkQm1nbGZ1alNSS3RxTUhYTXhKbUZyR3o2OW0zcw?oc=5",
-       "press": "한국인포맥스"
+       "title": "HD현대중공업 노사, 조선업계 첫 ‘산업전환 특별협약’...AI 도입·고용안정 협력",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxWGJPb1BZSXNob0hycHlJUGU4bDVSbXN4emx2a2dnNzZrRTNzcTZFNEk5cmVyLVVkNDJNT2V5RV9paG14d1FYamY4amV1dzlXeEQ0OEdnNWtTSjE5LVRBUG9B?oc=5",
+       "press": "CWN"
+      },
+      {
+       "title": "HD현대중공업 노사, 조선업계 첫 산업전환 특별협약 체결",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uODZsb0xQNTJ4bThheHV4VGV4Wi1fa2Zsem9Fc3RVSUo4UlNZdlJFNVp6YVE4NkJlM0wyM0xJOHB4aEpiRTRGNndRQmpNZTkxcmc?oc=5",
+       "press": "매일경제 마켓"
       }
      ]
     },
     {
-     "title": "韓 가동 로봇 2026년 정점…HD현대·두산로보틱스 ’AI 전환’ 기회 By FinancialPost",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbF9tZHdENnZtQXZSZHFZQ2M1TEwzZDJBRnhJdU5nU0NYR0I2YVViSkgxOWxRX2lXaTBIb3dnQkdlQmpsYVlaejRfYlMzYXR6YUdIMF9GcGlTbnFvczdjelNjaE9FTXFOWElVdWJJblM?oc=5",
-     "press": "Investing.com 한국어",
-     "published": "2026-12-29T07:31:00+09:00",
+     "title": "[거버넌스 모니터] HD현대·LX·동원, 간판값 껑충…'단독 상표'와 '요율 인상'",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1meGZ4UkRBLVFsdkZBX2JQTWU0YzRWcmdiWllBVFV4WVpzcUc2WHRNREJVWVljYVdGTlFaTVNoUENIOG5hbDY1cmM4bw?oc=5",
+     "press": "아이뉴스24",
+     "published": "2026-12-30T12:18:25+09:00",
      "tags": [
       "HD현대"
-     ],
-     "summary": [
-      "국내 가동 로봇 수가 2026년 정점에 이를 것으로 전망됨.",
-      "HD현대 및 두산로보틱스에 AI 전환이 주요 성장 기회로 분석됨."
      ]
     },
     {
-     "title": "태양광 투자 다시 살아나나…한화솔루션·HD현대에너지솔루션 노려볼까",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41RUJoQ1d4QmJqdjdiV2pmQ0tRNng3a25SaXhwQXpNVmc5QTBCc0dZV0drY01BeTFvYVdDdkV0SGZJNzBtTnY4dXduUXFkVkZySFdRSTBnelAwMVRPeXQyT3dPY3lHYlF0bDVxeW9hbUh2VzA?oc=5",
-     "press": "핀포인트뉴스",
-     "published": "2026-12-29T07:15:54+09:00",
+     "title": "HD현대중공업 노사, AI·로봇 도입에 따른 직무 변화 사전 협의한다",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jRkp4SlJEOURlWTVZZnhzMTJxdmdod2wwaXNQU0dlWExMa3lDLWFDellVZUVHYUxVMVViNDdKdVphVUl6LUQ3OXJjS0hHb2VNc29yMjZCMmdLVUVPSlprZmNwYTNNZw?oc=5",
+     "press": "열린뉴스통신",
+     "published": "2026-12-30T12:17:06+09:00",
      "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "태양광 투자 회복 흐름 속에 HD현대에너지솔루션 등이 주목받음."
+      "HD현대중공업"
      ]
     },
     {
-     "title": "‘함정 명가’ HD현대중공업…최초 전투함 생산, 해양방산 역사 50주년[이현호의 방산!톡]",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ta3JQd05IU2JvWm5PQk5rRDV4dGo4N29CVEo5Q3lpXzhLYmNvdF92a281eXRrcDJFRmJqRlNLMXRRRDRaLTJObTVFb05WV1lwb0HSAVNBVV95cUxPOHVzWUVlUUNBbDlNMnpXVHNHY3ZIWVJvZS1RTXQtb1Q1WnlZMFlSc1NtUlFDTlRpYjZZSV9QUlU3eTV3bXFabHZ5R1RZTTNlYmZwcw?oc=5",
-     "press": "서울경제",
-     "published": "2026-12-29T07:00:05+09:00",
+     "title": "HD현대중공업 노사, 국내 조선업계 최초 ‘산업전환 특별협약’ 체결",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CZDFIYUtIVW1UbnlEeF9UNURqcGVSSVUySGVxajlfVzlBMjNsWjJFN2ZIeFdETzMxVDhNNWdVOEhXbUZhc2VvVENpVjUtc2xTUmNmMGphY25kcFhEcmU2NXJ3NDlWUWpscjc5Yw?oc=5",
+     "press": "메디컬투데이",
+     "published": "2026-12-30T12:08:05+09:00",
      "tags": [
       "HD현대중공업"
      ],
-     "summary": [
-      "HD현대중공업이 최초 전투함 건조 이후 해양방산 50주년을 맞이함."
+     "related": [
+      {
+       "title": "HD현대중공업 노사, 국내 조선업계 최초 ‘산업전환 특별협약’ 체결",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93UDN1SWxqLVBObDZDa2NzWEQ3RW1ZdFk3cndLTy1OWkN5dWgyTzE3bktKdjdkNktLMzFrd1BFbnJnRDh3RE5nVnNfaFNQX3p4VkI4QzJWSnJZQzYxb09wZW5NdUJpUGJMNW15Y0J0VWI?oc=5",
+       "press": "이머니뉴스"
+      },
+      {
+       "title": "HD현대중공업 노사, AI·로봇 도입 확산에 '조선업계 최초' 산업전환 특별협약",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZ2NlSmtUS2VvY2RqNTJpcHdheXE5U3NHYjdQVHpKSEJSMzVnci1yNl9odG1xa2JtRy1vaE5IejBIZUZxazVZWldVQ2tkM016Vm56b3V1Sm4wYUQyRGpQYdIBeEFVX3lxTE8wMUVaYUZac3pETWJUSzI3VFRMY294b0lPcm0tZGZYWUZySUFZQ0Rud2tUZEY4cHI4cVBMS0V2bjdma3N4bzUyRDkySGwzaDRLdnFPNlBnSEFEWTRKa0lRNHN0Q000b1BSU3hvNFBmS1NNUmpxbXl3cQ?oc=5",
+       "press": "뉴시스"
+      },
+      {
+       "title": "HD현대중공업 노사 '산업전환 특별협약' 체결…\"국내 조선사 최초\"",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnQV9jdkU5UEw5NHVVclhpdjRMOGZTaXE5Z1dTUXQwZ2hSTWcta0tDMDBtclRrU2tySE1McjI4a1lKMU5lWWNSTkJwNDRxTnB3ZEtMcjNDMmxJY3ZwcXJ3eEFVdWQ?oc=5",
+       "press": "뉴스1"
+      }
      ]
     },
     {
-     "title": "HD현대·씨엘디엔, 로로선 배터리 시스템 공동 개발 MOU",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90T01kSDFRVWo4bUc3RUZoNXlFQmxlbjQ5aXlBbG8wM0I2c2Q4dVVqX1lhaWZBNlBjeExSb2FZd0hGWWk5YXhUZDFsZGgxQ2tWNE1UTE9VTGk?oc=5",
-     "press": "더트래커",
-     "published": "2026-12-29T06:47:48+09:00",
+     "title": "\"AI·로봇 도입 노사 공동 대응\"…HD현대重, 조선업계 첫 ‘산업전환 특별협약’",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYjN2eUp4QjJ0UnJrMUxfVkdMVnpGUUtabVczUXVCMjhlenkyZ0FrcVdGbjBtMXFHRWFfVHRPYWpCN2RUdnRJc3FOaFRQeFh0Tk5QUGVrNVZReDY1RHh2V3ZFcjJFeWpqS0t4UHlLZGdBdzVzeW5hbFctbnpwbXJmdA?oc=5",
+     "press": "이데일리",
+     "published": "2026-12-30T12:01:30+09:00",
      "tags": [
       "HD현대"
      ],
-     "summary": [
-      "HD현대가 씨엘디엔과 로로선용 배터리 시스템 공동 개발 MOU를 체결함."
+     "related": [
+      {
+       "title": "HD현대중공업 노사, AI·로봇 도입에 공동 대응…조선업계 첫 산업전환 특별협약",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5OE5HNUlQM3A5R3J3bUJsU2w5M0xBTXRXOTRuckZibVV2M3dMd1ZOTzc1eVFSamhIOGc2d1dXWUdUSF9LcWJJSV9mOVpNQk9iOGlvRA?oc=5",
+       "press": "이투데이"
+      }
      ]
     },
     {
-     "title": "HD현대, 로로선 2척 배터리 개조 실증 돌입…‘2조 선박 전동화’ 승부수",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOXVkanAzVTV4ZDdIT3lyaWRjWUpFc2w4TUN2WnhBQ2dlVUlyb3lvLVNIcEpEVTV0aDMzbU13QlNfWEVJYmxYWmxxRk11OFk2T3pUMC1CbHA2aTJXd3JfbUlNcWVEckg2ZFIwNHVPV1J4MXVscmdfVkNQVWNHN24xSWlB?oc=5",
-     "press": "글로벌이코노믹",
-     "published": "2026-12-29T06:33:34+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "HD현대가 로로선 2척 대상 배터리 개조 실증에 돌입함.",
-      "약 2조 원 규모의 선박 전동화 시장 선점을 목표로 함."
-     ]
-    },
-    {
-     "title": "삼성중공업 4%대 낙폭…조선주 대체로 약세, HD한국조선해양은 1%대",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0UTRfNHRwQklZN1NTeVVsQkU0WXZjdmFlTXdkVHRmdi0xYkFOeVZ5blhTaExfc0ludmZSTDFURVlMWjYzOXFFM1NGQVAwN0xiRlhxamlVX0VYQ21SOHl2bGN2MWtHR0Fn?oc=5",
-     "press": "CBC뉴스",
-     "published": "2026-12-29T06:20:00+09:00",
-     "tags": [
-      "HD한국조선해양"
-     ],
-     "summary": [
-      "조선주 전반이 약세를 보인 가운데 삼성중공업이 4%대 하락함.",
-      "HD한국조선해양 주가는 1%대 하락세를 기록함."
-     ]
-    },
-    {
-     "title": "AI 태풍에 삼성·SK그룹 시총 올들어 740조 '쑥'…HD현대·한화그룹 두 자릿수↓",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CRWFDbjE2aWt1NU5EajZmZm1DWXh5UkEzUUFWNEVLNFM5R1ZhVEZWbWhEMEkwdDZHUHU3cG16bllsbDB6ai1wNWlxUGJuSGxzMWduYnBBNWN4SDBfQy11b2RIajJIdjdCX2JHY0d6dWVtSmc?oc=5",
-     "press": "소비자가 만드는 신문",
-     "published": "2026-12-29T06:10:00+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "AI 붐으로 삼성·SK 시총이 올들어 740조 원 늘어남.",
-      "HD현대와 한화그룹의 시가총액은 두 자릿수 감소세를 기록함."
-     ]
-    },
-    {
-     "title": "美 AI 전력시장 뚫는 HD현대·두산···엔시날서 성장판 넓힌다",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1taHF0TlRqZGt1d1ZKOTZKWjFnZ2xaWVFoNVRKVGRHY1NyWkVnSG81OHU5YnJzcVl0SjhWSHR3LW9Ucy1Ld3J0TjhuTVNodWozeXY1cDd6R0ZuRnBPWXdqQkY1ZExyVnpTTVE?oc=5",
-     "press": "뉴스웨이",
-     "published": "2026-12-29T05:48:04+09:00",
-     "tags": [
-      "HD현대"
-     ],
-     "summary": [
-      "HD현대와 두산이 미국 AI 전력 인프라 시장 공략을 추진함.",
-      "엔시날 지역 등을 기반으로 전력 사업 성장판 확대를 도모함."
-     ]
-    },
-    {
-     "title": "HD현대중공업 특별감독 등 결과 발표",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZT2dfSmVIYlkyTGRKbEZwOVhBZVlEb3ZkQVpJcS1peXlxM3NUUkpzWWFzeWdkRjQ4ZzJHRUpiN1p6eF9TaENoZXl4N21TUExhX2ZENkVTUkNkdDg0X2ZqM0Z3?oc=5",
-     "press": "서울Pn",
-     "published": "2026-12-29T02:28:44+09:00",
+     "title": "“AI·로봇 들여와도 일터는 지킨다”… HD현대중공업 노사, 산업전환 동행 선언",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjVWkzYzhxaEw0MUhKc1U5RHZneEwtTnpZTUZFQ0R3aFVsX040WlQ4TV9RbDl0eUVRaWJtR0ttMF90WnpCRTBvbHFPOFk2TGtMNk1FckFOUVN4ZFNiNVIteVNYYw?oc=5",
+     "press": "매일산업뉴스",
+     "published": "2026-12-30T11:56:08+09:00",
      "tags": [
       "HD현대중공업"
-     ],
-     "summary": [
-      "HD현대중공업을 대상으로 진행된 특별감독 결과가 발표됨."
      ]
     },
     {
-     "title": "HD현대중공업 선행생산지원부문, 안전과 화합으로 하나 된 뜻깊은 송년회 개최",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wa3VsNTJoYnBEVF9VZ1NwTWJ6OHVhMDc3Yk9qTElzcmFWODM2TTVZVkd2d2ZZZGVkRHdKbDhTbVp5TUhIMkJwWHBPNVgxMl9EcHQtVS1B?oc=5",
-     "press": "뉴스21 통신",
-     "published": "2026-12-28T23:41:50+09:00",
-     "tags": [
-      "HD현대중공업"
-     ],
-     "summary": [
-      "HD현대중공업 선행생산지원부문이 연말 맞이 송년회를 개최함.",
-      "안전 의식 고취와 임직원 간 화합 도모를 목적으로 함."
-     ]
-    },
-    {
-     "title": "HD현대중공업 YLC 봉사단, 연말 맞아 지역 청소년 꿈 응원",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83OWMxcXE4YWIxLWFRR3VVQVVIUWg2Uk9nNG1KdkxSYnZITFFTbWl6RkVabk1YZW9JRWFmdW9mT3ZFMElkNWVDN3dJY0xSNFd4bzdhejExNmlzNzVKUWxlUzVFeGhHbENRbVdsMQ?oc=5",
-     "press": "경상일보",
-     "published": "2026-12-28T22:03:29+09:00",
-     "tags": [
-      "HD현대중공업"
-     ],
-     "summary": [
-      "HD현대중공업 사내 YLC 봉사단이 연말 사회공헌을 전개함.",
-      "지역 청소년들의 꿈과 진로를 응원하는 나눔 활동을 진행함."
-     ]
-    },
-    {
-     "title": "[데이터 뉴스룸] 운송업체 50곳 영업익 30% 넘게 늘어…HD현대중공업 1년 새 영업이익 1조 넘게 늘 때 HMM·한화오션은?",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raW52dWV4OG85RnJZTTM4bnk3alhpR3ZMeEJRQWN1VzYyTExBYWRuODhISTV3U3ZjeF9FbUpUdG9VQlpYaVNHU1JibVBjZzhTczBCS3BuSjFQTEhmekI5MEZOcF84Ulpl?oc=5",
-     "press": "녹색경제신문",
-     "published": "2026-12-28T20:07:06+09:00",
-     "tags": [
-      "HD현대중공업"
-     ],
-     "summary": [
-      "운송업체 50개사의 전체 영업이익이 30% 이상 증가함.",
-      "HD현대중공업은 1년 만에 영업이익이 1조 원 넘게 급증함."
-     ]
-    },
-    {
-     "title": "HD현대중공업, 문화나눔 대상 보훈가족·소방공무원으로 확대",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HYXQ3WE9FZzk1UXktRFplSjhZWkhQQXBDUHlray1BWE4zS3ZyZWJoNHlZT3NvMDdlQ3JpeHZhaWp1RXJoUHdVTVhpVUVtb01kNUpZQkhwM3RKWUozSW5sN1hfajJzeHk2TllZa2dR0gFyQVVfeXFMTjdaeTJtTkQxRHd3UTVCSHdwSUFPV0RIS0k4MVU3dExqd19FSUkxLTluM1dBcFM4MFpRVGY1am1qT0VXaXRCakV4Znk1N3licnI2RUtLSThMX2U1bFhxVWxmVFUyMXFjc05pMGhNQU0tZEh3?oc=5",
-     "press": "딜라이트닷넷",
-     "published": "2026-12-28T18:23:51+09:00",
-     "tags": [
-      "HD현대중공업"
-     ],
-     "summary": [
-      "HD현대중공업이 문화나눔 사회공헌 지원 대상을 확대함.",
-      "지역 보훈가족과 소방공무원을 문화나눔 대상에 신규 포함함."
-     ]
-    },
-    {
-     "title": "HD현대, 2조2900억 겨냥…로로선 2척 '배터리 개조' 실증",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TTXVNXzRiZVRqc093RWVVZ2pxNVVUMnU2TEVyZ1ZDNVNMZ2JvVFk0d0tqU1BTU2ZGbWRTYU9fRFRPWDNSbnJoR1dvNk1fcXE2djhhaWVBSmlWbWtyU3NIN3hqZjV1d0dZbWZN?oc=5",
+     "title": "HD현대일렉트릭 美 앨라배마 변압기 공장, 흑인 직원 차별 혐의 피소",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54Wk9SUVU1Y0ZSbV9OUlNMTjd2dktLZHRSTWFaZ0dyUTJ5TUh3dS1jRHhyOVdkeHozLW9WUWtpbmdnNXU5cVkzNThGMDR2b2RYelZTRTk1WDJlYWpwYVdob01VSjZ0ckRXaUR3?oc=5",
      "press": "한국신용신문",
-     "published": "2026-12-28T18:10:00+09:00",
+     "published": "2026-12-30T11:49:00+09:00",
+     "tags": [
+      "HD현대일렉트릭"
+     ]
+    },
+    {
+     "title": "HD현대중공업 노사, 산업전환 협약…AI·로봇 도입 사전 협의",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdzY0U3pKUlZEOGk1M0VkTnJTQkMwNnBlUjVxaDlxdFBxSW5LWEZwWTRIR29wanY3SnZxeENEUGVkdjh1UXNyWG5EeEZVaEdiOWVXMGdiRkk5LVlJa0tuTDIyRVBBU2ZBdlBzONIBb0FVX3lxTFB3cXBvbm90MWVMNUxNZVpHS2xOY3JEWUN4Yi1SNmxUeHRJa3hLd3ZWdWx5UUxRYU5DLUhEbDRlM3Blel9Lb3BoSDByajBsd21GY0p3RUZLa2pCdEpaYmNKSGtvQ1pOdVFJa0p3cU9vWQ?oc=5",
+     "press": "한스경제",
+     "published": "2026-12-30T11:48:39+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대중공업 노사, AI·로봇 시대 산업전환 공동 대응 … 고용안정 협력",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VVUtsSEFDUWpKTVl2MW5sRzF5UU9KaVJPTXIzSG5xeFVRNnNPa3lQRWtrQWloa3pSYnVMdjdLdmpDbzNXS0pwdWlWUjNDYmYzd1pFY0FRNEkxaVpveERkbllnQUVqMDgwdzNkeQ?oc=5",
+     "press": "워크투데이",
+     "published": "2026-12-30T11:41:55+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대중공업, 노사 협력으로 조선업 산업전환 선도",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56N09iZEE1c2tmLTBRU09KMmc2N09vYTBHbHJUUm1FS2xSdEZhNkRpWXhmRHYzclpSampqTzVCTWwzT2lQci1oa2FiNWpsRU93eVhzV3JPR0Rna3gxcXBpdlc1bWhqa3o5Z25qYllOQ0c?oc=5",
+     "press": "에너지신문",
+     "published": "2026-12-30T11:39:38+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대중공업, AI 전환 속 고용 안정 추진…노조와 특별 협약",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZU9td0VXd0QzNV9tT1BucUdGaUc5LTY1TFUyOXpWSDVGcWNMM3NLUzBZQTFvLXRzZHM3eGRjV1F4eEpnVndGY0kwdDZXa2pxenljWWlR?oc=5",
+     "press": "지디넷코리아",
+     "published": "2026-12-30T11:39:35+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "수주 호조 HD현대 4개사, 신용등급 전망 '긍정적' 상향",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50MjMtYzNPXzJMM2JGczNSZzlodkpxWENpUTQ2RHlrN1c2SEsweU5nbTY2N0pNVVFiZGJIUVNZaHloeDFub0g1cnl0TVc2ZFBpSFl1dlgxYTRPeEJRbS15ek54WmFvSTV2VGgw?oc=5",
+     "press": "한국신용신문",
+     "published": "2026-12-30T11:38:00+09:00",
      "tags": [
       "HD현대"
-     ],
-     "summary": [
-      "HD현대가 로로선 2척의 배터리 개조 실증 작업에 착수함.",
-      "2조 2,900억 원 규모의 친환경 선박 개조 시장을 겨냥함."
+     ]
+    },
+    {
+     "title": "HD현대중공업 노사, ‘산업전환 특별협약’ 체결…기술 혁신·고용안정 협력",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EODBpcDZrY1c2LTdwSXFvUUNlMWRCV0I0YkktQlpVSlNvRndhZFRndDdJbVFuWGVnRDZURVExT2JFNE56cFZaaXVoOEhDdjc2UFdhbURBbERyaGNESmxweDUwRk11ZnA1V0QwLWxpSQ?oc=5",
+     "press": "이코노뉴스",
+     "published": "2026-12-30T11:36:40+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대重 노사, AI 도입 함께 논의한다…조선업계 첫 ‘산업전환 특별협약’",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LWlFNTXFGel9VZTgtWGJROGZVQzc0ODlzNzFSdFlDbDB2TzVwUUVzejFFS0tsRHZQdDZRUUt4WlFPN0dweF9nUUJqbS1CSi0xQnfSAVNBVV95cUxPcW1KekxXMmUyTkJYbXBsYkctNm9kSHdvSzNGVFpMWndfM3lXTXVjQ0h1SlFEU0NyQ2RnU1FxUXdNcGJCbk02RTkxUlFmQ2dwOEtsaw?oc=5",
+     "press": "서울경제",
+     "published": "2026-12-30T11:30:05+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "자율운항선박 이어 AI 조업 관리…HD현대중공업·한화오션 러브콜 쏟아지나",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZWnJ1RVlIeHJZaGNwVDcwQzZrcGp5RnEyR2F4U2lEaDFjdllQNXJWNHY3VHcybFE2ZFlZdVJfWGpwWU1zdnlmY2JVT3BlbUY5THR3MEcyRXZOUWU1bFZvY2ZJUTFQVG5ZdEtwQTZJVjJXdTA?oc=5",
+     "press": "핀포인트뉴스",
+     "published": "2026-12-30T11:08:36+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "데이터센터 짓는데 빚까지 동원…HD현대일렉트릭·효성중공업 눈여겨 봐라",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UZVhiRnRYQ1JzNkhBeURBck9FTDc4Z2F6NHJJQkp4ajVFdkhaWmVhbWtkSTgyQVhjS3RsTFl3a0F5ZVdyZUh1UWtTLVdIcEc4N2NwQzNkT3UxdmhOQk1NV1J3djMycmVmb2tmaHJXN1BzcWM?oc=5",
+     "press": "핀포인트뉴스",
+     "published": "2026-12-30T11:05:21+09:00",
+     "tags": [
+      "HD현대일렉트릭"
+     ]
+    },
+    {
+     "title": "울산과학대생 20명, HD현대중공업서 선박용접 실습",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92X1E0ZHJWbGFxcWlTQUhiV3Z3YlNQZGdmOTZSVHlSRjdCQmJZSVVZWXRyQTVWdC1iaThURGF4ZG1RUWtQZ0JaZWsxaEhMakRJdUNiMDNQZXBRQ2pFbklRS3FsSm9MLTVTOFAzRw?oc=5",
+     "press": "중도일보",
+     "published": "2026-12-30T10:39:43+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "[특징주] HD현대에너지솔루션, 2%대 상승세 보이며 거래 중",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxWmdxTV9DZDVUUElmbUstOXo0QVBxU2FwbWNuMlZfSmF6MWJDWG4ycnNOLTR0azJCaERudVhDNTRONkRiM2c4bU1IZw?oc=5",
+     "press": "재경일보",
+     "published": "2026-12-30T10:30:27+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "울산과학대, HD현대중공업 기술교육원에서 선박용접 '학교 밖 수업' 실시",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BTGR5UGdQa0lvMzFQUUdDa2h5LW5pSHpudFZXUGhhbGRZS1RWYTZFYmY4WGpJWFhVTzY2Q3dsSjdRcUZxZ2lSbW85MFRZRnoyZUhuZjlEVHg2N1B5WFdSNHdKdDVGdw?oc=5",
+     "press": "한국대학신문",
+     "published": "2026-12-30T10:28:38+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "HD현대에너지솔루션, 11만원대 진입하며 상승세 유지",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjRzY3U3JNRWxWdF9vYVdJSzNXdldha01iWVhWUWtuRkRETFNmWFlLS1JSOHI1XzFoV19hOUU0VExGRkdoRlNFR3RVSQ?oc=5",
+     "press": "재경일보",
+     "published": "2026-12-30T10:26:05+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "[장중수급포착] HD현대마린솔루션, 외국인 8일 연속 순매수행진... 주가 +3.13%",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSG9QZmczSWp0Qlo1ZjFyVk8tOEFYTlExSmxpTWNoSHA5Z2Y1M3JTa2ZmYktKdUhlbkVLRmtNOUxJNGZ2bjYwdXNKemFCNjBBU2c3NTFFNGFMWjU4?oc=5",
+     "press": "뉴스핌",
+     "published": "2026-12-30T10:17:00+09:00",
+     "tags": [
+      "HD현대마린솔루션"
+     ]
+    },
+    {
+     "title": "[특징주] HD현대에너지솔루션, 中 태양광 공급 조절 기대에 3거래일 연속 상승",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbXk5cmYzUDhpVTVHRzdWZlVMQ3NTUGdaMV9ERmcxMURYWU5EZFhRMUFtR1VxanpIV242TXNTbjRFam56SWxxclhYNnpyaFo0dmNzeE5EVDliZw?oc=5",
+     "press": "브릿지경제",
+     "published": "2026-12-30T10:11:00+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "핵잠 2027년 바로 건조…한화오션·HD현대중공업 맞대결",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJS0wxeDgyMGJuMTYwVDJkTWUwWE9aLXlwYm1vUWN4NkxISjRuc0tjdkhpOWttRzRhYU5wME92V2RxcWlTXzEtY29kZWhmN3ZZT1A2LUVYNnNtUTk1LThnV3VVNW9OcHBn0gFsQVVfeXFMUEcwUU9BSFdnTkFSNkt0WS1DV3I4bkhEMUx1TFlkZ29aZTdJZVVVcTlrcjFoWUo0MDZhWi1tZUpqQm1DOXNDd2JMYnFjTWh5Qks3TmlIc3M0dW84LUtNQTcyVVN5Wm5yd1FheHJG?oc=5",
+     "press": "엔지오프레스",
+     "published": "2026-12-30T10:00:00+09:00",
+     "tags": [
+      "HD현대중공업"
+     ]
+    },
+    {
+     "title": "삼성전자 노태문, 전문경영인 자사주 취득 1위...오너는 HD현대 정기선",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96V2hJVlBWcnpDQVVSSVFya29vNVRyQUJ0aGZHbnhZVVl4eGdnVEZUMHF2bVFLbFA0NnNKUXpUbXpsMFNXQUxVQmF3aVhrTURSQnhmb2ltVGxzQkowYUVVRDVTZE5QYjJZOFFGNg?oc=5",
+     "press": "뉴스락",
+     "published": "2026-12-30T09:37:48+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "한화투자증권 \"中 태양광 구조조정…HD현대에너지솔루션·한화솔루션 수혜\"",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14QnNNZ255WHJ6MFNVQm0wZ1BwdElMTmQtdzVxZDI0dnR0VG82WnBxZ2xmSGg5T25QZW1oZll5Q0pJd2RkeXctLUZVTmE5T29JRzA5N2w0Z1cycXdYZzJFamRaSzFhUVZVdnZuTk5HOA?oc=5",
+     "press": "팝콘뉴스",
+     "published": "2026-12-30T09:30:01+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "HD현대 주가 하락 중",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SaUwwOVRiLTRPOGZXMTFXWWVZcGg3TEUtdVNxVXFpVEM5WEoxdkhzNk1SMkl0VkdBbHlJTVZzbkNudnFIb0pUcXRtdERmT0JsWG5jZEQwemRIbE1G?oc=5",
+     "press": "아시아뉴스통신",
+     "published": "2026-12-30T09:14:30+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "한화투자 \"태양광주 중국 공급조절·국내 정책 수혜 기대, HD현대에너지 주목\"",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wblRmdjgzRUp5dk1PbHN5YTdaS29hdV8tS19XeUdvU25IV3BPeHlWaV9Vay1hQ0JRamdCa0VXTzNPbThRM2VEQ0xpVnFZQTM5M0pYQUZacVhzaGRuZVNEM0ZuX2lZUVFEc0VudGtDa2dpNnM?oc=5",
+     "press": "비즈니스포스트",
+     "published": "2026-12-30T09:04:47+09:00",
+     "tags": [
+      "HD현대"
+     ]
+    },
+    {
+     "title": "한화證 “태양광, 중국 저가 경쟁 완화 기대⋯HD현대에너지솔루션·한화솔루션 수혜”",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vV1B4UEdQUldkZGZNZHVRV2E4T0xSRXRQcEoySTh5TFZRMVVmLUpTeTJXRXFMRjRQMXhQR0syU3JWTGJTN3ZXMFg5WGJnaEQ3Rm9mbg?oc=5",
+     "press": "이투데이",
+     "published": "2026-12-30T08:26:00+09:00",
+     "tags": [
+      "HD현대"
      ]
     }
    ],
-   "last_checked": "2026-12-29T14:13:49+09:00",
-   "completed_at": "2026-12-29T14:13:49+09:00",
+   "last_checked": "2026-12-30T13:02:28+09:00",
+   "completed_at": "2026-12-30T13:02:28+09:00",
    "next_retry": null,
    "message": "",
    "meta": {
-    "summarizer": "gemini:gemini-3.8-flash",
+    "summarizer": "gemini:gemini-3.8-flash+extractive",
     "keywords": [
      "HD현대",
      "HD한국조선해양",
@@ -429,20 +362,20 @@
    "attempts": 1,
    "items": [
     {
-     "title": "2026년 12월 29일 일간조선해양",
-     "url": "https://www.hhiun.or.kr/board/SilBoard/2816532/",
-     "date": "2026-12-29",
+     "title": "2026년 12월 30일 일간조선해양",
+     "url": "https://www.hhiun.or.kr/board/SilBoard/2816559/",
+     "date": "2026-12-30",
      "images": [
-      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/1e34e5283eca4318aa428ef0bef26121_s261229_1.jpg",
-      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/7ef6aae2674d43cda5eef14f26be97b4_s261229_2.jpg",
-      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/49b11a88802148f795b55f3cbf58b996_s261229_3.jpg",
-      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/a7ad26d2b3da4d6ca7cf6ef3d0cefc2b_s261229_4.jpg",
-      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/f3cb47931334490f83def44969cf1ac3_s261229_5.jpg"
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/de9721de0d204836b253b1d470587603_s261230_1.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/7346f60121364ddb92a94f72509a9f7e_s261230_2.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/cfe1c76164a2430c97de4166ca597e57_s261230_3.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/ddd7d4978c384e0c8658ea9eb1a4612a_s261230_4.jpg",
+      "https://hhiun-file-bucket.s3.ap-northeast-2.amazonaws.com/files/board/SilBoard/inline/c576e941fbe24ec9b38f8c1176c92a73_s261230_5.jpg"
      ]
     }
    ],
-   "last_checked": "2026-12-29T14:13:49+09:00",
-   "completed_at": "2026-12-29T14:13:49+09:00",
+   "last_checked": "2026-12-30T13:02:28+09:00",
+   "completed_at": "2026-12-30T13:02:28+09:00",
    "next_retry": null,
    "message": "",
    "meta": {
@@ -456,248 +389,248 @@
    "attempts": 1,
    "items": [
     {
-     "title": "경제계 수장들 \"수출 1조달러 성과 경제 전체로 확산해야\"...새해 혁신·...",
-     "url": "https://www.livebiz.today/news/articleView.html?idxno=208165",
+     "title": "고물가·고금리에 소비 한파 지속...11월 소매판매 두 달 연속 감소",
+     "url": "https://www.ppss.kr/news/articleView.html?idxno=329239",
      "category": "경제",
-     "published": "2026.12.29 13:54"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "내년 4% 성장해도 가계·소상공인 ‘온기’ 더디다…정부, 민생예산 적...",
-     "url": "https://biz.heraldcorp.com/article/10983006?ref=naver",
+     "title": "경남 철도망 확충 청신호…국가철도망 신규 4개 노선 확정",
+     "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726586",
      "category": "경제",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:56"
     },
     {
-     "title": "아산시·코트라 AI무역지원센터 운영 협약…기업 해외 진출 지원",
-     "url": "https://www.dynews.co.kr/news/articleView.html?idxno=880413",
+     "title": "고물가에 성난 유권자…세계 주요국 번지는 감세·현금 지원 경쟁",
+     "url": "https://www.hankyung.com/article/202612300932i",
      "category": "경제",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:55"
     },
     {
-     "title": "中서 의료장비 수입 확대하는 北…엑스레이 수입 2년 새 '9배'",
-     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100435",
+     "title": "달콤한 감세·현금 지원의 대가…역사가 보여준 포퓰리즘의 함정",
+     "url": "https://www.hankyung.com/article/202612241105i",
      "category": "경제",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:55"
     },
     {
-     "title": "내년부터 '월 80만원이상' 받으면 '근무시간' 관계없이 고용보험 적용",
-     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127538",
+     "title": "직장인 식대 비과세 월 25만원으로 상향 추진…연봉 5000만원 근로자 연...",
+     "url": "https://www.dailyt.co.kr/article/view/dlt202612300014",
      "category": "경제",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:54"
     },
     {
-     "title": "기획차관 \"내년 재정집행, 민생 어려움 최소화 중점 두고 추진\"",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451710",
+     "title": "국민의힘 부산시당, 김민석 대표 규탄…\"산업은행 부산 이전 백지화 책...",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796566",
      "category": "경제",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:50"
     },
     {
-     "title": "순환경제·기업성장 정책 힘 실린다…기후부·중기부, 전담室 신설",
-     "url": "https://sateconomy.co.kr/news/view/1065587636771674",
+     "title": "경기도교육청, 생활임금 1만2990원…130원 인상↑",
+     "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70499",
      "category": "경제",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:48"
     },
     {
-     "title": "李대통령 \"한은 보복설은 가짜뉴스\"…범정부 대응 지시",
-     "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290059&t=NN",
+     "title": "AI로 탈루세액 92억 원 추징, 이화 주무관 ‘올해의 인천세관인’ 선정",
+     "url": "https://www.livesnews.com/news/article.html?no=67636",
      "category": "경제",
-     "published": "2026.12.29 13:51"
+     "published": "2026.12.30 12:48"
     },
     {
-     "title": "경과원, 중소기업 한 곳당 3.3회 찾아갔다…수출길 열고 창업 자금 마련",
-     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200957",
+     "title": "[2027 경제전망] 4% 성장 바라보지만 잠재성장률은 2%대…경제 체질 개선...",
+     "url": "https://www.ajunews.com/view/20261230113036716",
      "category": "경제",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:44"
     },
     {
-     "title": "美 11월 상품무역 적자 1627억＄…AI 설비 수입 급증에 사상 최대",
-     "url": "https://www.newsis.com/view/NISX20261229_0003927604",
+     "title": "인천본부세관, 올해의 세관인에 이화 주무관 선정",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045641",
      "category": "경제",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:42"
     },
     {
-     "title": "신한자산운용 ‘2027년 펀드시장 전망’ 발간…“ETF 순자산 402조원, 공...",
-     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588437251122",
+     "title": "데스틴파워·다비오 회전율 100% 돌파",
+     "url": "https://www.kjdaily.com/article.php?aid=1798603041696741276",
      "category": "금융",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "내년 4% 성장해도 가계·소상공인 ‘온기’ 더디다…정부, 민생예산 적...",
-     "url": "https://biz.heraldcorp.com/article/10983006?ref=naver",
+     "title": "[아듀! 2026] 롤러코스터 K증시...코스피 반토막, 거래대금에 웃고 운 증...",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200365",
      "category": "금융",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "기획차관 \"내년 재정집행, 민생 어려움 최소화 중점 두고 추진\"",
-     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451710",
+     "title": "[단독] 대동·대동모빌리티 이어 판매 대리점도 회생 신청… 판매망 비...",
+     "url": "https://biz.chosun.com/stock/market_trend/2026/12/30/YRDYIC42S5HXLDYGNDFBPYXBKQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "category": "금융",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "산은캐피탈, '효자 노릇'하던 베트남 리스법인 '과반 지분' 포기",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518662",
+     "title": "‘피클’ 열풍에 AI 비서 앱 한 달 새 10종 넘게 출시",
+     "url": "https://www.sedaily.com/article/20132566?ref=naver",
      "category": "금융",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "IBK기업은행, 한화솔루션과 'IBK그린e안심결제시스템' 업무협약",
-     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890858",
+     "title": "싱가포르 복권공사 49만4,000명 개인정보 유출…은행·기업까지 연쇄 해...",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856254",
      "category": "금융",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:58"
     },
     {
-     "title": "고객 연락처 허위 기재하고 검사자료는 조작…자금세탁방지 위반 백태",
-     "url": "https://www.hankookilbo.com/news/article/A2026122910520005894?did=NA",
+     "title": "[단독] 빗썸, 13개월 만에 테더마켓 재개…해외 거래소 빼고 독자 운영",
+     "url": "https://www.ajunews.com/view/20261230123607911",
      "category": "금융",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:58"
     },
     {
-     "title": "[2026 증시 결산] 9000선 환희에서 역대급 폭락까지…'롤러코스터'의 한...",
-     "url": "https://www.g-enews.com/view.php?ud=202612291320168034923c501012_1",
+     "title": "선거철 재정 확대 경쟁…국채시장 불안 키우나",
+     "url": "https://www.hankyung.com/article/202612251948i",
      "category": "금융",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:56"
     },
     {
-     "title": "美 쿠바 공습에 출렁인 비트코인… 4만7000달러대 밀렸다 80% 이상 만회",
-     "url": "https://www.ddaily.co.kr/page/view/2026122910582804623",
+     "title": "대전 동구, 지방세 전자송달·자동납부 세액공제 60% 확대",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929735",
      "category": "금융",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:56"
     },
     {
-     "title": "비주거 PF 문턱 높아진다… 저축은행·캐피탈, 새 먹거리 고심",
-     "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734286",
+     "title": "AI가 계좌이체·상품 추천까지…금융권 에이전트 실증 내년 1분기 시동",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640033",
      "category": "금융",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:56"
     },
     {
-     "title": "우리은행, 수출입 통합관리 서비스 구축…기업 업무 효율성↑",
-     "url": "http://www.efnews.co.kr/news/articleView.html?idxno=135137",
+     "title": "[기고] 청년채무 대책이 놓치고 있는 청소년의 빚",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2036820",
      "category": "금융",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:54"
     },
     {
-     "title": "배터리 장비 엠플러스, 반도체용 로봇 첫 공급",
-     "url": "https://www.thelec.kr/news/articleView.html?idxno=67456",
+     "title": "개인정보 유출·서비스 장애 책임 없다?…네이버·카카오·구글 등 불공...",
+     "url": "https://biz.heraldcorp.com/article/10984121?ref=naver",
      "category": "기업",
-     "published": "2026.12.29 13:54"
+     "published": "2026.12.30 13:01"
     },
     {
-     "title": "“삼성전자·SK하이닉스 HBM 경쟁, 전송 속도 이어 용량이 승부처”",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/29/YN5DYEX2RBEJ5F75GJOBERTMGA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "title": "데스틴파워·다비오 회전율 100% 돌파",
+     "url": "https://www.kjdaily.com/article.php?aid=1798603041696741276",
      "category": "기업",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "(2026 ICT 결산)독자 AI부터 모두의 AI까지…AI 3강 향한 첫 시험대",
-     "url": "http://www.newstomato.com/ReadNews.aspx?no=1325642&inflow=N",
+     "title": "네이버·카카오·구글, 개인정보 유출·장애 책임 회피 약관 손본다",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050161.html",
      "category": "기업",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "돈나무 언니 캐시 우드, 대중국 반도체 수출 통제 강화에 엔비디아 비중...",
-     "url": "https://www.theguru.co.kr/news/article.html?no=111631",
+     "title": "‘피클’ 열풍에 AI 비서 앱 한 달 새 10종 넘게 출시",
+     "url": "https://www.sedaily.com/article/20132566?ref=naver",
      "category": "기업",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "연구성과를 기업·일자리로…강원연구개발특구 육성 본격화",
-     "url": "https://www.yna.co.kr/view/AKR20261229105200062?input=1195m",
+     "title": "네이버·카카오·구글, 개인정보 유출·서비스 장애 '면책 약관' 손본다",
+     "url": "https://view.asiae.co.kr/article/2026123012591800975",
      "category": "기업",
-     "published": "2026.12.29 13:51"
+     "published": "2026.12.30 12:59"
     },
     {
-     "title": "[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=682630",
+     "title": "악재 잇따르는 K반도체…中 CXMT 군사기업 명단 제외 파장은? [뉴스Q]",
+     "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501553",
      "category": "기업",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:58"
     },
     {
-     "title": "한국인이 가장 많이 쓴 앱 올해도 카카오톡…챗GPT는 첫 10위권",
-     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639745",
+     "title": "현대차·기아, 미 50개주·워싱턴DC와 ‘엔진결함’ 1000억 원 합의",
+     "url": "https://m.skyedaily.com/news_view.html?ID=317013",
      "category": "기업",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:58"
     },
     {
-     "title": "카카오클라우드도 해킹 피해…NHN·네이버 이어 보안 사고",
-     "url": "https://www.joongangenews.com/news/articleView.html?idxno=574020",
+     "title": "공정위, 네이버-두나무 기업결합 '불허'...네이버 두나무, \"깊은 유감\" 표...",
+     "url": "http://www.beyondpost.co.kr/view.php?ud=202612301251238092aaae0046f_30",
      "category": "기업",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:58"
     },
     {
-     "title": "경과원, 중소기업 한 곳당 3.3회 찾아갔다…수출길 열고 창업 자금 마련",
-     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200957",
+     "title": "공정위, 네이버·두나무 기업결합 불허…13개월 만에 '빅딜' 제동",
+     "url": "http://www.iminju.net/news/articleView.html?idxno=174865",
      "category": "기업",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:52"
     },
     {
-     "title": "美 11월 상품무역 적자 1627억＄…AI 설비 수입 급증에 사상 최대",
-     "url": "https://www.newsis.com/view/NISX20261229_0003927604",
+     "title": "\"엔진 결함 알고도 수년간 방치\"…현대차·기아, 美서 1065억원 물어낸다",
+     "url": "https://www.dailian.co.kr/news/view/1733794/?sc=Naver",
      "category": "기업",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:49"
     },
     {
-     "title": "8억5천만원은 돼야 '톱10'…충북 고가 아파트 청주 싹쓸이",
-     "url": "https://www.jbnews.com/news/articleView.html?idxno=1519057",
+     "title": "삼성물산, 2조 규모 신가동 재개발 품었다…‘래미안 광주’ 첫선",
+     "url": "https://www.g-enews.com/view.php?ud=202612301257211594d6c92cbcc5_1",
      "category": "부동산",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 13:00"
     },
     {
-     "title": "북아현4 재정비촉진구역 재개발조합 이주관리 및 범죄예방 협력업체 선...",
-     "url": "https://www.arunews.com/news/articleView.html?idxno=71386",
+     "title": "청주 아파트 공사현장 불…13명 구조·2명 자력 탈출",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916378&plink=ORI&cooper=NAVER",
      "category": "부동산",
-     "published": "2026.12.29 13:52"
+     "published": "2026.12.30 12:58"
     },
     {
-     "title": "올해 아파트 조회수 1위 헬리오시티…2위 한화포레나당산",
-     "url": "https://www.cstimes.com/news/articleView.html?idxno=733675",
+     "title": "한남2재정비촉진구역 재개발조합 건축물 해체 감리(신고) 용역업체 선정...",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=71438",
      "category": "부동산",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:58"
     },
     {
-     "title": "공동주택의 건강한 미래는 깨끗한 물과 맑은 공기",
-     "url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63840",
+     "title": "이 열 부산시의원, 사직야구장 재건축 지연 정조준…“102억원 이월하고...",
+     "url": "https://www.etoday.co.kr/news/view/2666886",
      "category": "부동산",
-     "published": "2026.12.29 13:50"
+     "published": "2026.12.30 12:56"
     },
     {
-     "title": "월세 세액공제 1000만→1400만원으로…다음 연말정산부터 적용",
-     "url": "https://www.busan.com/view/busan/view.php?code=2026122913470408687",
+     "title": "주례2-2구역 재개발조합 추진위원회 건축설계업체 선정 입찰공고",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=71437",
      "category": "부동산",
-     "published": "2026.12.29 13:49"
+     "published": "2026.12.30 12:56"
     },
     {
-     "title": "서울 원룸 전월세 6개월 만에 동반 상승 \"커지는 주거비 부담\"",
-     "url": "http://www.newsprime.co.kr/news/article.html?no=761108",
+     "title": "\"올해는 기반 마련, 내년은 성과\"…한성숙 총리, 주택공급 속도전 주문",
+     "url": "https://www.dailian.co.kr/news/view/1733783/?sc=Naver",
      "category": "부동산",
-     "published": "2026.12.29 13:48"
+     "published": "2026.12.30 12:55"
     },
     {
-     "title": "용인 수지구, 토지거래허가 도 평균 1.8배…행정 조직 유연성 빛났다",
-     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200986",
+     "title": "한양1차아파트 재건축조합 경관분야 용역업체 선정 입찰공고",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=71436",
      "category": "부동산",
-     "published": "2026.12.29 13:48"
+     "published": "2026.12.30 12:54"
     },
     {
-     "title": "인천 공동주택 1011개 단지, 새해부터 종이팩 분리 배출 의무화",
-     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011223",
+     "title": "한양1차아파트 재건축조합 교통영향평가 용역업체 선정 입찰공고",
+     "url": "https://www.arunews.com/news/articleView.html?idxno=71435",
      "category": "부동산",
-     "published": "2026.12.29 13:48"
+     "published": "2026.12.30 12:54"
     },
     {
-     "title": "전세 연장 때 약속한 이자·가스비 못 받은 세입자…법원, 집주인에 752...",
-     "url": "https://lawtalknews.co.kr/article/MQG8V4NUV3RD",
+     "title": "[아유경제_부동산] HUG, 든든전세주택 600가구 입주자 모집",
+     "url": "http://www.areyou.co.kr/news/articleView.html?idxno=100485",
      "category": "부동산",
-     "published": "2026.12.29 13:46"
+     "published": "2026.12.30 12:52"
     },
     {
-     "title": "대구도시개발공사, 공공임대주택 자동차사고 피해가족 발굴·지원 협약",
-     "url": "https://www.m-i.kr/news/articleView.html?idxno=2036297",
+     "title": "[아유경제_재개발] 좌원상가ㆍ영진시장 재개발, 이달 사업시행계획인가",
+     "url": "http://www.areyou.co.kr/news/articleView.html?idxno=100484",
      "category": "부동산",
-     "published": "2026.12.29 13:46"
+     "published": "2026.12.30 12:52"
     }
    ],
-   "last_checked": "2026-12-29T14:13:49+09:00",
-   "completed_at": "2026-12-29T14:13:49+09:00",
+   "last_checked": "2026-12-30T13:02:28+09:00",
+   "completed_at": "2026-12-30T13:02:28+09:00",
    "next_retry": null,
    "message": "",
    "meta": {
@@ -712,16 +645,16 @@
    "attempts": 1,
    "items": [
     {
-     "title": "2026년 12월 29일 주요 신문 사설 브리핑｜서울 전세난과 국가교육계획 시안에서 빠진 대입 개편",
-     "url": "https://blog.naver.com/kimbob0821/224534747963",
-     "mobile_url": "https://m.blog.naver.com/kimbob0821/224534747963",
-     "published": "2026-12-29T06:10:00+09:00",
-     "summary": "01 · 서울 전월세 매물, 전세만 따로 보면? 전월세 매물이 늘었다는데, 막상 내 예산으로 갈 수 있는 전셋집은 왜 찾기 어려울까요? 서울경제는 최근 석 달간의 전월세 매물과 2년 전 대비 전세 매물을 나눠 봤습니다. 중앙일보는 서울 외곽의 세입자에게, 머니투데이는 새집을 기다리는 사람에게 시선을 돌렸습니다. 02 · 10년 교육계획 시안에서 빠진 대입 개편 국가교육위원회가 28일 공개한 자료는 10년간의 교육 방향을 담은 시안입니다. 네 신문은 대입 개편을 미룬 탓에 생긴 빈칸을 각각 실행 일정, 의견 수렴, 지역 대학, 교실 수업의 관점에서 살폈습니다. 03 · 제주항공 참사 2주기, 유가족이 기다리는 답 중앙일보는 사고의 책임을 밝.......",
-     "body": "KIMBOB · 2026년 12월 29일\n오늘의 신문 사설, 함께 읽기\n15개 매체 · 사설 38편\n오늘의 읽을거리\n01 · 서울 전월세 매물, 전세만 따로 보면? (3편)\n02 · 10년 교육계획 시안에서 빠진 대입 개편 (4편)\n03 · 제주항공 참사 2주기, 유가족이 기다리는 답 (2편)\n04 · 연말에 시한이 끝나는 법안과 청년 일자리 (3편)\n05 · 반도체 수출 통제와 중국 공장의 장비 문제 (5편)\n06 · 반도체 호황 속 제조업의 새해 전망 (2편)\n07 · 거래가 뜸한 ETF와 금융감독의 신뢰 (2편)\n08 · 미국의 쿠바 공습, 한국에 미칠 영향 (5편)\n09 · 대법원장 탄핵과 대학생들의 질문 (6편)\n10 · 대통령의 권한, 야당의 선택과 특검 (4편)\n11 · 일본에서 한국에 대한 호감이 커진 배경 (1편)\n12 · 도움받은 이웃이 다음 사람에게 건넨 선물 (1편)\n밑줄 친 제목을 누르면 해당 신문사의 원문이 열립니다.\n​\n01 · 서울 전월세 매물, 전세만 따로 보면?\n전월세 매물이 늘었다는데, 막상 내 예산으로 갈 수 있는 전셋집은 왜 찾기 어려울까요?\n서울경제는 최근 석 달간의 전월세 매물과 2년 전 대비 전세 매물을 나눠 봤습니다. 중앙일보는 서울 외곽의 세입자에게, 머니투데이는 새집을 기다리는 사람에게 시선을 돌렸습니다.\n​\n서울경제 · 12월 29일\n서울 전셋값 상승률 11년 만에 최고…낙관론 내세울 땐가\n서울경제는 최근 석 달간 서울 아파트 전월세 매물 증가분에서 월세가 차지하는 비중이 컸고, 전세만 보면 2년 전보다 매물이 줄었다고 짚었습니다. 임차인이 원하는 곳에서 집을 찾을 수 있도록 민간 임대주택 공급을 늘리자고 했습니다.\n중앙일보 · 12월 29일\n전월세난에도 강남 아파트만 바라보는 대통령\n중앙일보는 강남 집값이 내려가더라도 서울 외곽에서 전셋집을 구하는 청년과 무주택 가구의 부담은 커질 수 있다고 지적했습니다. 정부가 가격 급변을 줄이고 무주택자가 원하는 지역과 가격대에 다양한 주택을 꾸준히 공급해야 한다고 했습니다.\n머니투데이 · 12월 29일\n'닥공' 걸림돌 재초환, 현실 맞게 손봐야\n머니투데이는 공사비에 재건축 초과이익에 붙는 부담금까지 더해져 사업이 지연되면 세입자가 기다리는 새집 공급도 늦어진다고 봤습니다. 집 한 채를 오래 보유한 고령자가 납부를 미룰 수 있는 요건을 완화하거나 부담금에 상한을 두자고 제안했습니다.\n​\n02 · 10년 교육계획 시안에서 빠진 대입 개편\n국가교육위원회가 28일 공개한 자료는 10년간의 교육 방향을 담은 시안입니다. 네 신문은 대입 개편을 미룬 탓에 생긴 빈칸을 각각 실행 일정, 의견 수렴, 지역 대학, 교실 수업의 관점에서 살폈습니다.\n​\n동아일보 · 12월 28일 입력 · 29일 수정\n대입-내신 빠진 ‘맹탕’ 백년대계… 4년 허송한 ‘옥상옥’ 국교위\n동아일보는 국가교육위원회가 여러 차례 토론회를 열고도 수능과 내신을 어떻게 바꿀지 시안에 담지 못했다고 지적했습니다. 교육부와 교육청이 계획을 실행하려면 과제마다 언제 시작하고 비용을 어떻게 마련할지 밝혀야 한다고 했습니다.\n한국일보 · 12월 29일\n교육 대계 청사진서 ‘대입’ 빠져… 국교위 1년간 뭘 했나\n한국일보는 국가교육위원회가 시안 발표를 연말까지 미루면서도 대입 개편 방향을 제시하지 못했다고 짚었습니다. 내년 3월 최종안 발표를 목표로 한다면 교육 현장의 다양한 의견을 충분히 듣고 합의를 이끌 시간이 부족하다고 우려했습니다.\n경향신문 · 12월 28일\n대입 개편 등 난제 빠진 국교위의 ‘맹탕’ 10년 국가교육계획 시안\n경향신문은 입시뿐 아니라 학령인구 감소에 따른 대학 정원 조정과 지역 대학 대책도 별도 계획으로 미뤄졌다고 지적했습니다. 합의가 어려운 사안은 어떤 쟁점과 대안이 남았는지 공개해 국민이 논의에 참여할 수 있게 하자고 했습니다.\n매일경제 · 12월 28일\nAI 시대 못 따라가는 국교위 존재이유 있나\n매일경제는 교실에서 질문과 탐구를 권해도 대학 입학시험이 정답을 고르는 능력 위주라면 수업을 바꾸기 어렵다고 봤습니다. 인공지능 시대에 맞는 수업과 입시를 어떻게 연결하고 필요한 예산을 어디서 마련할지 제시하라고 했습니다.\n​\n03 · 제주항공 참사 2주기, 유가족이 기다리는 답\n중앙일보는 사고의 책임을 밝히는 과정에, 한겨레는 조사 기구의 독립성과 현장 기록에 주목했습니다.\n​\n중앙일보 · 12월 29일\n책임지는 사람 아무도 없는 무안 제주항공 참사 2주기\n중앙일보는 무안공항 사고 현장에서 유가족이 겪은 초기 수습의 문제와 그 뒤 더디게 진행된 수사를 함께 짚었습니다. 정부가 사고 원인과 책임을 밝히는 데 왜 이렇게 오랜 시간이 걸리는지 유가족과 국민에게 설명해야 한다고 했습니다.\n한겨레 · 12월 28일\n제주항공 여객기 참사 2년인데, 진상규명도 안 됐다니\n한겨레는 사고를 조사하는 기구가 얼마나 독립적으로 일할 수 있었는지, 유해와 유류품을 발견한 당시의 상태를 제대로 기록했는지 물었습니다. 조사 지연과 공항 재개항 논란 속에서 유가족이 또다시 상처받지 않도록 정부가 나서야 한다고 했습니다.\n​\n04 · 연말에 시한이 끝나는 법안과 청년 일자리\n앞의 두 편은 법안 처리 시한이 지나면 어떤 제도에 공백이 생길지, 세 번째 글은 청년이 일자리 대책 외에 어떤 답을 기다리는지 묻습니다.\n​\n파이낸셜뉴스 · 12월 28일\n일몰법안을 탄핵과 엮은 것은 어쨌든 잘못이다\n파이낸셜뉴스는 국회가 시한을 넘기면 농어민과 전세사기 피해자 등이 받던 지방세 감면에도 차질이 생길 수 있다고 지적했습니다. 대법원장 탄핵을 둘러싼 대치와 별개로 무제한 토론 대상을 줄여서라도 연말 안에 법안을 처리하자고 했습니다.\n헤럴드경제 · 12월 28일\n曺탄핵 공방에 일몰법 연장 위기, 민생 방기 안된다\n헤럴드경제는 일몰법안 처리가 늦어지면 공공기관의 청년 고용 의무 등 국민 생활에 영향을 미치는 제도에 공백이 생길 수 있다고 봤습니다. 여당은 협상에 책임을 지고 야당은 탄핵 문제와 법안 처리를 분리해 해외 파병 연장 문제까지 풀자고 했습니다.\n​\n청년 일자리 회의에서 남은 질문\n​\n한국경제 · 12월 28일 입력 · 29일 수정\n청년 분노 달래려는 당·정…어설픈 일자리 대책으론 수습 못한다\n한국경제는 당정과 청년이 만난 자리에서 기존 예산과 고용 지원책을 어떻게 더 효과적으로 쓸지 구체적인 방안이 보이지 않았다고 평가했습니다. 청년들이 제기한 권력 분립과 민주적 절차에 관한 질문에도 여당이 직접 답해야 한다고 했습니다.\n​\n이어 읽기　 12월 28일 · 청년 의무고용 시한과 자영업자 대출\n​\n05 · 반도체 수출 통제와 중국 공장의 장비 문제\n중국에 있는 공장에 새 장비를 들이고, 기존 기계를 고치고, 원료를 구하는 일까지 이어져 있습니다. 미국의 통제 범위와 중국의 대응에 따라 어떤 문제가 생길지 짚어 봅니다.\n​\n국민일보 · 12월 29일\n‘칩 통제법’ 가시권⋯ 미·중 패권경쟁에 낀 한국\n국민일보는 미국의 반도체 수출 통제 범위가 장비 수리와 기술 지원까지 넓어질 경우를 짚었습니다. 중국에서 공장을 운영하는 한국 기업은 설비를 바꾸기 어려워지고, 국내 소재·부품·장비 업체는 납품 기회를 잃을 수 있다고 봤습니다.\n한국일보 · 12월 29일\n미중 반도체-희토류 충돌 현실화, 둑 단단히 쌓아야\n한국일보는 중국에 기존 생산시설을 둔 한국 기업이 미국의 수출 통제에서 예외를 인정받도록 정부가 협의할 것을 주문했습니다. 중국이 희토류 수출을 더 제한할 가능성에 대비해 다른 나라에서도 광물을 조달할 길을 넓히자고 했습니다.\n헤럴드경제 · 12월 28일\n트럼프 ‘매치법’ 발효 허용…미중 갈등에 우리 피해 없도록\n헤럴드경제는 미국의 반도체 장비 수출 통제와 중국의 희토류 통제 가능성을 함께 살폈습니다. 두 나라에 걸쳐 부품과 자원을 조달하는 한국 기업이 피해를 덜 입도록 정부가 장비 반입과 유지보수를 어디까지 허용할지 미국과 미리 협의하라고 했습니다.\n​\n국내에서 팔린 반도체는 어디로 갈까?\n​\n전자신문 · 12월 28일\n고성능 GPU 中 유출 엄단해야\n전자신문은 중국 전자상가에서 한국 유통 제품으로 소개된 고성능 그래픽처리장치(GPU)가 실제로 어떤 경로를 거쳤는지 물었습니다. 한국이 수출 규제를 피하는 통로로 의심받지 않도록 정부가 유통 경로를 조사하고 밀수출이 드러나면 차단해야 한다고 했습니다.\n​\n대만해협으로 번질 가능성을 놓고\n​\n한국경제 · 12월 28일 입력 · 29일 수정\n트럼프 \"칩 통제법, 中 대만침공 불러\"…요동치는 경제·안보\n한국경제는 반도체 통제가 중국의 대만 공격으로 이어질 수 있다는 트럼프 대통령의 전망에는 동의하기 어렵다고 밝혔습니다. 다만 미국의 대만 정책이 달라질 가능성은 한반도 안보와 직결되는 만큼 정부와 국회가 함께 대비해야 한다고 했습니다.\n​\n이어 읽기　 12월 26일 · 미중 반도체·로봇 수출 통제와 30대 순자산\n​\n06 · 반도체 호황 속 제조업의 새해 전망\n파이낸셜뉴스는 제조업체가 세운 새해 투자 계획을, 서울경제는 지난 5년간 제조업체 수와 고용이 어떻게 달라졌는지 살폈습니다.\n​\n파이낸셜뉴스 · 12월 28일\n어두운 새해 제조업 전망, 규제 풀고 개혁 나서야\n파이낸셜뉴스는 새해 경영 계획을 묻는 조사에서 투자 확대보다 현상 유지나 비용 절감에 무게를 둔 제조업체가 많았다고 전했습니다. 업종에 따라 근로시간을 유연하게 쓰도록 하고 수출 여건과 내수 부진에 맞춰 지원책을 달리하자고 했습니다.\n서울경제 · 12월 29일\n제조업체 5년간 13% 급감, 산업 기반 붕괴 막아야\n서울경제는 국내 사업체의 전체 종사자 수만 보면 제조업체 수와 제조업 종사자가 함께 줄어든 사실을 놓칠 수 있다고 지적했습니다. 중소기업이 전기차와 로봇 분야로 옮겨 가거나 새 설비를 들일 때 세제 지원을 늘리자고 했습니다.\n​\n07 · 거래가 뜸한 ETF와 금융감독의 신뢰\n​\n머니투데이 · 12월 29일\n5개 중 1개가 좀비 ETF, 퇴출 용이해져야\n머니투데이는 거래가 드문 상장지수펀드(ETF)는 사려는 가격과 팔려는 가격의 차이가 커져 투자자 부담이 늘 수 있다고 설명했습니다. 상장 유지 여부를 판단할 때 거래대금도 살피고, 상장폐지 전에는 투자자가 돌려받을 예상 금액을 미리 알리자고 했습니다.\n​\n감독하던 금융회사로 자리를 옮길 때\n​\n디지털타임스 · 12월 28일\n퇴임 부원장을 농협금융 회장으로 묵인한 금감원의 몰염치\n디지털타임스는 금융회사를 감독하던 임원이 퇴임 전에 감독 대상인 농협금융의 회장 후보로 내정된 경위를 문제 삼았습니다. 과거 제재에 문제가 있었다는 증거는 없다고 짚으면서도 이해 충돌 우려를 해소할 수 있도록 취업 심사를 엄격히 하라고 주문했습니다.\n​\n08 · 미국의 쿠바 공습, 한국에 미칠 영향\n경향신문과 한겨레는 무력을 쓸 근거가 있었는지 따졌습니다. 동아일보와 서울경제는 한반도 안보를, 한국경제는 국제 유가와 운임을 살폈습니다.\n​\n경향신문 · 12월 28일\n미 의회도 초당적으로 반대한 트럼프 정부의 쿠바 공습 규탄한다\n경향신문은 미국 의회에서 여야가 모두 반대 목소리를 냈는데도 행정부가 쿠바를 공격한 점을 비판했습니다. 강대국이 군사력을 동원해 다른 나라의 주권을 침해하는 관행을 경계하고 쿠바에 사는 우리 교민의 안전도 챙기라고 했습니다.\n한겨레 · 12월 28일\n트럼프의 불법적 쿠바 공격, 단호히 규탄한다\n한겨레는 미국이 쿠바의 드론과 미사일을 위협으로 지목했지만 무력 사용을 정당화할 근거는 제시하지 못했다고 판단했습니다. 한국 정부도 다른 나라들과 함께 일방적인 군사 행동에 반대한다는 뜻을 분명히 밝히라고 했습니다.\n​\n한국은 무엇에 대비해야 할까?\n​\n동아일보 · 12월 28일 입력 · 29일 수정\n美, 쿠바 공습… ‘트럼프 남은 2년’ 이런 장면 몇 번 더 보게 될까\n동아일보는 미국의 쿠바 공습에서 군사력을 앞세워 중남미에 대한 영향력을 되찾으려는 트럼프 대통령의 의도를 읽었습니다. 미국이 동맹에 더 큰 부담을 요구하거나 예고 없이 군사 행동에 나설 때 한반도가 받을 영향에 대비하자고 했습니다.\n서울경제 · 12월 29일\n美, 쿠바 전격 공습…경제·안보 리스크 대비에 빈틈 없어야\n서울경제는 미국이 여러 지역에서 군사 작전을 벌이면 아시아에 투입할 수 있는 전력과 에너지·광물 공급에도 영향을 줄 수 있다고 봤습니다. 우리 정부가 자원 수급과 가격 변화를 점검하고 북한이 상황을 오판하지 않도록 대비하라고 했습니다.\n한국경제 · 12월 28일\n美, 반도체 수출통제에 쿠바 공습…요동치는 경제·안보\n한국경제는 한국과 쿠바의 직접 교역 규모가 작아도 충돌이 길어지면 국제 유가와 해상 운임을 통해 여파가 전해질 수 있다고 봤습니다. 여기에 반도체 수출 통제까지 겹치면 수출 기업은 원가와 판로 양쪽에서 부담을 안을 수 있다고 했습니다.\n​\n09 · 대법원장 탄핵과 대학생들의 질문\n국회가 탄핵을 결정한 절차, 결과에 대한 정치적 책임, 대학생들의 의견을 듣는 방식이 쟁점입니다.\n​\n국민일보 · 12월 29일\n탄핵이 법관과 대법원장 손발 묶는 수단인가\n국민일보는 지난해 대선 전 재판을 맡은 판사들의 직무를 정지시키는 방안까지 거론됐다는 여당 인사의 발언에 주목했습니다. 민주당이 이번 대법원장 탄핵의 정당성을 주장하려면 재판에 영향을 주려 했다는 의혹부터 설명해야 한다고 했습니다.\n조선일보 · 12월 29일\n탄핵 결정은 자기 몫, 책임은 남의 몫이라는 與 대표\n조선일보는 탄핵 당론에 반대한 의원에게 징계를 요구한 당 대표가 정작 탄핵 결과에 책임질 뜻을 보이지 않는다고 비판했습니다. 학생들과 대화하겠다면 탄핵을 당론으로 정한 절차가 정당했느냐는 질문에 답해야 한다고 했습니다.\n중앙일보 · 12월 29일\n탄핵 밀어붙여 놓고 책임질 일 아니라는 여당 대표\n중앙일보는 김민석 민주당 대표의 라디오 인터뷰를 두고 탄핵 결정 과정에서 토론이 부족했다는 대학생들의 지적을 제대로 받아들이지 못했다고 평가했습니다. 당 대표가 탄핵을 추진한 과정과 이후 국정 혼란에 대해 정치적 책임을 져야 한다고 했습니다.\n한국일보 · 12월 29일\n탄핵 기각돼도 물러나지 않겠다는 여당 대표의 무책임\n한국일보는 당에서 탄핵을 철회하자는 의견조차 받아들이지 않으면서 대학생들과 대화하면 신뢰를 얻기 어렵다고 봤습니다. 청년들이 제기한 문제를 듣고 잘못된 결정은 고칠 수 있어야 한다고 했습니다.\n​\n국회 토론회와 학생들의 목소리\n​\n매일경제 · 12월 28일\n대학생 만나고도 탄핵 답정너식 태도 고집하는 與\n매일경제는 국회 토론회에 나온 대학생들이 학생총회에서 모은 의견을 정치 성향에 따라 평가하는 태도에 반발했다고 전했습니다. 여당이 토론회를 연 취지를 살리려면 결론을 바꿀 가능성도 열어 놓고 다른 의견을 들어야 한다고 했습니다.\n디지털타임스 · 12월 28일\n청년들의 사법부 수호 목소리마저 ‘공작’으로 몰아간 김민웅\n디지털타임스는 대학생들의 탄핵 반대 움직임에 배후가 있다는 주장에 이의를 제기했습니다. 학생들이 스스로 판단했다는 점을 존중하고 왜 사법부의 독립을 걱정하는지 들어야 한다고 했습니다.\n​\n10 · 대통령의 권한, 야당의 선택과 특검\n​\n경향신문 · 12월 28일\n‘강제할 권한’ 강조한 이 대통령, 지금 필요한 건 국정 신뢰 회복\n경향신문은 공공기관 이전에 대한 야당의 태도가 일관되지 않다고 비판하면서도 대통령이 강제할 권한부터 강조한 점을 우려했습니다. 이해관계가 엇갈리는 정책일수록 반대하는 사람을 설득하고 조정하는 과정에서 신뢰를 되찾아야 한다고 했습니다.\n한겨레 · 12월 28일\n대통령·여당 ‘독선’ ‘무책임’ 비치지 않도록 경계해야\n한겨레는 공공기관 이전을 둘러싼 논란과 장관 인선 과정에서 대통령이 반대 의견에 어떻게 답했는지 살폈습니다. 여당 대표 역시 대법원장 탄핵을 결정했다면 그 결과에 따르는 정치적 책임을 받아들여야 한다고 했습니다.\n​\n야당이 풀어야 할 과제\n​\n조선일보 · 12월 29일\n“계엄 옳았다” 세력과 단절 못한 국힘, 힘이 실리지 않는다\n조선일보는 대법원장 탄핵에 반대하는 대학생들의 움직임이 국민의힘에 대한 지지로 이어지지 않는 이유를 당 내부에서 찾았습니다. 계엄을 정당화하는 세력과 결별하고 당내 반대파를 밀어내는 정치를 멈춰야 한다고 주장했습니다.\n​\n특검 파견을 꺼리는 이유\n​\n조선일보 · 12월 29일\n“공소취소 뒤탈 날라” 특검에 검사 안 오고 경찰은 강제 차출\n조선일보는 조작 기소 의혹을 수사하는 특검에 지원자가 부족해 일부 기관이 인원을 배정해 보내는 상황을 전했습니다. 수사에 참여했다가 나중에 법을 왜곡해 적용했다는 혐의로 조사받을 수 있다는 우려도 그 배경으로 꼽았습니다.\n​\n11 · 일본에서 한국에 대한 호감이 커진 배경\n​\n매일경제 · 12월 28일\n日 국민 '韓 호감'이 비호감 첫 역전 … 미래협력 자산으로\n매일경제는 일본의 한 여론조사에서 한국에 대한 호감이 비호감을 앞선 배경으로 정상 간 왕래와 여행, 문화 교류를 꼽았습니다. 과거사의 상처를 직시하면서도 양국 관계가 흔들릴 때 서로 협력할 길은 열어 두자고 했습니다.\n​\n12 · 도움받은 이웃이 다음 사람에게 건넨 선물\n​\n동아일보 · 12월 28일\n도움받은 이가 돕는 이로… 우리 사회 데우는 기부의 힘\n동아일보는 복지관에서 반찬을 만들며 건강을 되찾은 뒤 매달 후원금을 보내는 이웃과, 보육원을 떠난 뒤 동생들을 돕는 청년을 소개했습니다. 자신이 받은 도움을 다음 사람에게 건네는 작은 행동이 나눔을 오래 이어 가는 힘이라고 봤습니다.\n​\n함께 생각해 볼 질문\n이사할 집을 찾을 때 가장 먼저 살펴보는 조건은 무엇인가요? 오늘 읽은 다른 사설에서 눈길을 끈 대목도 댓글로 들려주세요.\n​\n12월 28일부터 29일 새벽까지 온라인에 나온 사설을 모았습니다. 각 요약은 해당 신문사의 견해를 정리한 것입니다. 날짜는 한국시간 기준입니다."
+     "title": "2026년 12월 30일 주요 신문 사설 브리핑｜소득세 과표 조정안과 반도체 호황 속 기업심리 하락",
+     "url": "https://blog.naver.com/kimbob0821/224536120699",
+     "mobile_url": "https://m.blog.naver.com/kimbob0821/224536120699",
+     "published": "2026-12-30T06:10:00+09:00",
+     "summary": "01 · 월급이 물가만큼 올랐는데 세금은 왜 더 늘까? 지난해와 같은 물건을 같은 만큼 사는 데 월급 인상분을 다 썼다면, 세금을 낸 뒤에도 살림살이는 그대로일까요? 소득에서 각종 소득공제를 뺀 뒤 세율을 적용하는 금액이 과세표준입니다. 세율 구간이 그대로면 물가만큼 소득이 올라도 더 높은 세율을 적용받는 부분이 생길 수 있습니다. 정부는 29일 하위 두 구간의 상한을 올리는 방안을 발표했습니다. 1,400만 원을 1,500만 원으로, 5,000만 원을 5,300만 원으로 높이는 예를 들었습니다. 구체적인 금액은 국회 심의를 거쳐야 합니다. 세 부담이 줄어들 때, 혜택은 누구에게 돌아갈까? 02 · 반도체 수출이 잘되는데 기업들은 왜 불안할까.......",
+     "body": "KIMBOB · 2026년 12월 30일\n오늘의 신문 사설, 함께 읽기\n15개 매체 · 사설 38편\n오늘의 읽을거리\n01 · 월급이 물가만큼 올랐는데 세금은 왜 더 늘까? (6편)\n02 · 반도체 수출이 잘되는데 기업들은 왜 불안할까? (6편)\n03 · 새해 주가 전망과 오래 투자할 수 있는 조건 (2편)\n04 · 졸업 뒤 첫 일자리와 계절노동자 모집 절차 (2편)\n05 · AI가 정한 가격과 해킹 피해의 책임 (2편)\n06 · 건강보험료, 어디에 어떻게 쓰였나 (1편)\n07 · 미국의 쿠바 공습, 한국이 대비할 일은? (5편)\n08 · 공공기관 지방 이전과 반대 의견을 듣는 법 (3편)\n09 · 가짜뉴스 대책과 의혹 제기의 책임 (3편)\n10 · 대법원장 탄핵심판과 총선 가점 발언 (5편)\n11 · 서소문 고가차도와 제주항공 참사, 남은 과제 (2편)\n12 · 불길 속에서 57명을 구한 소방관 (1편)\n밑줄 친 제목을 누르면 해당 신문사의 원문이 열립니다.\n​\n01 · 월급이 물가만큼 올랐는데 세금은 왜 더 늘까?\n지난해와 같은 물건을 같은 만큼 사는 데 월급 인상분을 다 썼다면, 세금을 낸 뒤에도 살림살이는 그대로일까요?\n소득에서 각종 소득공제를 뺀 뒤 세율을 적용하는 금액이 과세표준입니다. 세율 구간이 그대로면 물가만큼 소득이 올라도 더 높은 세율을 적용받는 부분이 생길 수 있습니다.\n정부는 29일 하위 두 구간의 상한을 올리는 방안을 발표했습니다. 1,400만 원을 1,500만 원으로, 5,000만 원을 5,300만 원으로 높이는 예를 들었습니다. 구체적인 금액은 국회 심의를 거쳐야 합니다.\n​\n동아일보 · 12월 29일\n‘인플레 증세’ 손질… 19년째 묶인 과표 ‘찔끔 조정’으론 부족\n동아일보는 물가만큼 월급이 올라도 세금이 더 늘 수 있다는 점에서 과세표준 조정에 공감했습니다. 다만 35% 세율이 시작되는 기준은 오랫동안 그대로라며, 세율 구간 전반을 손보고 세금을 부담하는 사람의 범위도 넓히자고 했습니다.\n머니투데이 · 12월 30일\n세수 호황인데 생색내기식 과표조정\n머니투데이는 하위 두 구간만 조정하면 중산층 직장인이 변화를 체감하기 어렵다고 봤습니다. 소득에서 가족 수에 따라 일정액을 빼 주는 인적공제까지 함께 손보자고 제안했습니다.\n​\n세 부담이 줄어들 때, 혜택은 누구에게 돌아갈까?\n​\n한겨레 · 12월 29일\n소득세 물가연동제 도입, 과세기반 약화는 어떡할 건가\n한겨레는 물가가 올라 생긴 세 부담을 덜자는 취지를 인정하면서도, 소득세 수입이 늘어난 데는 고소득층의 실질소득 증가도 영향을 줬다고 짚었습니다. 고령화로 복지 지출이 늘어날 수 있어 정기적인 감세에 앞서 세금을 걷을 기반부터 확충하자고 했습니다.\n국민일보 · 12월 30일\n소득세 과세표준 조정, 조세 형평성 확대로 가야\n국민일보는 낮은 세율을 적용하는 범위가 넓어지면 그보다 소득이 높은 사람도 혜택을 받는다고 지적했습니다. 혜택이 한쪽에 쏠리지 않도록 소득 구간별 공제 방식을 조정하고 기본공제액과 비과세 기준도 현실에 맞추자고 했습니다.\n서울경제 · 12월 30일\n소득세 물가연동제 도입…이참에 면세자 비율도 줄여야\n서울경제는 하위 두 구간을 조정한 효과를 살핀 뒤 중·상위 구간까지 넓힐지 검토하자고 했습니다. 일부 납세자에게 부담이 집중되지 않도록 비과세와 감면 제도를 정비해 근로소득세 면세자 비율을 낮추자고 제안했습니다.\n한국경제 · 12월 29일 입력 · 30일 수정\n소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야\n한국경제는 물가가 오르는 동안 세금을 매기는 기준이 그대로인 문제를 상속세와 증여세에서도 찾았습니다. 집값이 올라도 공제액이 제자리에 머물러 중산층까지 부담이 커졌다며 오래된 공제 기준을 손보자고 했습니다.\n​\n02 · 반도체 수출이 잘되는데 기업들은 왜 불안할까?\n한국은행의 12월 전산업 기업심리지수는 100.7입니다. 장기 평균인 100을 조금 웃돌지만, 한 달 전보다 2.8포인트 떨어졌습니다. 매일경제는 반도체 호황이 끝난 뒤를, 머니투데이는 지금 가계가 지갑을 닫는 이유를 살폈습니다.\n​\n매일경제 · 12월 29일\n기업체감경기 2년 만에 최대폭 하락 … 반도체 호황 이후가 두렵다\n매일경제는 반도체 수출이 호조를 보여도 완성차 업체의 주문이 줄어든 내수기업은 어려움을 겪는다고 짚었습니다. 메모리 가격이 떨어질 때의 충격에 대비해 반도체 호황으로 생긴 재정 여력을 차세대 산업을 키우는 데 쓰자고 했습니다.\n머니투데이 · 12월 30일\n확 꺾인 기업심리, 내수 불씨 살려야\n머니투데이는 가계가 소비를 줄이면 내수기업 매출이 줄고, 기업이 채용을 줄이면 다시 가계 소득이 감소하는 악순환을 걱정했습니다. 정부는 이자와 세금 부담을 덜고 여력이 있는 기업은 투자와 고용을 이어가자고 했습니다.\n헤럴드경제 · 12월 29일\n제조·건설 등 뿌리산업 흔들, 체질개선·구조개혁 가속을\n헤럴드경제는 반도체 호황만으로는 건설·제조·도소매업의 일자리 문제를 풀기 어렵다고 봤습니다. 회복 가능성이 있는 소상공인과 중소기업에는 사업 전환을 돕고, 한계에 이른 업체에는 사업을 정리할 길을 열어 주자고 했습니다.\n​\n반도체가 벌어 준 시간에 무엇을 준비할까?\n​\n파이낸셜뉴스 · 12월 29일\n절박감 담긴 재계 신년사, 반도체 호황 이후 대비를\n파이낸셜뉴스는 경제단체장들의 신년사에서 반도체 호황 이후를 걱정하는 목소리를 읽었습니다. 자동차·조선·기계 공장의 생산 기록과 숙련공의 경험을 인공지능에 접목하고, 연구개발 인력이 일하는 시간도 업무에 맞게 조정하자고 했습니다.\n서울경제 · 12월 30일\n“축배의 시간 아니다”…경제계 호소에 규제 혁파로 답해야\n서울경제는 기업이 성장할수록 규제가 늘어나면 다음 투자를 망설이게 된다는 경제계의 지적에 주목했습니다. 기업 규모에 따라 달라지는 규제와 획일적인 근로시간 제도를 개선해 투자와 고용을 유도하자고 했습니다.\n전자신문 · 12월 29일\nGX정책 별동대 역할 기대한다\n전자신문은 기후에너지환경부의 조직 개편이 반도체 산업단지와 인공지능 데이터센터에 필요한 전력과 용수를 제때 공급하는 데 도움이 되길 기대했습니다. 핵심 자원을 다시 쓸 수 있는 공급망을 구축하는 일도 녹색 전환의 과제로 꼽았습니다.\n​\n03 · 새해 주가 전망과 오래 투자할 수 있는 조건\n파이낸셜뉴스는 증권사가 내놓는 예상 지수의 폭을, 매일경제는 기업이 투자자의 신뢰를 얻는 방법을 살폈습니다.\n​\n파이낸셜뉴스 · 12월 29일\n'믿거나 말거나' 주가 전망, 차라리 안 하는 게 낫다\n파이낸셜뉴스는 증권사가 예상한 주가의 상한과 하한이 너무 멀어 투자 판단에 도움이 되기 어렵다고 봤습니다. 잘못된 전망을 믿은 투자자가 손해를 볼 수 있는 만큼 근거가 약한 예측은 삼가자고 했습니다.\n매일경제 · 12월 29일\n멀어진 코스피 1만 시대, 꾸준한 밸류업으로 기초 다져야\n매일경제는 주가가 큰 폭으로 오르내리는 상황에서 단기적으로 매수 자금을 늘리는 대책에는 한계가 있다고 봤습니다. 기업은 정보를 투명하게 공개하고 꾸준히 배당하되, 정부는 장기 적립식 투자에 세제 혜택을 주자고 제안했습니다.\n​\n04 · 졸업 뒤 첫 일자리와 계절노동자 모집 절차\n취업자 수만으로는 알기 어려운 얘기들입니다. 일을 시작한 뒤 어떤 보호를 받을 수 있는지, 일자리를 구하는 과정은 누가 책임지는지 짚었습니다.\n​\n한국경제 · 12월 29일 입력 · 30일 수정\n직장인 줄고 프리랜서는 급증…청년 고용정책 다시 짜야\n한국경제는 대학 졸업자의 취업률이 올라도 프리랜서가 늘고 회사에 소속된 취업자가 줄었다면 고용의 질을 따로 봐야 한다고 했습니다. 고용보험과 퇴직급여의 사각지대를 줄이고 정년 연장 논의에서도 신입 채용에 미칠 영향을 살피자고 했습니다.\n경향신문 · 12월 29일\n경주 공무원 캄보디아 구금 사태, 계절노동제 전면 개선 계기 삼아야\n경향신문은 경주시 공무원이 캄보디아에서 구금된 사건을 계기로 민간업체가 계절노동자 모집에 관여하고 수수료를 받았다는 의혹부터 규명하자고 했습니다. 고용노동부가 제도를 맡아 공공 부문의 책임을 강화하는 방안도 제시했습니다.\n​\n이어 읽기　 12월 28일 · 청년 의무고용 시한과 자영업자 대출\n​\n05 · AI가 정한 가격과 해킹 피해의 책임\n​\n디지털타임스 · 12월 29일\nAI가 가격 정하고 상품 추천… 신종 불공정거래 선제 차단해야\n디지털타임스는 기업끼리 가격을 정하기로 합의하지 않아도 각사의 인공지능이 경쟁사 가격을 좇다 보면 가격 경쟁이 약해질 수 있다고 봤습니다. 상품 추천과 가격 결정 과정에서 소비자 선택을 해치는 행위를 가려낼 기준을 마련하자고 했습니다.\n디지털타임스 · 12월 29일\n해킹 날뛰는데 정부는 ‘뒷북’만… 왜 아무도 책임 안지나\n디지털타임스는 클라우드와 금융 분야에서 해킹 사고가 이어져도 피해자가 배상받기 어렵다고 지적했습니다. 기업의 책임과 보상 절차를 분명히 하고 여러 기관에 흩어진 사이버 보안 대응을 총괄할 조직을 두자고 했습니다.\n​\n06 · 건강보험료, 어디에 어떻게 쓰였나\n​\n한국경제 · 12월 29일 입력 · 30일 수정\n인건비 5192억 초과 집행한 건보공단…줄줄 새는 재정\n한국경제는 감사원이 지적한 건강보험공단의 인건비 초과 집행을 들어 보험료 인상을 논의하기 전에 지출을 점검하라고 주문했습니다. 불법 개설 의료기관에서 부당이득을 더 적극적으로 돌려받고 과잉 진료도 줄여야 한다고 했습니다.\n​\n07 · 미국의 쿠바 공습, 한국이 대비할 일은?\n공습의 근거를 따진 한겨레부터 북한의 반응을 걱정한 국민일보까지, 다섯 신문이 같은 사건에서 서로 다른 질문을 꺼냈습니다.\n​\n한겨레 · 12월 29일\n드론이 ‘위협’이라는 미국, 세계 이끌 영도력 잃었다\n한겨레는 미국이 공개한 드론 사진만으로 쿠바의 공격이 임박했다는 주장을 뒷받침하기 어렵다고 봤습니다. 한국 정부도 미국의 자의적인 무력 사용에 동의할 수 없다는 입장을 분명히 밝히라고 주문했습니다.\n한국일보 · 12월 30일\n명분 없이 쿠바 때린 트럼프, 더 엄혹해진 안보 환경\n한국일보는 미국이 무력 사용의 근거를 충분히 제시하지 못해 국제 규범에 대한 신뢰가 흔들렸다고 봤습니다. 한미동맹을 유지하면서 독자적인 방위 역량을 키우고 중견국들과의 협력을 넓히자고 했습니다.\n​\n다른 동맹국과의 공조에서 한반도 안보까지\n​\n중앙일보 · 12월 30일\n국제 질서 초불확실성 키운 트럼프의 군사모험주의\n중앙일보는 쿠바 공습을 계기로 미국이 동맹국의 예상과 다른 결정을 내릴 가능성도 염두에 둬야 한다고 봤습니다. 한반도 안보에 영향을 미칠 돌발 상황에 대비해 일본·유럽 등 미국의 다른 동맹국과 대응을 조율하자고 했습니다.\n헤럴드경제 · 12월 29일\n美 쿠바 공습, 강대국 일방주의 속 경제·안보 대비해야\n헤럴드경제는 강대국의 일방적인 무력 사용이 다른 지역의 분쟁에도 구실을 줄 수 있다고 우려했습니다. 대만해협에서 충돌이 벌어지거나 북한과 중국·러시아의 협력이 깊어질 때 한국의 경제와 안보가 받을 영향을 살피자고 했습니다.\n국민일보 · 12월 30일\n쿠바까지 공격한 트럼프⋯ 北 핵 집착 더 키울까 우려된다\n국민일보는 미국의 잇단 군사행동을 지켜본 북한이 핵무기에 더 의존할 가능성을 걱정했습니다. 북미 대화가 다시 열리길 기대하면서도 한미 연합방위 태세와 미국의 확장억제가 유지되도록 해야 한다고 했습니다.\n​\n08 · 공공기관 지방 이전과 반대 의견을 듣는 법\n중앙일보는 공공기관을 따라 기업과 직원 가족도 이주하려면 무엇이 필요한지 물었습니다. 한국일보와 서울경제는 이전을 추진하는 과정에서 반대하는 사람들과 어떻게 대화할지 짚었습니다.\n​\n중앙일보 · 12월 30일\n공공기관 지방 이전, 당위만 앞세워선 성공할 수 없다\n중앙일보는 여러 지역에 공공기관을 나눠 배치해도 관련 기업과 인재가 따라오지 않으면 효과가 제한적이라고 봤습니다. 지역의 특화 산업과 연결되는 기관을 모으고 가족이 함께 이주할 수 있도록 교육·의료·교통 여건을 갖추자고 했습니다.\n한국일보 · 12월 30일\n반대 여론과 싸워 달라며 지지층에 호소하는 대통령\n한국일보는 대통령이 정책 추진의 어려움을 호소하며 지지층에 도움을 요청한 대목을 짚었습니다. 정책에 반대하는 사람도 대통령이 대표하는 국민인 만큼, 그동안의 설명과 설득이 충분했는지부터 살피라고 했습니다.\n서울경제 · 12월 30일\n“대통령 친구, 돌멩이의 도움 필요”…‘모두의 대통령’ 잊었나\n서울경제는 공공기관 이전을 둘러싼 반발을 기득권의 저항으로만 해석하면 사회적 갈등이 깊어질 수 있다고 봤습니다. 대상 기관을 정할 때 의견을 모으는 과정이 부족했다는 노동계의 지적도 듣자고 했습니다.\n​\n09 · 가짜뉴스 대책과 의혹 제기의 책임\n​\n중앙일보 · 12월 30일\n하필이면 한준호 장관에게 가짜뉴스 대응 맡기나\n중앙일보는 이력을 둘러싼 논란이 있는 한준호 행정안전부 장관에게 가짜뉴스 대책을 맡기면 정책의 신뢰를 얻기 어렵다고 봤습니다. 정부를 향한 비판이 어디서 비롯됐는지 살피고 반대 의견을 듣는 일이 먼저라고 했습니다.\n조선일보 · 12월 30일\n‘거짓말 장관’에 ‘가짜 뉴스’ 대책 지시, 민심에 어깃장 놓나\n조선일보는 대통령이 여러 부처에 가짜뉴스 대응을 주문한 것과 한준호 장관의 임명을 둘러싼 논란을 함께 짚었습니다. 정부가 지지층의 결집을 호소하기에 앞서 인사와 국정 운영에 대한 비판부터 돌아보라고 했습니다.\n조선일보 · 12월 30일\n양평고속도로 ‘음모론’ 설계자들 책임 물어야 한다\n조선일보는 양평고속도로 노선 변경과 관련한 특혜 의혹 사건에서 1심 재판부가 무죄를 선고한 점을 짚었습니다. 의혹 제기로 사업이 중단된 과정과 수사가 적절했는지 살피고 관계자에게 책임을 물어야 한다고 주장했습니다.\n​\n10 · 대법원장 탄핵심판과 총선 가점 발언\n헌법재판소가 내릴 판단과 정당이 의원을 평가하는 문제를 나눠 읽어 봅니다. 사설들이 언급한 총선 가점은 민주당 대표가 제안한 내용입니다.\n​\n한국일보 · 12월 30일\n재판관 회피 없이 시작 헌재 탄핵심판, 신속한 결정 내려라\n한국일보는 조희대 대법원장 탄핵심판이 길어질수록 사법부 수장 공백에 따른 혼란이 커질 수 있어 신속한 판단이 필요하다고 봤습니다. 헌법재판소가 결정 과정에서 입법부와 사법부의 권한이 어디까지인지 분명히 밝히길 주문했습니다.\n​\n탄핵에 앞장선 의원에게 가점을 준다면?\n​\n경향신문 · 12월 29일\n탄핵 추진 의원에 총선 가점 준다는 김민석 대표, 경청은 빈말이었나\n경향신문은 김민석 민주당 대표가 탄핵을 주도한 의원에게 총선 가점을 주자고 말한 것과 대학생들의 비판을 경청하겠다고 한 약속이 어긋난다고 봤습니다. 지지층 결집에 치우치면 다른 의견을 가진 시민과 대화하기 어려워진다고 했습니다.\n매일경제 · 12월 29일\n탄핵 앞장선 의원에게 공천 가점 주겠다는 황당한 與대표\n매일경제는 탄핵을 주도한 의원에게 가점을 주자는 제안과 탄핵에 반대한 의원의 징계 가능성을 함께 비판했습니다. 공천에서 받을 유불리가 헌법과 민심을 고려해야 할 의원의 판단을 좌우할 수 있다고 우려했습니다.\n조선일보 · 12월 30일\n“탄핵 찬성하면 가점 준다”, 공천 노예 취급받는 與 의원들\n조선일보는 지도부가 공천에 미칠 영향이 커지면 의원들이 당내에서 제기하던 우려를 표결에 반영하기 어려워진다고 봤습니다. 국민을 대표하는 의원은 당론을 따를 때도 국익과 양심에 비춰 스스로 판단해야 한다고 했습니다.\n한겨레 · 12월 29일\n김민석 대표, 통합·탄핵 모두 총체적 책임감 느껴야\n한겨레는 민주당 전당대회에 신천지가 개입했다는 의혹을 제기한 김민석 대표에 대한 징계 청원이 기각된 뒤에도 당내 갈등이 이어진 점을 짚었습니다. 김 대표가 탄핵 추진에 대한 비판과 당내 분열에 책임감을 갖고 통합 방안을 제시하라고 했습니다.\n​\n11 · 서소문 고가차도와 제주항공 참사, 남은 과제\n동아일보는 현장에 사람을 보내기 전에 어떤 조치가 필요했는지, 경향신문은 유가족이 여전히 기다리는 조치가 무엇인지 물었습니다.\n​\n동아일보 · 12월 29일\n‘붕괴 조짐 경시-무단 계획 변경’이 서소문 고가 참변 불렀다\n동아일보는 서소문 고가차도 철거 과정에서 구조물 내부 부식과 붕괴 징후를 충분히 살피지 못했다고 지적했습니다. 위험 신호가 나타나면 사람을 보내기 전에 드론으로 확인하고 다리 아래 통행부터 멈추는 방안을 검토하자고 했습니다.\n경향신문 · 12월 29일\n제주항공 참사 2주기에 사과한 이 대통령, 말뿐이어선 안 될 것\n경향신문은 제주항공 여객기 참사 2주기에 대통령이 사과했지만 유가족은 여전히 사고 원인과 책임에 대한 답을 기다린다고 전했습니다. 정부가 조사와 수사에 책임 있게 나서고 사고가 되풀이되지 않도록 구체적인 대책을 제시하라고 했습니다.\n​\n이어 읽기　 12월 29일 · 제주항공 참사 2주기, 유가족이 기다리는 답\n​\n12 · 불길 속에서 57명을 구한 소방관\n​\n동아일보 · 12월 29일\n불길 뚫고 57명 구조… 올해도 빛난 제복의 헌신\n동아일보는 지난해 경북 산불 현장에서 동료 소방관 13명을 구한 뒤 돌아오는 길에 고립된 주민 44명을 구조한 소방관을 소개했습니다. 제복을 입은 이들의 헌신을 기리는 일이 앞으로 현장에서 생명을 지킬 역량을 키우는 계기가 되길 바랐습니다.\n​\n함께 생각해 볼 질문\n월급이 올랐을 때 생활에 여유가 생겼는지 판단하려면 무엇과 비교해 보시나요? 오늘 읽은 다른 사설에서 눈길을 끈 대목도 댓글로 들려주세요.\n​\n12월 29일부터 30일 새벽까지 온라인에 나온 사설을 모았습니다. 각 요약은 해당 신문사의 견해를 정리한 것입니다. 날짜는 한국시간 기준입니다."
     }
    ],
-   "last_checked": "2026-12-29T14:13:49+09:00",
-   "completed_at": "2026-12-29T14:13:49+09:00",
+   "last_checked": "2026-12-30T13:02:28+09:00",
+   "completed_at": "2026-12-30T13:02:28+09:00",
    "next_retry": null,
    "message": "",
    "meta": {
